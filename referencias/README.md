@@ -1,0 +1,18 @@
+# Referências da agência
+
+Duas coisas diferentes moram aqui. Não confundir.
+
+## 1. Referência de vídeo (padrão do formato D)
+Como o vídeo do corretor é montado — medidas, molduras, transições aprovadas.
+- `transicoes.md` — biblioteca de transições. **Só o match "Story → rosto" na entrada do CTA é aprovado.** Punch-in e crash zoom foram testados e reprovados.
+- `tamanho-story.html` — medida do "Story" do corretor (210×373, −4°, sombra, à esquerda y≈904–1300).
+- `molduras-celular.html` — referência de moldura (lembrete: o Story vai **sem** moldura de celular).
+
+## 2. Estilos de edição do Lemmo (`estilos-lemo/`)
+Pacote de estilos visuais externo, **licenciado** (tem LICENSE próprio). 5 estilos prontos para inspirar a animação por tipo de informação:
+- `blueprint` · `caption-news` · `telestrator` · `transit-map` · `white-model`
+
+A animação do formato D escolhe o estilo pelo tipo de informação (ver o quadro de edição).
+
+---
+Material bruto e entregas **não ficam aqui** — vão pro Drive `G:\Meu Drive\IA DE EDIÇÃO\<empreendimento>`.
