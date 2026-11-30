@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estilos de card · Atmosfera 4</title>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f2ee;--ink:#1b1b1b;--mut:#666}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141414;--ink:#eee;--mut:#aaa}}
+:root[data-theme="dark"]{--bg:#141414;--ink:#eee;--mut:#aaa}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,sans-serif;padding:24px 16px}
+h1{font:400 34px Anton;margin:0 0 4px;letter-spacing:.5px}
+p.sub{color:var(--mut);margin:0 0 24px;font-size:14px}
+.row{display:grid;grid-template-columns:120px repeat(5,270px);gap:14px;align-items:start;margin-bottom:28px;overflow-x:auto}
+.lab h2{font:400 26px Anton;margin:0}.lab p{font-size:12px;color:var(--mut);margin:6px 0 0;line-height:1.5}
+.cap{font-size:12px;color:var(--mut);text-align:center;margin-top:6px}
+.ph{width:270px;height:480px;overflow:hidden;border-radius:14px;position:relative;background:#0d1724}
+.s{width:1080px;height:1920px;transform:scale(.25);transform-origin:0 0;position:absolute;left:0;top:0;
+ background:linear-gradient(#0d1724 0,#0d1724 700px,#2b3a4a 700px,#4b5b6a 1280px,#0d1724 1280px)}
+.mid{position:absolute;left:0;right:0;top:700px;height:580px;display:flex;align-items:center;justify-content:center;color:#ffffff55;font:700 40px Montserrat}
+.grid{position:absolute;inset:0;pointer-events:none;background:
+ linear-gradient(90deg,transparent 359px,#ffffff30 359px,#ffffff30 361px,transparent 361px,transparent 719px,#ffffff30 719px,#ffffff30 721px,transparent 721px),
+ linear-gradient(transparent 639px,#ffffff30 639px,#ffffff30 641px,transparent 641px,transparent 1279px,#ffffff30 1279px,#ffffff30 1281px,transparent 1281px)}
+.lg{position:absolute;left:0;right:0;top:1250px;text-align:center;font:400 96px Anton;color:#fff;-webkit-text-stroke:16px #0d1724;paint-order:stroke fill}
+.A,.B,.C{position:absolute;color:#fff;text-align:center;box-sizing:border-box}
+/* A card limpo */
+.A{left:160px;top:100px;width:760px;height:540px;background:rgba(13,23,36,.92);border:2px solid #3ec3f055;border-radius:36px;padding:48px}
+.A .t{font:400 64px Anton;letter-spacing:2px;color:#3ec3f0;margin-bottom:32px}
+.A .n{font:400 150px/1 Anton}.A .l{font:600 34px Montserrat;color:#c9d3dc;margin-top:12px}
+/* B tipografia */
+.B{left:0;top:0;width:1080px;height:760px;background:radial-gradient(ellipse at 50% 30%,#000c 0,#0d1724ee 55%,#0d172400 100%);padding:90px 80px}
+.B .t{font:800 44px Montserrat;letter-spacing:8px;color:#3ec3f0;margin-bottom:10px}
+.B .n{font:400 300px/1 Anton}.B .l{font:700 36px Montserrat;color:#c9d3dc;margin-top:16px}
+/* C sticker */
+.C{left:130px;top:110px;width:820px;height:520px;background:#fff;color:#0d1724;border:8px solid #0d1724;border-radius:28px;box-shadow:18px 18px 0 #ffc23a;transform:rotate(-3deg);padding:44px}
+.C .t{display:inline-block;font:400 72px Anton;background:#0d1724;color:#fff;padding:4px 28px;border-radius:14px;transform:rotate(2deg);margin-bottom:24px}
+.C .n{font:400 170px/1 Anton}.C .l{font:700 36px Montserrat;color:#334;margin-top:12px}
+.B .duo{font-size:.6em}
+.duo{display:flex;justify-content:space-around;align-items:flex-end}
+.red{color:#e5484d}.grn{color:#33d17a}.amb{color:#ffc23a}.cy{color:#3ec3f0}
+.bars{display:flex;justify-content:center;gap:120px;align-items:flex-end;height:180px}
+.bar{width:150px;border-radius:14px 14px 0 0;position:relative}
+.bar b{position:absolute;bottom:calc(100% + 24px);left:50%;transform:translateX(-50%);font:400 84px Anton;white-space:nowrap}
+.bar i{position:absolute;top:calc(100% + 14px);left:50%;transform:translateX(-50%);font:700 32px Montserrat;font-style:normal;white-space:nowrap}
+.stamp{display:inline-block;border:12px solid currentColor;border-radius:24px;padding:10px 40px;transform:rotate(-8deg)}
+.cal{display:inline-flex;gap:30px;align-items:center;font:400 96px Anton}
+.cal span{border:6px solid currentColor;border-radius:20px;padding:6px 26px}
+table{border-collapse:collapse;font-size:13px;margin-top:8px;width:100%;max-width:1100px}
+td,th{border-bottom:1px solid #8884;padding:8px;text-align:left;vertical-align:top}
+@media(max-width:700px){.row{grid-template-columns:repeat(5,270px)}.lab{grid-column:1/-1}}
+</style></head><body>
+<h1>3 estilos de card · Atmosfera 4</h1>
+<p class="sub">Mesmos 5 momentos em cada estilo. Celular 9:16 com a grade de 9 marcada: animação no topo, meio livre, legenda Anton em y≈1290. Só mockup, nenhum vídeo renderizado.</p>
+<div id="rows"></div>
+<h2 style="font:400 26px Anton">Medidas (px reais em 1080×1920)</h2>
+<table><tr><th>Estilo</th><th>Caixa (L×A, posição)</th><th>Título / número / rótulo</th><th>Margens mínimas</th><th>Faixa Y</th></tr>
+<tr><td>A · Card limpo</td><td>760×540, x 160, raio 36, borda ciano 2px</td><td>Anton 64 / Anton 150 / Montserrat 600 34</td><td>padding 48 · número 24px acima da barra · rótulo 14px abaixo · 160 nas laterais</td><td>100–640</td></tr>
+<tr><td>B · Tipografia gigante</td><td>sem card · vinheta 1080×760</td><td>Montserrat 800 44 (espaçada 8) / Anton 300 / Montserrat 700 36</td><td>80 laterais · 90 topo · número nunca encosta na vinheta</td><td>90–700</td></tr>
+<tr><td>C · Sticker editorial</td><td>820×520, x 130, −3°, contorno 8px, sombra dura âmbar 18px</td><td>Anton 72 (tarja) / Anton 170 / Montserrat 700 36</td><td>padding 44 · 130 laterais (cabe a rotação)</td><td>110–650</td></tr></table>
+<script>
+const M=[
+ {k:'Duelo',t:'QUEM COBRA MENOS?',n:'<div class="duo"><div><div class="red">12%</div><div class="l">BANCO</div></div><div><div class="grn">4%</div><div class="l">AQUI</div></div></div>',lg:'O BANCO COBRA 12%'},
+ {k:'Juros',t:'JUROS AO ANO',n:'<div class="bars" style="margin-top:120px"><div class="bar" style="height:180px;background:#e5484d"><b class="red">12%</b><i>Banco</i></div><div class="bar" style="height:60px;background:#33d17a"><b class="grn">~4%</b><i>Programa Caixa</i></div></div>',lg:'AQUI É 4%'},
+ {k:'Carimbo',t:'VOCÊ PAGA',n:'<div class="stamp amb" style="margin-top:20px;font-size:.55em">1/3 DO JURO</div>',lg:'UM TERÇO'},
+ {k:'Calendário',t:'VENDAS ABERTAS',n:'<div style="font-size:110px">🎄 → 🏢</div><div class="cal cy" style="margin-top:20px"><span>DEZ/26</span>→<span>JAN/27</span></div>',lg:'ATÉ JANEIRO'},
+ {k:'CTA',t:'QUER A TABELA?',n:'<div style="font-size:.62em">COMENTA</div><div class="amb" style="font-size:.62em">ATMOSFERA</div>',lg:'COMENTA AÍ'}];
+const S=[['A','Card limpo','Caixa menor, muito respiro. Número fora da barra, com folga. Lê em 1s.'],
+ ['B','Tipografia gigante','Sem caixa. O número É o gráfico. Cara de motion de finanças.'],
+ ['C','Sticker editorial','Inclinado, contorno, sombra dura. Mais Reels, menos banco.']];
+document.getElementById('rows').innerHTML=S.map(([c,n,d])=>`<div class="row"><div class="lab"><h2>${c} · ${n}</h2><p>${d}</p></div>`+
+ M.map(m=>{let body=m.n;if(c==='C')body=body.replace(/#e5484d/g,'#e5484d').replace(/class="l"/g,'class="l"');
+ return `<div><div class="ph"><div class="s"><div class="mid">decorado / corretor</div><div class="${c}"><div class="t">${m.t}</div><div class="n">${body}</div></div><div class="grid"></div><div class="lg">${m.lg}</div></div></div><div class="cap">${m.k}</div></div>`}).join('')+'</div>').join('');
+</script></body></html>

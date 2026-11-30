@@ -1,0 +1,6 @@
+node_modules/
+*.mp4
+.venv/
+__pycache__/
+*.Zone.Identifier
+.claude/scratch/

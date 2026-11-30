@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Organograma — agentes, chats e decisões</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--line:#c9c7be;--card:#fafaf7}
+body{margin:0;padding:24px 16px;font-family:system-ui,sans-serif;background:var(--bg);color:var(--fg);line-height:1.45}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+h2{font-size:16px;font-weight:500;margin:28px 0 10px}
+p.sub{margin:0 0 18px;color:var(--mut);font-size:14px}
+.box{border:1px solid;border-radius:8px;padding:10px 14px;margin:8px 0}
+.box b{font-weight:500}
+.box small{display:block;font-size:13px;margin-top:2px}
+.fe{background:#FAEEDA;border-color:#BA7517;color:#412402}.fe small{color:#854F0B}
+.ni{background:#EEEDFE;border-color:#534AB7;color:#26215C}.ni small{color:#534AB7}
+.su{background:#E1F5EE;border-color:#0F6E56;color:#04342C}.su small{color:#0F6E56}
+.ch{background:#F1EFE8;border-color:#5F5E5A;color:#2C2C2A}.ch small{color:#5F5E5A}
+.kid{margin-left:22px;border-left:2px solid var(--line);padding-left:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px}
+.grid .box{margin:0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--card);font-weight:500}
+.scroll{overflow-x:auto}
+.leg{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:6px 0 16px}
+.leg i{display:inline-block;width:13px;height:13px;border-radius:3px;border:1px solid;vertical-align:middle;margin-right:6px}
+.warn{border-left:3px solid #A32D2D;background:#FCEBEB;color:#501313;padding:10px 14px;margin:8px 0;font-size:14px}
+code{font-size:13px;background:var(--card);padding:1px 4px;border-radius:4px}
+</style></head><body><div class="wrap">
+<h1>Organograma — agentes, chats e decisões</h1>
+<p class="sub">Retrato de 11/11/2026, lido dos arquivos do estúdio e da lista de chats abertos.</p>
+<div class="leg"><span><i style="background:#FAEEDA;border-color:#BA7517"></i>Felipe</span><span><i style="background:#EEEDFE;border-color:#534AB7"></i>Nicole (head)</span><span><i style="background:#E1F5EE;border-color:#0F6E56"></i>subagente (arquivo em .claude/agents)</span><span><i style="background:#F1EFE8;border-color:#5F5E5A"></i>chat (sessão aberta)</span></div>
+
+<h2>1. Quem manda em quem</h2>
+<div class="box fe"><b>Felipe — dono e orquestrador</b><small>Aprova G1 (direção) e G2 (efeitos/mockup). Só ele publica ou envia (G4).</small></div>
+<div class="kid">
+  <div class="box ch"><b>Quadro de decisões</b> — <code>TUDO DE IA/CLAUDE.md</code><small>Lido por toda sessão. 1 linha por decisão. Vence tudo no que for negócio e padrão de entrega.</small></div>
+
+  <div class="box ni"><b>Nicole — head do estúdio de vídeo</b><small>Julga: direção (etapa 2), corte (3), tabela fala→efeito e mockup (4), PASS/HOLD (G3). Skills: direcao-video, repertorio-conversao, editonny-orquestrador, editonny-mockuper-cortador, editonny-oficio.</small></div>
+  <div class="kid">
+    <div class="grid">
+      <div class="box su"><b>transcritor</b> · sonnet<small>Etapa 1. Entrega transcricao-marcada.md. Não opina.</small></div>
+      <div class="box su"><b>diretor-de-arte</b> · opus<small>Etapa 0, 1x por empreendimento. Kit de marca: logo, fontes, 3 cores.</small></div>
+      <div class="box su"><b>criativo</b> · opus<small>Etapa 4. 3–5 ganchos + 1–3 efeitos por fala. Só propõe.</small></div>
+      <div class="box su"><b>editor</b> · sonnet<small>Etapas 5–9. Recorte, render V2, montagem, contact sheet, 1 arquivo crf28.</small></div>
+    </div>
+    <div class="box su" style="background:#fff"><b>editonny (motor no WSL)</b><small>As mãos: corte, Whisper, áudio, HyperFrames, ffmpeg. Não decide nada.</small></div>
+  </div>
+
+  <div class="box ch"><b>Lucão — dono do Kit Lançamento</b> (chat)<small>Skill kit-lancamento. Só ele altera o PDF do kit, e só com pedido do Felipe. Funde 7 agentes: Proposal Strategist, Offer &amp; Lead Gen, Pricing Analyst, Persona Walkthrough, Visual Storyteller, Instagram Curator, Real Estate Buyer &amp; Seller.</small></div>
+  <div class="box ch"><b>Ian — roteirista do passo a passo pro corretor</b> (chat)<small>Pedido de gravação ao corretor (folha A4 + animação, 3 etapas fixas).</small></div>
+  <div class="box ch"><b>Banco de agentes do projeto-mãe</b> — <code>TUDO DE IA/Agentes</code><small>Caio (marketing-clipador), Alex (product manager), Nicole (diretora), growth, product-strategist, retention, user-researcher. São fichas; não rodam sozinhos.</small></div>
+</div>
+
+<h2>2. Todos os chats abertos</h2>
+<div class="scroll"><table>
+<tr><th>Chat</th><th>Papel</th><th>Origem</th><th>Última atividade</th></tr>
+<tr><td>Nicole - Diretora de vídeo final do projeto Cury</td><td>Sessão-mãe da Nicole no projeto Cury</td><td>—</td><td>09/11</td></tr>
+<tr><td>Nicole Editora do projeto final</td><td>Edição final</td><td>filha da Diretora</td><td>11/11</td></tr>
+<tr><td>Brainstorm e/ou upgrade do projeto cury</td><td>Ideias e melhorias</td><td>filha da Diretora</td><td>11/11</td></tr>
+<tr><td>Transcritor do projeto final (nicole sub)</td><td>Transcrição</td><td>filha da Diretora</td><td>10/11</td></tr>
+<tr><td>Mockuper do projeto final (nicole sub)</td><td>Mockup e corte</td><td>filha da Diretora</td><td>10/11</td></tr>
+<tr><td>Diretor de Arte Proj. Final (arquivado)</td><td>Coletar fontes e cores</td><td>fork do Editor</td><td>10/11</td></tr>
+<tr><td>Lucão Dono dos kits compartilháveis/propostas</td><td>Kit Lançamento (PDF ao corretor)</td><td>independente</td><td>11/11</td></tr>
+<tr><td>Ian Roterista e diretor do passo a passo pro corretor</td><td>Roteiro de gravação do corretor</td><td>fork do Editor</td><td>11/11</td></tr>
+<tr><td>Dúvidas + Fluxograma (este chat)</td><td>Organização do processo</td><td>tem 2 forks</td><td>11/11</td></tr>
+<tr><td>Chat geral do Dojo App</td><td>Outro projeto (DojoApp): Supabase e ferramentas</td><td>—</td><td>05/11</td></tr>
+<tr><td>Design, mockup das coisas</td><td>DojoApp: design</td><td>filha do Chat geral</td><td>06/11</td></tr>
+<tr><td>Papo pra desenvolvimento (nicole + renan) ×2</td><td>DojoApp: desenvolvimento</td><td>filhas do Chat geral</td><td>05/11 e 29/10</td></tr>
+<tr><td>Incentivadores respiratórios · Conversa lateral · Irrigação do sistema nervoso</td><td>Estudo, fora dos projetos</td><td>avulsos</td><td>02–03/11</td></tr>
+</table></div>
+
+<h2>3. Ordem das etapas e portões</h2>
+<div class="scroll"><table>
+<tr><th>Etapa</th><th>Quem faz</th><th>Entrega</th><th>Portão</th></tr>
+<tr><td>0. Kit de marca</td><td>diretor-de-arte</td><td>marcas/&lt;emp&gt;/kit.md</td><td>Nicole aprova</td></tr>
+<tr><td>1. Transcrição do bruto</td><td>transcritor</td><td>transcricao-marcada.md</td><td>—</td></tr>
+<tr><td>2. Direção</td><td>Nicole</td><td>direcao.md</td><td><b>G1</b> Felipe</td></tr>
+<tr><td>3. Cortar</td><td>Nicole via editonny</td><td>vídeo cortado</td><td>—</td></tr>
+<tr><td>4. Lapidada + efeitos + mockup</td><td>Nicole, com ideias do criativo</td><td>cards-aprovados.json</td><td><b>G2</b> Felipe</td></tr>
+<tr><td>5–9. Recorte, render base, montagem, frames, entrega (premium, modo único)</td><td>editor</td><td>1 arquivo crf28</td><td><b>G3</b> Nicole</td></tr>
+<tr><td>Publicar / enviar</td><td>Felipe</td><td>—</td><td><b>G4</b> sempre Felipe</td></tr>
+</table></div>
+
+<h2>4. Quem vence quando duas regras brigam</h2>
+<div class="scroll"><table>
+<tr><th>#</th><th>Fonte</th><th>Decide</th></tr>
+<tr><td>1</td><td>Quadro de decisões (TUDO DE IA/CLAUDE.md)</td><td>Negócio, padrão de entrega, conteúdo imobiliário</td></tr>
+<tr><td>2</td><td>CLAUDE.md do estúdio</td><td>Regras críticas da Nicole, caveman, grade de 9</td></tr>
+<tr><td>3</td><td>modelos/modelo-video-corretor.md</td><td>Formato D do vídeo de corretor; vence a grade de 9 onde divergir</td></tr>
+<tr><td>4</td><td>editonny-oficio</td><td>Padrão travado do ofício (estilo, legenda, áudio, entrega)</td></tr>
+<tr><td>5</td><td>direcao-video + repertorio-conversao</td><td>Julgamento criativo: o que entra no vídeo</td></tr>
+<tr><td>6</td><td>Arquivo do subagente</td><td>Só quem faz qual etapa e o que entrega</td></tr>
+</table></div>
+<p class="sub" style="margin-top:8px">As linhas 1 e 3 não estão escritas na ordem de precedência do orquestrador; é como os dois CLAUDE.md as tratam.</p>
+
+<h2>5. Equipe enxuta (fechado em 11/11)</h2>
+<div class="scroll"><table>
+<tr><th>Funcionário</th><th>Tipo</th><th>Papel</th></tr>
+<tr><td>Lucão</td><td>chat</td><td>Vende: cria o kit e define as mídias do corretor</td></tr>
+<tr><td>Ian</td><td>chat</td><td>Roteiro e gravação do corretor</td></tr>
+<tr><td>Nicole</td><td>chat (um só)</td><td>Edita e entrega. Entrada: comando <code>/editar</code></td></tr>
+<tr><td>Brainstorm</td><td>chat</td><td>Ideias e testes</td></tr>
+<tr><td>Diretor de arte</td><td>roda sozinho</td><td>Fontes, tipografia e cores; serve Lucão, Ian e Nicole</td></tr>
+<tr><td>Transcritor · Criativo · Editora de execução</td><td>rodam sozinhos</td><td>Transcrição · ganchos e efeitos · render e entrega</td></tr>
+</table></div>
+<p class="sub" style="margin-top:8px">Pontes: Lucão → Ian (mídias do kit) · Ian → Nicole (<code>marcas/&lt;emp&gt;/roteiros/</code>) · Brainstorm → todos (1 linha no quadro de decisões).</p>
+
+<h2>6. Pendente</h2>
+<div class="warn"><b>Arquivados em 11/11:</b> Transcritor, Mockuper e Diretor de Arte. Falta decidir qual das duas Nicoles fica (Diretora ou Editora).</div>
+<div class="warn"><b>/editar ainda não rodou num vídeo real.</b> O primeiro uso é o teste.</div>
+</div></body></html>
