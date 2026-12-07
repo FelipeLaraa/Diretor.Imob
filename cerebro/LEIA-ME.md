@@ -14,3 +14,4 @@ Os originais continuam onde estão; esta é uma foto atualizada a cada "manda pr
 - `../downloads-windows/`: Matheus (série, estáticos), floyd2, quadro antigo, Guia de gravação e Kit PDF
 - `../.claude/scratch/`: modelos de trabalho (ex.: v2fx.html, o padrão de animação V2)
 - `muse-cmo-north-star.md`: ficha-guia do Muse como CMO (north star = directs qualificados)
+- `muse-cmo-completo.md` / `Muse-CMO-diretor-imob.docx`: manual completo do CMO (substitui o north star curto)
