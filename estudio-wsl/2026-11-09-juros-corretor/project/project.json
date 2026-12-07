@@ -1,0 +1,145 @@
+{
+  "title": "Juros corretor",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 7.6,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 23.4,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 28.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 34.5,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 45.1,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 48.5,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 56.6,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 36.900000000000006,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 37.800000000000004,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 40.800000000000004,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 42.800000000000004,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 43.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 44.5,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 23.75,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 12.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 19.0,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 1.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 6.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 31.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 55.0,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 57.3,
+      "db": -18
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/ju2.html",
+      "start": 0,
+      "end": 61.25
+    }
+  ]
+}

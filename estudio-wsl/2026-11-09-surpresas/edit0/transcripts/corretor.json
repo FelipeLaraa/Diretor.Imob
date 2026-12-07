@@ -1,0 +1,1280 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-09-surpresas/raw/corretor.mp4",
+  "source_sig": "242006845:1794267084737685608",
+  "source_sha256": "f237ce489be7bc711ce09ed4c1b63b80630eaedd865a050772021a1a6e8205d2",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "corretor",
+  "duration": 69.438,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Imagina",
+      "start": 1.445,
+      "end": 1.92,
+      "prob": 0.908
+    },
+    {
+      "text": "acordar,",
+      "start": 1.92,
+      "end": 2.44,
+      "prob": 0.999
+    },
+    {
+      "text": "abrir",
+      "start": 2.7,
+      "end": 3.24,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 3.24,
+      "end": 3.4,
+      "prob": 1.0
+    },
+    {
+      "text": "varanda",
+      "start": 3.4,
+      "end": 3.88,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 3.88,
+      "end": 4.063,
+      "prob": 0.743
+    },
+    {
+      "text": "a",
+      "start": 4.36,
+      "end": 4.44,
+      "prob": 1.0
+    },
+    {
+      "text": "primeira",
+      "start": 4.44,
+      "end": 4.66,
+      "prob": 1.0
+    },
+    {
+      "text": "coisa",
+      "start": 4.66,
+      "end": 4.9,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 4.9,
+      "end": 5.06,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 5.06,
+      "end": 5.32,
+      "prob": 1.0
+    },
+    {
+      "text": "vê",
+      "start": 5.32,
+      "end": 5.56,
+      "prob": 0.977
+    },
+    {
+      "text": "é",
+      "start": 5.56,
+      "end": 5.68,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 5.68,
+      "end": 5.76,
+      "prob": 0.998
+    },
+    {
+      "text": "verde",
+      "start": 5.76,
+      "end": 6.18,
+      "prob": 0.998
+    },
+    {
+      "text": "Agora",
+      "start": 6.18,
+      "end": 7.16,
+      "prob": 0.054
+    },
+    {
+      "text": "imagina",
+      "start": 7.16,
+      "end": 7.54,
+      "prob": 0.997
+    },
+    {
+      "text": "isso",
+      "start": 7.54,
+      "end": 7.74,
+      "prob": 0.999
+    },
+    {
+      "text": "todo",
+      "start": 7.74,
+      "end": 8.18,
+      "prob": 0.999
+    },
+    {
+      "text": "dia,",
+      "start": 8.18,
+      "end": 8.64,
+      "prob": 0.988
+    },
+    {
+      "text": "café",
+      "start": 8.94,
+      "end": 9.46,
+      "prob": 0.998
+    },
+    {
+      "text": "na",
+      "start": 9.46,
+      "end": 9.64,
+      "prob": 1.0
+    },
+    {
+      "text": "mão,",
+      "start": 9.64,
+      "end": 10.0,
+      "prob": 1.0
+    },
+    {
+      "text": "sem",
+      "start": 10.42,
+      "end": 10.76,
+      "prob": 1.0
+    },
+    {
+      "text": "barulho",
+      "start": 10.76,
+      "end": 11.32,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 11.32,
+      "end": 11.46,
+      "prob": 0.995
+    },
+    {
+      "text": "avenida",
+      "start": 11.46,
+      "end": 12.1,
+      "prob": 0.998
+    },
+    {
+      "text": "Enquanto",
+      "start": 12.729,
+      "end": 13.0,
+      "prob": 0.994
+    },
+    {
+      "text": "isso",
+      "start": 13.0,
+      "end": 13.14,
+      "prob": 1.0
+    },
+    {
+      "text": "as",
+      "start": 13.14,
+      "end": 13.32,
+      "prob": 0.852
+    },
+    {
+      "text": "crianças",
+      "start": 13.32,
+      "end": 13.6,
+      "prob": 1.0
+    },
+    {
+      "text": "acordam",
+      "start": 13.6,
+      "end": 14.04,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 14.04,
+      "end": 14.14,
+      "prob": 1.0
+    },
+    {
+      "text": "quarto",
+      "start": 14.14,
+      "end": 14.4,
+      "prob": 1.0
+    },
+    {
+      "text": "delas",
+      "start": 14.4,
+      "end": 15.06,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 15.06,
+      "end": 15.34,
+      "prob": 0.705
+    },
+    {
+      "text": "beliche,",
+      "start": 15.34,
+      "end": 15.94,
+      "prob": 0.995
+    },
+    {
+      "text": "cada",
+      "start": 16.502,
+      "end": 16.64,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 16.64,
+      "end": 16.78,
+      "prob": 0.993
+    },
+    {
+      "text": "no",
+      "start": 16.78,
+      "end": 16.92,
+      "prob": 0.999
+    },
+    {
+      "text": "seu",
+      "start": 16.92,
+      "end": 17.08,
+      "prob": 1.0
+    },
+    {
+      "text": "canto",
+      "start": 17.08,
+      "end": 17.66,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 17.66,
+      "end": 17.708,
+      "prob": 0.727
+    },
+    {
+      "text": "você",
+      "start": 18.16,
+      "end": 18.34,
+      "prob": 1.0
+    },
+    {
+      "text": "sai",
+      "start": 18.34,
+      "end": 18.58,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 18.58,
+      "end": 18.72,
+      "prob": 0.668
+    },
+    {
+      "text": "o",
+      "start": 18.72,
+      "end": 18.76,
+      "prob": 0.999
+    },
+    {
+      "text": "trabalho",
+      "start": 18.76,
+      "end": 19.16,
+      "prob": 1.0
+    },
+    {
+      "text": "ou",
+      "start": 19.16,
+      "end": 19.38,
+      "prob": 0.999
+    },
+    {
+      "text": "para",
+      "start": 19.38,
+      "end": 19.52,
+      "prob": 0.981
+    },
+    {
+      "text": "a",
+      "start": 19.52,
+      "end": 19.66,
+      "prob": 0.981
+    },
+    {
+      "text": "aula",
+      "start": 19.66,
+      "end": 19.94,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 19.94,
+      "end": 20.045,
+      "prob": 0.988
+    },
+    {
+      "text": "em",
+      "start": 20.56,
+      "end": 20.68,
+      "prob": 0.999
+    },
+    {
+      "text": "5",
+      "start": 20.68,
+      "end": 20.92,
+      "prob": 0.632
+    },
+    {
+      "text": "minutos",
+      "start": 20.92,
+      "end": 21.22,
+      "prob": 0.999
+    },
+    {
+      "text": "já",
+      "start": 21.22,
+      "end": 21.4,
+      "prob": 0.999
+    },
+    {
+      "text": "está",
+      "start": 21.4,
+      "end": 21.5,
+      "prob": 0.892
+    },
+    {
+      "text": "na",
+      "start": 21.5,
+      "end": 21.64,
+      "prob": 0.999
+    },
+    {
+      "text": "USP",
+      "start": 21.64,
+      "end": 21.831,
+      "prob": 0.995
+    },
+    {
+      "text": "Se",
+      "start": 22.193,
+      "end": 22.64,
+      "prob": 0.974
+    },
+    {
+      "text": "for",
+      "start": 22.64,
+      "end": 22.82,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 22.82,
+      "end": 22.94,
+      "prob": 0.876
+    },
+    {
+      "text": "NIP,",
+      "start": 22.94,
+      "end": 23.22,
+      "prob": 0.922
+    },
+    {
+      "text": "3",
+      "start": 23.74,
+      "end": 23.94,
+      "prob": 0.997
+    },
+    {
+      "text": "minutos",
+      "start": 23.94,
+      "end": 24.48,
+      "prob": 1.0
+    },
+    {
+      "text": "No",
+      "start": 25.296,
+      "end": 25.345,
+      "prob": 0.964
+    },
+    {
+      "text": "fim",
+      "start": 25.345,
+      "end": 25.445,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 25.445,
+      "end": 25.585,
+      "prob": 0.999
+    },
+    {
+      "text": "tarde",
+      "start": 25.585,
+      "end": 25.825,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 25.825,
+      "end": 26.065,
+      "prob": 0.875
+    },
+    {
+      "text": "volta",
+      "start": 26.065,
+      "end": 26.445,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 26.445,
+      "end": 26.585,
+      "prob": 0.993
+    },
+    {
+      "text": "as",
+      "start": 26.585,
+      "end": 26.685,
+      "prob": 1.0
+    },
+    {
+      "text": "crianças",
+      "start": 26.685,
+      "end": 26.925,
+      "prob": 1.0
+    },
+    {
+      "text": "vão",
+      "start": 26.925,
+      "end": 27.125,
+      "prob": 1.0
+    },
+    {
+      "text": "direto",
+      "start": 27.125,
+      "end": 27.525,
+      "prob": 0.999
+    },
+    {
+      "text": "para",
+      "start": 27.525,
+      "end": 27.665,
+      "prob": 0.725
+    },
+    {
+      "text": "a",
+      "start": 27.665,
+      "end": 27.725,
+      "prob": 0.989
+    },
+    {
+      "text": "brinquedoteca,",
+      "start": 27.725,
+      "end": 28.408,
+      "prob": 0.993
+    },
+    {
+      "text": "enquanto",
+      "start": 28.987,
+      "end": 29.165,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 29.165,
+      "end": 29.425,
+      "prob": 1.0
+    },
+    {
+      "text": "passa",
+      "start": 29.425,
+      "end": 29.665,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 29.665,
+      "end": 29.785,
+      "prob": 1.0
+    },
+    {
+      "text": "academia",
+      "start": 29.785,
+      "end": 30.205,
+      "prob": 0.998
+    },
+    {
+      "text": "do",
+      "start": 30.205,
+      "end": 30.445,
+      "prob": 0.996
+    },
+    {
+      "text": "condomínio.",
+      "start": 30.445,
+      "end": 30.965,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 31.64,
+      "end": 31.685,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 31.685,
+      "end": 31.765,
+      "prob": 0.999
+    },
+    {
+      "text": "fim",
+      "start": 31.765,
+      "end": 31.885,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 31.885,
+      "end": 31.985,
+      "prob": 0.999
+    },
+    {
+      "text": "semana?",
+      "start": 31.985,
+      "end": 32.365,
+      "prob": 1.0
+    },
+    {
+      "text": "Vai",
+      "start": 32.878,
+      "end": 32.965,
+      "prob": 0.999
+    },
+    {
+      "text": "ter",
+      "start": 32.965,
+      "end": 33.105,
+      "prob": 1.0
+    },
+    {
+      "text": "piscina,",
+      "start": 33.105,
+      "end": 33.885,
+      "prob": 1.0
+    },
+    {
+      "text": "ou",
+      "start": 34.264,
+      "end": 34.365,
+      "prob": 1.0
+    },
+    {
+      "text": "então",
+      "start": 34.365,
+      "end": 34.525,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 34.525,
+      "end": 34.705,
+      "prob": 0.999
+    },
+    {
+      "text": "passeio",
+      "start": 34.705,
+      "end": 35.105,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 35.105,
+      "end": 35.245,
+      "prob": 1.0
+    },
+    {
+      "text": "Parque",
+      "start": 35.245,
+      "end": 35.505,
+      "prob": 0.95
+    },
+    {
+      "text": "Vila",
+      "start": 35.505,
+      "end": 35.725,
+      "prob": 0.991
+    },
+    {
+      "text": "Lobos,",
+      "start": 35.725,
+      "end": 36.125,
+      "prob": 0.929
+    },
+    {
+      "text": "que",
+      "start": 36.165,
+      "end": 36.265,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 36.265,
+      "end": 36.325,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 36.325,
+      "end": 36.445,
+      "prob": 0.966
+    },
+    {
+      "text": "nove",
+      "start": 36.445,
+      "end": 36.765,
+      "prob": 0.646
+    },
+    {
+      "text": "minutos",
+      "start": 36.765,
+      "end": 37.125,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 37.125,
+      "end": 37.405,
+      "prob": 0.996
+    },
+    {
+      "text": "empreendimento.",
+      "start": 37.405,
+      "end": 38.225,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 38.747,
+      "end": 38.805,
+      "prob": 1.0
+    },
+    {
+      "text": "sabe",
+      "start": 38.805,
+      "end": 38.985,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 38.985,
+      "end": 39.065,
+      "prob": 0.998
+    },
+    {
+      "text": "melhor?",
+      "start": 39.065,
+      "end": 39.265,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 39.953,
+      "end": 40.025,
+      "prob": 1.0
+    },
+    {
+      "text": "parcela",
+      "start": 40.025,
+      "end": 40.405,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 40.405,
+      "end": 40.625,
+      "prob": 0.999
+    },
+    {
+      "text": "dia",
+      "start": 40.625,
+      "end": 40.785,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 40.785,
+      "end": 40.925,
+      "prob": 0.741
+    },
+    {
+      "text": "dia",
+      "start": 40.925,
+      "end": 41.025,
+      "prob": 1.0
+    },
+    {
+      "text": "pode",
+      "start": 41.025,
+      "end": 41.265,
+      "prob": 1.0
+    },
+    {
+      "text": "ficar",
+      "start": 41.265,
+      "end": 41.505,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 41.505,
+      "end": 41.645,
+      "prob": 0.999
+    },
+    {
+      "text": "lugar",
+      "start": 41.645,
+      "end": 41.825,
+      "prob": 0.994
+    },
+    {
+      "text": "do",
+      "start": 41.825,
+      "end": 41.985,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 41.985,
+      "end": 42.205,
+      "prob": 1.0
+    },
+    {
+      "text": "aluguel.",
+      "start": 42.205,
+      "end": 42.625,
+      "prob": 1.0
+    },
+    {
+      "text": "Ou",
+      "start": 44.116,
+      "end": 44.245,
+      "prob": 0.999
+    },
+    {
+      "text": "seja,",
+      "start": 44.245,
+      "end": 44.585,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 45.102,
+      "end": 45.185,
+      "prob": 1.0
+    },
+    {
+      "text": "troca,",
+      "start": 45.185,
+      "end": 45.805,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 46.248,
+      "end": 46.405,
+      "prob": 1.0
+    },
+    {
+      "text": "soma.",
+      "start": 46.405,
+      "end": 47.005,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 47.622,
+      "end": 47.665,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa",
+      "start": 47.665,
+      "end": 47.905,
+      "prob": 0.998
+    },
+    {
+      "text": "esperar",
+      "start": 47.905,
+      "end": 48.425,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 48.425,
+      "end": 48.985,
+      "prob": 0.949
+    },
+    {
+      "text": "conseguir",
+      "start": 48.985,
+      "end": 49.385,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 49.385,
+      "end": 49.525,
+      "prob": 0.949
+    },
+    {
+      "text": "valor",
+      "start": 49.525,
+      "end": 49.785,
+      "prob": 1.0
+    },
+    {
+      "text": "inteiro",
+      "start": 49.785,
+      "end": 50.225,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 50.225,
+      "end": 50.405,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 50.405,
+      "end": 50.585,
+      "prob": 1.0
+    },
+    {
+      "text": "entrada.",
+      "start": 50.585,
+      "end": 50.985,
+      "prob": 1.0
+    },
+    {
+      "text": "Aqui,",
+      "start": 51.741,
+      "end": 52.115,
+      "prob": 0.944
+    },
+    {
+      "text": "a",
+      "start": 52.335,
+      "end": 52.615,
+      "prob": 0.996
+    },
+    {
+      "text": "gente",
+      "start": 52.615,
+      "end": 52.715,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue",
+      "start": 52.715,
+      "end": 53.115,
+      "prob": 1.0
+    },
+    {
+      "text": "parcelar",
+      "start": 53.115,
+      "end": 53.895,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 53.895,
+      "end": 54.075,
+      "prob": 0.999
+    },
+    {
+      "text": "entrada",
+      "start": 54.075,
+      "end": 54.455,
+      "prob": 1.0
+    },
+    {
+      "text": "antes",
+      "start": 54.455,
+      "end": 55.055,
+      "prob": 0.983
+    },
+    {
+      "text": "de",
+      "start": 55.055,
+      "end": 55.215,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 55.215,
+      "end": 55.435,
+      "prob": 0.992
+    },
+    {
+      "text": "receber",
+      "start": 55.435,
+      "end": 55.915,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 55.915,
+      "end": 56.115,
+      "prob": 0.999
+    },
+    {
+      "text": "sua",
+      "start": 56.115,
+      "end": 56.235,
+      "prob": 0.999
+    },
+    {
+      "text": "chave.",
+      "start": 56.235,
+      "end": 56.587,
+      "prob": 1.0
+    },
+    {
+      "text": "Então,",
+      "start": 57.316,
+      "end": 57.675,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 58.351,
+      "end": 58.435,
+      "prob": 1.0
+    },
+    {
+      "text": "fácil,",
+      "start": 58.435,
+      "end": 59.015,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 59.391,
+      "end": 59.495,
+      "prob": 1.0
+    },
+    {
+      "text": "rápido",
+      "start": 59.495,
+      "end": 59.995,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 59.995,
+      "end": 60.335,
+      "prob": 0.994
+    },
+    {
+      "text": "é",
+      "start": 60.335,
+      "end": 60.475,
+      "prob": 1.0
+    },
+    {
+      "text": "simples.",
+      "start": 60.475,
+      "end": 60.975,
+      "prob": 1.0
+    },
+    {
+      "text": "Tudo",
+      "start": 61.752,
+      "end": 61.875,
+      "prob": 1.0
+    },
+    {
+      "text": "isso",
+      "start": 61.875,
+      "end": 62.115,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 62.115,
+      "end": 62.235,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 62.235,
+      "end": 62.355,
+      "prob": 0.84
+    },
+    {
+      "text": "Atmosfera",
+      "start": 62.355,
+      "end": 62.935,
+      "prob": 0.988
+    },
+    {
+      "text": "da",
+      "start": 62.935,
+      "end": 63.075,
+      "prob": 0.989
+    },
+    {
+      "text": "Curi.",
+      "start": 63.075,
+      "end": 63.455,
+      "prob": 0.667
+    },
+    {
+      "text": "Você",
+      "start": 64.057,
+      "end": 64.095,
+      "prob": 0.714
+    },
+    {
+      "text": "gostou",
+      "start": 64.095,
+      "end": 64.355,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 64.355,
+      "end": 64.495,
+      "prob": 0.995
+    },
+    {
+      "text": "dia?",
+      "start": 64.495,
+      "end": 64.775,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 65.035,
+      "end": 65.435,
+      "prob": 1.0
+    },
+    {
+      "text": "comenta",
+      "start": 65.435,
+      "end": 65.795,
+      "prob": 0.854
+    },
+    {
+      "text": "a",
+      "start": 65.795,
+      "end": 65.915,
+      "prob": 0.963
+    },
+    {
+      "text": "atmosfera",
+      "start": 65.915,
+      "end": 66.715,
+      "prob": 0.975
+    },
+    {
+      "text": "que",
+      "start": 66.715,
+      "end": 66.801,
+      "prob": 0.773
+    },
+    {
+      "text": "eu",
+      "start": 67.355,
+      "end": 67.435,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 67.435,
+      "end": 67.515,
+      "prob": 1.0
+    },
+    {
+      "text": "mostro",
+      "start": 67.515,
+      "end": 67.835,
+      "prob": 0.998
+    },
+    {
+      "text": "se",
+      "start": 67.835,
+      "end": 67.935,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 67.935,
+      "end": 68.035,
+      "prob": 0.998
+    },
+    {
+      "text": "cabe",
+      "start": 68.035,
+      "end": 68.235,
+      "prob": 0.999
+    },
+    {
+      "text": "no",
+      "start": 68.235,
+      "end": 68.375,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 68.375,
+      "end": 68.515,
+      "prob": 1.0
+    },
+    {
+      "text": "bolso.",
+      "start": 68.515,
+      "end": 68.835,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.445,
+      "end": 6.18,
+      "text": "Imagina acordar, abrir a varanda e a primeira coisa que você vê é o verde"
+    },
+    {
+      "start": 6.18,
+      "end": 12.1,
+      "text": "Agora imagina isso todo dia, café na mão, sem barulho de avenida"
+    },
+    {
+      "start": 12.729,
+      "end": 17.66,
+      "text": "Enquanto isso as crianças acordam no quarto delas com beliche, cada uma no seu canto"
+    },
+    {
+      "start": 17.66,
+      "end": 21.831,
+      "text": "E você sai para o trabalho ou para a aula e em 5 minutos já está na USP"
+    },
+    {
+      "start": 22.193,
+      "end": 24.48,
+      "text": "Se for o NIP, 3 minutos"
+    },
+    {
+      "start": 25.296,
+      "end": 28.408,
+      "text": "No fim da tarde você volta e as crianças vão direto para a brinquedoteca,"
+    },
+    {
+      "start": 28.987,
+      "end": 30.965,
+      "text": "enquanto você passa na academia do condomínio."
+    },
+    {
+      "start": 31.64,
+      "end": 32.365,
+      "text": "E no fim de semana?"
+    },
+    {
+      "start": 32.878,
+      "end": 36.125,
+      "text": "Vai ter piscina, ou então um passeio no Parque Vila Lobos,"
+    },
+    {
+      "start": 36.165,
+      "end": 38.225,
+      "text": "que é a nove minutos desse empreendimento."
+    },
+    {
+      "start": 38.747,
+      "end": 39.265,
+      "text": "E sabe o melhor?"
+    },
+    {
+      "start": 39.953,
+      "end": 42.625,
+      "text": "A parcela desse dia a dia pode ficar no lugar do seu aluguel."
+    },
+    {
+      "start": 44.116,
+      "end": 47.005,
+      "text": "Ou seja, é troca, não soma."
+    },
+    {
+      "start": 47.622,
+      "end": 50.985,
+      "text": "Não precisa esperar para conseguir o valor inteiro da sua entrada."
+    },
+    {
+      "start": 51.741,
+      "end": 56.587,
+      "text": "Aqui, a gente consegue parcelar a entrada antes de você receber a sua chave."
+    },
+    {
+      "start": 57.316,
+      "end": 60.975,
+      "text": "Então, é fácil, é rápido e é simples."
+    },
+    {
+      "start": 61.752,
+      "end": 63.455,
+      "text": "Tudo isso é o Atmosfera da Curi."
+    },
+    {
+      "start": 64.057,
+      "end": 64.775,
+      "text": "Você gostou desse dia?"
+    },
+    {
+      "start": 65.035,
+      "end": 68.835,
+      "text": "Então comenta a atmosfera que eu te mostro se ele cabe no seu bolso."
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -22.0,
+      -20.4
+    ],
+    "mix_db": -21.3,
+    "used": "mix",
+    "noise_db": -33.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 28
+  },
+  "timing": {
+    "audio_s": 1.08,
+    "whisper_s": 93.91,
+    "total_s": 95.0
+  },
+  "voice_seconds": 54.49
+}

@@ -1,0 +1,195 @@
+{
+  "title": "Atmosfera Jaguare II",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 6.5,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 13.7,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 20.8,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 29.5,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 37.2,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 45.5,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 55.0,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 3.1,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 22.7,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 25.05,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 31.4,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 33.0,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 33.85,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 34.800000000000004,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 35.75,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 37.45,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 41.800000000000004,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 49.300000000000004,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 10.7,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 11.0,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 11.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 11.6,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 18.2,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 38.0,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 39.4,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 40.3,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 42.4,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 49.9,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 27.15,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/cash.wav",
+      "at": 51.2,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 55.6,
+      "db": -18
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/atm.html",
+      "start": 0,
+      "end": 60.0
+    }
+  ]
+}

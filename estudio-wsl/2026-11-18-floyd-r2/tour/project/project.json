@@ -1,0 +1,130 @@
+{
+  "title": "floyd r2 tour",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 0.15000000000000002,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 0.55,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 4.77,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 5.17,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 7.069999999999999,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 7.47,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 13.97,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 14.37,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 20.84,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 21.24,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 27.57,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 27.97,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 38.019999999999996,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 38.42,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 43.629999999999995,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 44.03,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 52.5,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 52.900000000000006,
+      "db": -18
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/fr2.html",
+      "start": 0,
+      "end": 54.8
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-05-teste-rapido/edit/cut.mp4",
+  "source_sig": "4905310:1793904607789098500",
+  "source_sha256": "6ed9700b5fc40988636dc09b7e8138e8b745103a9e1963a875f8d32878366f3a",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "cut",
+  "duration": 23.6,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Procurando",
+      "start": 0.0,
+      "end": 0.38,
+      "prob": 0.831
+    },
+    {
+      "text": "imóvel",
+      "start": 0.38,
+      "end": 0.82,
+      "prob": 0.987
+    },
+    {
+      "text": "na",
+      "start": 0.82,
+      "end": 0.94,
+      "prob": 0.992
+    },
+    {
+      "text": "planta.",
+      "start": 0.94,
+      "end": 1.32,
+      "prob": 1.0
+    },
+    {
+      "text": "Um",
+      "start": 1.36,
+      "end": 1.46,
+      "prob": 0.513
+    },
+    {
+      "text": "imóvel",
+      "start": 1.46,
+      "end": 1.62,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 1.62,
+      "end": 1.74,
+      "prob": 0.999
+    },
+    {
+      "text": "300",
+      "start": 1.74,
+      "end": 2.28,
+      "prob": 0.812
+    },
+    {
+      "text": "pau",
+      "start": 2.28,
+      "end": 2.64,
+      "prob": 0.613
+    },
+    {
+      "text": "paga",
+      "start": 2.64,
+      "end": 2.94,
+      "prob": 0.744
+    },
+    {
+      "text": "10",
+      "start": 2.94,
+      "end": 3.4,
+      "prob": 0.931
+    },
+    {
+      "text": "contos",
+      "start": 3.4,
+      "end": 3.86,
+      "prob": 0.663
+    },
+    {
+      "text": "pra",
+      "start": 3.86,
+      "end": 4.04,
+      "prob": 0.645
+    },
+    {
+      "text": "garantir",
+      "start": 4.04,
+      "end": 4.36,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 4.36,
+      "end": 4.42,
+      "prob": 0.985
+    },
+    {
+      "text": "imóvel.",
+      "start": 4.42,
+      "end": 4.7,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 4.86,
+      "end": 4.92,
+      "prob": 0.997
+    },
+    {
+      "text": "nos",
+      "start": 5.274,
+      "end": 5.4,
+      "prob": 0.968
+    },
+    {
+      "text": "próximos",
+      "start": 5.4,
+      "end": 5.82,
+      "prob": 1.0
+    },
+    {
+      "text": "3",
+      "start": 5.82,
+      "end": 6.04,
+      "prob": 0.772
+    },
+    {
+      "text": "anos,",
+      "start": 6.04,
+      "end": 6.42,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 6.46,
+      "end": 6.58,
+      "prob": 0.994
+    },
+    {
+      "text": "tem",
+      "start": 6.58,
+      "end": 6.68,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 6.68,
+      "end": 6.76,
+      "prob": 1.0
+    },
+    {
+      "text": "pagar",
+      "start": 6.76,
+      "end": 6.94,
+      "prob": 1.0
+    },
+    {
+      "text": "só",
+      "start": 6.94,
+      "end": 7.12,
+      "prob": 0.999
+    },
+    {
+      "text": "30%",
+      "start": 7.12,
+      "end": 7.82,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 7.82,
+      "end": 7.94,
+      "prob": 0.997
+    },
+    {
+      "text": "imóvel.",
+      "start": 7.94,
+      "end": 8.14,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 8.2,
+      "end": 8.28,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 8.28,
+      "end": 8.42,
+      "prob": 0.484
+    },
+    {
+      "text": "tem",
+      "start": 8.42,
+      "end": 8.56,
+      "prob": 1.0
+    },
+    {
+      "text": "3",
+      "start": 8.56,
+      "end": 8.78,
+      "prob": 1.0
+    },
+    {
+      "text": "anos",
+      "start": 8.78,
+      "end": 8.96,
+      "prob": 0.999
+    },
+    {
+      "text": "pra",
+      "start": 8.96,
+      "end": 9.06,
+      "prob": 0.998
+    },
+    {
+      "text": "pagar",
+      "start": 9.06,
+      "end": 9.28,
+      "prob": 1.0
+    },
+    {
+      "text": "100",
+      "start": 9.28,
+      "end": 9.62,
+      "prob": 0.974
+    },
+    {
+      "text": "mil.",
+      "start": 9.62,
+      "end": 9.82,
+      "prob": 0.996
+    },
+    {
+      "text": "Então",
+      "start": 9.96,
+      "end": 10.04,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 10.04,
+      "end": 10.14,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 10.14,
+      "end": 10.24,
+      "prob": 0.996
+    },
+    {
+      "text": "pagando",
+      "start": 10.24,
+      "end": 10.5,
+      "prob": 1.0
+    },
+    {
+      "text": "ali",
+      "start": 10.5,
+      "end": 10.6,
+      "prob": 0.898
+    },
+    {
+      "text": "parcelinha",
+      "start": 10.6,
+      "end": 11.06,
+      "prob": 0.98
+    },
+    {
+      "text": "mensal",
+      "start": 11.06,
+      "end": 11.4,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 11.4,
+      "end": 11.56,
+      "prob": 1.0
+    },
+    {
+      "text": "1.250",
+      "start": 11.939,
+      "end": 12.64,
+      "prob": 0.625
+    },
+    {
+      "text": "reais",
+      "start": 12.64,
+      "end": 13.3,
+      "prob": 0.991
+    },
+    {
+      "text": "e",
+      "start": 13.986,
+      "end": 14.28,
+      "prob": 0.578
+    },
+    {
+      "text": "vai",
+      "start": 14.28,
+      "end": 14.46,
+      "prob": 0.924
+    },
+    {
+      "text": "fazendo.",
+      "start": 14.46,
+      "end": 14.72,
+      "prob": 0.96
+    },
+    {
+      "text": "Daqui",
+      "start": 14.84,
+      "end": 15.1,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 15.1,
+      "end": 15.2,
+      "prob": 0.998
+    },
+    {
+      "text": "3",
+      "start": 15.2,
+      "end": 15.38,
+      "prob": 1.0
+    },
+    {
+      "text": "anos,",
+      "start": 15.38,
+      "end": 15.54,
+      "prob": 0.999
+    },
+    {
+      "text": "quando",
+      "start": 15.58,
+      "end": 15.68,
+      "prob": 0.996
+    },
+    {
+      "text": "ele",
+      "start": 15.68,
+      "end": 15.78,
+      "prob": 1.0
+    },
+    {
+      "text": "ficar",
+      "start": 15.78,
+      "end": 15.94,
+      "prob": 0.963
+    },
+    {
+      "text": "pronto,",
+      "start": 15.94,
+      "end": 16.16,
+      "prob": 0.99
+    },
+    {
+      "text": "ou",
+      "start": 16.26,
+      "end": 16.34,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 16.34,
+      "end": 16.58,
+      "prob": 1.0
+    },
+    {
+      "text": "vende,",
+      "start": 16.58,
+      "end": 16.86,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 16.94,
+      "end": 16.98,
+      "prob": 0.77
+    },
+    {
+      "text": "ele",
+      "start": 16.98,
+      "end": 17.06,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 17.06,
+      "end": 17.16,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 17.16,
+      "end": 17.28,
+      "prob": 1.0
+    },
+    {
+      "text": "vale",
+      "start": 17.28,
+      "end": 17.46,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 17.46,
+      "end": 17.6,
+      "prob": 1.0
+    },
+    {
+      "text": "300,",
+      "start": 17.6,
+      "end": 17.92,
+      "prob": 0.995
+    },
+    {
+      "text": "350,",
+      "start": 18.04,
+      "end": 18.3,
+      "prob": 0.989
+    },
+    {
+      "text": "ele",
+      "start": 18.54,
+      "end": 18.62,
+      "prob": 0.984
+    },
+    {
+      "text": "vale",
+      "start": 18.62,
+      "end": 18.72,
+      "prob": 0.992
+    },
+    {
+      "text": "uns",
+      "start": 18.72,
+      "end": 18.84,
+      "prob": 0.916
+    },
+    {
+      "text": "400,",
+      "start": 18.84,
+      "end": 19.16,
+      "prob": 0.998
+    },
+    {
+      "text": "500,",
+      "start": 19.5,
+      "end": 19.64,
+      "prob": 0.82
+    },
+    {
+      "text": "depende",
+      "start": 19.94,
+      "end": 20.16,
+      "prob": 0.76
+    },
+    {
+      "text": "do",
+      "start": 20.16,
+      "end": 20.32,
+      "prob": 0.989
+    },
+    {
+      "text": "lugar,",
+      "start": 20.32,
+      "end": 20.46,
+      "prob": 0.999
+    },
+    {
+      "text": "500,",
+      "start": 20.56,
+      "end": 20.88,
+      "prob": 0.999
+    },
+    {
+      "text": "tal.",
+      "start": 21.08,
+      "end": 21.14,
+      "prob": 0.294
+    },
+    {
+      "text": "Ou",
+      "start": 21.2,
+      "end": 21.34,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 21.34,
+      "end": 21.7,
+      "prob": 1.0
+    },
+    {
+      "text": "pega",
+      "start": 21.7,
+      "end": 22.16,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 22.16,
+      "end": 22.26,
+      "prob": 0.974
+    },
+    {
+      "text": "financiamento,",
+      "start": 22.26,
+      "end": 22.8,
+      "prob": 1.0
+    },
+    {
+      "text": "paga",
+      "start": 22.92,
+      "end": 23.16,
+      "prob": 1.0
+    },
+    {
+      "text": "ele.",
+      "start": 23.16,
+      "end": 23.42,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.32,
+      "text": "Procurando imóvel na planta."
+    },
+    {
+      "start": 1.36,
+      "end": 3.86,
+      "text": "Um imóvel de 300 pau paga 10 contos"
+    },
+    {
+      "start": 3.86,
+      "end": 4.7,
+      "text": "pra garantir o imóvel."
+    },
+    {
+      "start": 4.86,
+      "end": 6.42,
+      "text": "E nos próximos 3 anos,"
+    },
+    {
+      "start": 6.46,
+      "end": 8.14,
+      "text": "você tem que pagar só 30% do imóvel."
+    },
+    {
+      "start": 8.2,
+      "end": 9.82,
+      "text": "Então você tem 3 anos pra pagar 100 mil."
+    },
+    {
+      "start": 9.96,
+      "end": 11.4,
+      "text": "Então você vai pagando ali parcelinha mensal"
+    },
+    {
+      "start": 11.4,
+      "end": 14.72,
+      "text": "de 1.250 reais e vai fazendo."
+    },
+    {
+      "start": 14.84,
+      "end": 16.16,
+      "text": "Daqui a 3 anos, quando ele ficar pronto,"
+    },
+    {
+      "start": 16.26,
+      "end": 16.86,
+      "text": "ou você vende,"
+    },
+    {
+      "start": 16.94,
+      "end": 18.3,
+      "text": "que ele já não vale mais 300, 350,"
+    },
+    {
+      "start": 18.54,
+      "end": 19.64,
+      "text": "ele vale uns 400, 500,"
+    },
+    {
+      "start": 19.94,
+      "end": 21.14,
+      "text": "depende do lugar, 500, tal."
+    },
+    {
+      "start": 21.2,
+      "end": 23.42,
+      "text": "Ou você pega um financiamento, paga ele."
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.8,
+      -16.8
+    ],
+    "mix_db": -16.8,
+    "used": "mix",
+    "noise_db": -21.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 3
+  },
+  "timing": {
+    "audio_s": 0.57,
+    "whisper_s": 52.97,
+    "total_s": 53.55
+  },
+  "voice_seconds": 22.31
+}

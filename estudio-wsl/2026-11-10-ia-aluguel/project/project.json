@@ -1,0 +1,180 @@
+{
+  "title": "ia-aluguel",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 7.7,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 11.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 17.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 24.7,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 27.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 35.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 39.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 43.4,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 47.9,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 3.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 15.899999999999999,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 30.0,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 30.9,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 33.0,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 35.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 36.6,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 37.2,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 25.150000000000002,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 44.099999999999994,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 5.6,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 7.8999999999999995,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 11.5,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 13.299999999999999,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 18.0,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 27.5,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 35.45,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 39.5,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 48.4,
+      "db": -28
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/ia-aluguel.html",
+      "start": 0,
+      "end": 55.033333
+    }
+  ]
+}

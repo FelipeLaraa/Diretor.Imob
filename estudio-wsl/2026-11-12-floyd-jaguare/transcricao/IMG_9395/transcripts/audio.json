@@ -1,0 +1,312 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/transcricao/IMG_9395/audio.wav",
+  "source_sig": "613796:1794509841888148470",
+  "source_sha256": "eb37cbaf2e63f40455f8e932e4f5ddc75cbd637dbc607748563120a69c0c8384",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 19.179,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "é",
+      "start": 0.0,
+      "end": 0.0,
+      "prob": 0.045
+    },
+    {
+      "text": "uma",
+      "start": 0.0,
+      "end": 0.08,
+      "prob": 0.971
+    },
+    {
+      "text": "ótima",
+      "start": 0.08,
+      "end": 0.38,
+      "prob": 0.989
+    },
+    {
+      "text": "opção",
+      "start": 0.38,
+      "end": 0.7,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 0.7,
+      "end": 0.84,
+      "prob": 0.998
+    },
+    {
+      "text": "investimento",
+      "start": 0.84,
+      "end": 1.44,
+      "prob": 0.992
+    },
+    {
+      "text": "para",
+      "start": 1.44,
+      "end": 1.62,
+      "prob": 0.934
+    },
+    {
+      "text": "você",
+      "start": 1.62,
+      "end": 2.04,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 2.04,
+      "end": 2.168,
+      "prob": 0.935
+    },
+    {
+      "text": "procura",
+      "start": 2.54,
+      "end": 3.24,
+      "prob": 0.995
+    },
+    {
+      "text": "ter",
+      "start": 3.618,
+      "end": 4.3,
+      "prob": 0.912
+    },
+    {
+      "text": "uma",
+      "start": 4.3,
+      "end": 4.46,
+      "prob": 0.999
+    },
+    {
+      "text": "rentabilidade",
+      "start": 4.46,
+      "end": 5.12,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 5.12,
+      "end": 5.32,
+      "prob": 0.987
+    },
+    {
+      "text": "imóveis",
+      "start": 5.32,
+      "end": 5.769,
+      "prob": 0.989
+    },
+    {
+      "text": "próximo",
+      "start": 6.66,
+      "end": 6.98,
+      "prob": 0.652
+    },
+    {
+      "text": "aqui",
+      "start": 6.98,
+      "end": 7.26,
+      "prob": 0.925
+    },
+    {
+      "text": "ao",
+      "start": 7.26,
+      "end": 7.38,
+      "prob": 0.774
+    },
+    {
+      "text": "Parque",
+      "start": 7.38,
+      "end": 7.68,
+      "prob": 0.802
+    },
+    {
+      "text": "Vila",
+      "start": 7.68,
+      "end": 7.9,
+      "prob": 0.916
+    },
+    {
+      "text": "Lobos",
+      "start": 7.9,
+      "end": 8.28,
+      "prob": 0.683
+    },
+    {
+      "text": "Marginal",
+      "start": 8.28,
+      "end": 8.76,
+      "prob": 0.917
+    },
+    {
+      "text": "Pinheiro",
+      "start": 8.76,
+      "end": 9.2,
+      "prob": 0.97
+    },
+    {
+      "text": "Estação",
+      "start": 9.2,
+      "end": 9.66,
+      "prob": 0.683
+    },
+    {
+      "text": "Vila",
+      "start": 9.66,
+      "end": 9.94,
+      "prob": 0.978
+    },
+    {
+      "text": "Lobos",
+      "start": 9.94,
+      "end": 10.357,
+      "prob": 0.979
+    },
+    {
+      "text": "tendo",
+      "start": 10.677,
+      "end": 10.921,
+      "prob": 0.843
+    },
+    {
+      "text": "fácil",
+      "start": 11.349,
+      "end": 11.54,
+      "prob": 0.864
+    },
+    {
+      "text": "acesso",
+      "start": 11.54,
+      "end": 11.96,
+      "prob": 0.987
+    },
+    {
+      "text": "tanto",
+      "start": 11.96,
+      "end": 12.32,
+      "prob": 0.934
+    },
+    {
+      "text": "sentido",
+      "start": 12.934,
+      "end": 13.36,
+      "prob": 0.864
+    },
+    {
+      "text": "norte",
+      "start": 13.8,
+      "end": 14.16,
+      "prob": 0.574
+    },
+    {
+      "text": "quanto",
+      "start": 14.16,
+      "end": 14.7,
+      "prob": 0.952
+    },
+    {
+      "text": "sentido",
+      "start": 14.7,
+      "end": 15.14,
+      "prob": 0.752
+    },
+    {
+      "text": "sul",
+      "start": 15.14,
+      "end": 15.5,
+      "prob": 0.689
+    },
+    {
+      "text": "vem",
+      "start": 16.313,
+      "end": 16.42,
+      "prob": 0.811
+    },
+    {
+      "text": "falar",
+      "start": 16.42,
+      "end": 16.7,
+      "prob": 0.988
+    },
+    {
+      "text": "comigo",
+      "start": 16.7,
+      "end": 17.1,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 17.1,
+      "end": 17.3,
+      "prob": 0.997
+    },
+    {
+      "text": "eu",
+      "start": 17.3,
+      "end": 17.36,
+      "prob": 0.998
+    },
+    {
+      "text": "vou",
+      "start": 17.36,
+      "end": 17.5,
+      "prob": 0.999
+    },
+    {
+      "text": "te",
+      "start": 17.5,
+      "end": 17.6,
+      "prob": 0.987
+    },
+    {
+      "text": "passar",
+      "start": 17.6,
+      "end": 17.86,
+      "prob": 0.976
+    },
+    {
+      "text": "mais",
+      "start": 17.86,
+      "end": 18.08,
+      "prob": 0.985
+    },
+    {
+      "text": "informações",
+      "start": 18.08,
+      "end": 18.58,
+      "prob": 0.997
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 18.58,
+      "text": "é uma ótima opção de investimento para você que procura ter uma rentabilidade com imóveis próximo aqui ao Parque Vila Lobos Marginal Pinheiro Estação Vila Lobos tendo fácil acesso tanto sentido norte quanto sentido sul vem falar comigo que eu vou te passar mais informações"
+    }
+  ],
+  "prompt": " Minha Casa Minha Vida, Atmosfera Jaguaré, Vila Lobos, Jaguaré, Cury, corretor Floyd, Ian Gabriel",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -20.8
+    ],
+    "noise_db": -28.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 10
+  },
+  "timing": {
+    "audio_s": 0.33,
+    "whisper_s": 42.71,
+    "total_s": 43.04
+  },
+  "voice_seconds": 15.26
+}

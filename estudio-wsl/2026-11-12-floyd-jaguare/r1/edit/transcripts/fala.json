@@ -1,0 +1,484 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r1/edit/fala.mp4",
+  "source_sig": "24509986:1794514202813619612",
+  "source_sha256": "1775393b1fb24fbd5c138cd9916634ac60d4fd39c1bdaa1e0985e47bd5f920a7",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "fala",
+  "duration": 22.846,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "São",
+      "start": 0.0,
+      "end": 0.24,
+      "prob": 0.96
+    },
+    {
+      "text": "apartamentos",
+      "start": 0.24,
+      "end": 0.92,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 0.92,
+      "end": 1.06,
+      "prob": 0.998
+    },
+    {
+      "text": "eu",
+      "start": 1.06,
+      "end": 1.14,
+      "prob": 0.999
+    },
+    {
+      "text": "consigo",
+      "start": 1.14,
+      "end": 1.46,
+      "prob": 1.0
+    },
+    {
+      "text": "formalizar",
+      "start": 1.46,
+      "end": 2.02,
+      "prob": 0.987
+    },
+    {
+      "text": "uma",
+      "start": 2.02,
+      "end": 2.14,
+      "prob": 0.998
+    },
+    {
+      "text": "proposta",
+      "start": 2.14,
+      "end": 2.66,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 2.66,
+      "end": 2.82,
+      "prob": 0.975
+    },
+    {
+      "text": "R$",
+      "start": 2.82,
+      "end": 3.44,
+      "prob": 0.718
+    },
+    {
+      "text": "800",
+      "start": 3.44,
+      "end": 3.44,
+      "prob": 0.75
+    },
+    {
+      "text": "de",
+      "start": 3.44,
+      "end": 3.84,
+      "prob": 0.792
+    },
+    {
+      "text": "entrada",
+      "start": 3.84,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 4.22,
+      "end": 4.313,
+      "prob": 0.028
+    },
+    {
+      "text": "o",
+      "start": 4.76,
+      "end": 4.86,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 4.86,
+      "end": 5.04,
+      "prob": 1.0
+    },
+    {
+      "text": "bacana",
+      "start": 5.04,
+      "end": 5.5,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 5.5,
+      "end": 5.62,
+      "prob": 0.979
+    },
+    {
+      "text": "que",
+      "start": 5.62,
+      "end": 5.68,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 5.68,
+      "end": 5.9,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue",
+      "start": 5.9,
+      "end": 6.3,
+      "prob": 0.998
+    },
+    {
+      "text": "até",
+      "start": 6.3,
+      "end": 6.48,
+      "prob": 0.99
+    },
+    {
+      "text": "100%",
+      "start": 6.48,
+      "end": 7.22,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 7.22,
+      "end": 7.42,
+      "prob": 0.999
+    },
+    {
+      "text": "financiamento",
+      "start": 7.42,
+      "end": 8.16,
+      "prob": 1.0
+    },
+    {
+      "text": "dependendo",
+      "start": 8.16,
+      "end": 8.74,
+      "prob": 0.858
+    },
+    {
+      "text": "da",
+      "start": 8.74,
+      "end": 8.88,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 8.88,
+      "end": 9.06,
+      "prob": 1.0
+    },
+    {
+      "text": "renda",
+      "start": 9.06,
+      "end": 9.436,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 9.797,
+      "end": 9.86,
+      "prob": 0.831
+    },
+    {
+      "text": "da",
+      "start": 9.86,
+      "end": 10.0,
+      "prob": 0.998
+    },
+    {
+      "text": "sua",
+      "start": 10.0,
+      "end": 10.18,
+      "prob": 0.999
+    },
+    {
+      "text": "simulação",
+      "start": 10.18,
+      "end": 10.78,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 10.78,
+      "end": 10.9,
+      "prob": 0.999
+    },
+    {
+      "text": "financiamento",
+      "start": 10.9,
+      "end": 11.46,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 11.46,
+      "end": 11.6,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 11.6,
+      "end": 11.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Caixa",
+      "start": 11.72,
+      "end": 12.02,
+      "prob": 0.762
+    },
+    {
+      "text": "Próximo",
+      "start": 12.335,
+      "end": 12.78,
+      "prob": 0.994
+    },
+    {
+      "text": "aqui",
+      "start": 12.78,
+      "end": 12.92,
+      "prob": 0.993
+    },
+    {
+      "text": "é",
+      "start": 12.92,
+      "end": 13.02,
+      "prob": 0.546
+    },
+    {
+      "text": "o",
+      "start": 13.02,
+      "end": 13.06,
+      "prob": 0.999
+    },
+    {
+      "text": "Parque",
+      "start": 13.06,
+      "end": 13.34,
+      "prob": 0.974
+    },
+    {
+      "text": "Villa-Lobos,",
+      "start": 13.34,
+      "end": 13.94,
+      "prob": 0.044
+    },
+    {
+      "text": "Marginal",
+      "start": 14.02,
+      "end": 14.46,
+      "prob": 0.997
+    },
+    {
+      "text": "Pinheiros,",
+      "start": 14.46,
+      "end": 14.88,
+      "prob": 0.473
+    },
+    {
+      "text": "Estação",
+      "start": 15.0,
+      "end": 15.32,
+      "prob": 0.958
+    },
+    {
+      "text": "Villa-Lobos",
+      "start": 15.32,
+      "end": 16.0,
+      "prob": 0.922
+    },
+    {
+      "text": "Tendo",
+      "start": 16.0,
+      "end": 16.28,
+      "prob": 0.912
+    },
+    {
+      "text": "fácil",
+      "start": 16.28,
+      "end": 16.68,
+      "prob": 0.995
+    },
+    {
+      "text": "acesso",
+      "start": 16.68,
+      "end": 17.1,
+      "prob": 1.0
+    },
+    {
+      "text": "tanto",
+      "start": 17.1,
+      "end": 17.42,
+      "prob": 0.969
+    },
+    {
+      "text": "no",
+      "start": 17.42,
+      "end": 17.76,
+      "prob": 0.607
+    },
+    {
+      "text": "sentido",
+      "start": 17.76,
+      "end": 18.1,
+      "prob": 0.991
+    },
+    {
+      "text": "norte",
+      "start": 18.1,
+      "end": 18.7,
+      "prob": 0.848
+    },
+    {
+      "text": "quanto",
+      "start": 18.7,
+      "end": 19.0,
+      "prob": 0.98
+    },
+    {
+      "text": "no",
+      "start": 19.0,
+      "end": 19.22,
+      "prob": 0.959
+    },
+    {
+      "text": "sentido",
+      "start": 19.22,
+      "end": 19.52,
+      "prob": 0.997
+    },
+    {
+      "text": "sul",
+      "start": 19.52,
+      "end": 19.84,
+      "prob": 0.998
+    },
+    {
+      "text": "Me",
+      "start": 20.127,
+      "end": 20.24,
+      "prob": 0.994
+    },
+    {
+      "text": "chame",
+      "start": 20.24,
+      "end": 20.48,
+      "prob": 0.91
+    },
+    {
+      "text": "aqui",
+      "start": 20.48,
+      "end": 20.78,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 20.78,
+      "end": 20.845,
+      "prob": 0.974
+    },
+    {
+      "text": "eu",
+      "start": 21.22,
+      "end": 21.3,
+      "prob": 0.999
+    },
+    {
+      "text": "vou",
+      "start": 21.3,
+      "end": 21.4,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 21.4,
+      "end": 21.5,
+      "prob": 0.999
+    },
+    {
+      "text": "passar",
+      "start": 21.5,
+      "end": 21.8,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 21.8,
+      "end": 21.94,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 21.94,
+      "end": 22.06,
+      "prob": 1.0
+    },
+    {
+      "text": "cenário",
+      "start": 22.06,
+      "end": 22.56,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.22,
+      "text": "São apartamentos que eu consigo formalizar uma proposta com R$ 800 de entrada"
+    },
+    {
+      "start": 4.22,
+      "end": 12.02,
+      "text": "E o mais bacana é que você consegue até 100% de financiamento dependendo da sua renda e da sua simulação de financiamento com a Caixa"
+    },
+    {
+      "start": 12.335,
+      "end": 16.0,
+      "text": "Próximo aqui é o Parque Villa-Lobos, Marginal Pinheiros, Estação Villa-Lobos"
+    },
+    {
+      "start": 16.0,
+      "end": 19.84,
+      "text": "Tendo fácil acesso tanto no sentido norte quanto no sentido sul"
+    },
+    {
+      "start": 20.127,
+      "end": 22.56,
+      "text": "Me chame aqui que eu vou te passar o seu cenário"
+    }
+  ],
+  "prompt": " Villa-Lobos, Marginal Pinheiros, Caixa, R$ 800, financiamento, Jaguaré",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -19.5,
+      -21.6
+    ],
+    "mix_db": -20.7,
+    "used": "mix",
+    "noise_db": -25.0,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 7
+  },
+  "timing": {
+    "audio_s": 1.45,
+    "whisper_s": 49.95,
+    "total_s": 51.4
+  },
+  "voice_seconds": 20.89
+}

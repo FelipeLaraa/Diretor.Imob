@@ -1,0 +1,174 @@
+{
+  "title": "Cury Villa Lobos v1",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "paper",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [
+    {
+      "type": "label",
+      "id": "a_cury",
+      "at": 10.1,
+      "exit": 15.4,
+      "text": "*Cury* · +30 lançamentos"
+    },
+    {
+      "type": "polaroid",
+      "id": "a_planta",
+      "photos": [
+        {
+          "file": "assets/planta.png",
+          "at": 22.0
+        }
+      ]
+    },
+    {
+      "type": "checklist",
+      "id": "a_dif",
+      "title": "No condomínio",
+      "items": [
+        {
+          "text": "Piscina",
+          "at": 26.4
+        },
+        {
+          "text": "Academia",
+          "at": 27.4
+        },
+        {
+          "text": "Pet care",
+          "at": 28.5
+        },
+        {
+          "text": "Churrasqueira",
+          "at": 29.6
+        }
+      ]
+    },
+    {
+      "type": "counter",
+      "id": "a_preco",
+      "at": 32.0,
+      "exit": 35.2,
+      "finalValue": 255000,
+      "prefix": "R$ ",
+      "label": "a partir de",
+      "duration": 1.2
+    },
+    {
+      "type": "checklist",
+      "id": "a_cond",
+      "title": "Só até *20/12*",
+      "items": [
+        {
+          "text": "Desconto",
+          "at": 36.4
+        },
+        {
+          "text": "Entrada facilitada",
+          "at": 38.9
+        },
+        {
+          "text": "Taxa mais baixa",
+          "at": 40.6
+        }
+      ]
+    },
+    {
+      "type": "label",
+      "id": "a_wpp",
+      "at": 54.8,
+      "text": "*WhatsApp* 11 98780-4440"
+    }
+  ],
+  "sounds": [],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "workflow": {
+    "schemaVersion": 1,
+    "sourceIds": [
+      "source-001"
+    ],
+    "language": {
+      "conversation": "en-US",
+      "transcription": "auto",
+      "captions": "source",
+      "translation": null
+    },
+    "editing": {
+      "scope": "full",
+      "intervals": [],
+      "protectedIntervals": [],
+      "cleanup": "standard"
+    },
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "frameRate": "24",
+      "timing": "cfr",
+      "fit": "preserve"
+    },
+    "color": {
+      "mode": "preserve",
+      "target": "source",
+      "grade": null,
+      "conversion": null,
+      "inputOverride": null
+    },
+    "encoding": {
+      "container": "mp4",
+      "videoCodec": "auto",
+      "bitDepth": "source",
+      "chroma": "source"
+    },
+    "audio": {
+      "mode": "normalize",
+      "targetLufs": -14.0,
+      "processingPeak": -1.5,
+      "truePeakLimit": -1.0,
+      "denoise": "off",
+      "music": false,
+      "effects": false,
+      "tracks": "source"
+    },
+    "visuals": {
+      "scenes": "off",
+      "allowedSceneIds": [],
+      "cameraMotion": false,
+      "transitions": "off",
+      "backgroundTreatment": "none"
+    },
+    "review": {
+      "sample": "agent"
+    },
+    "delivery": {
+      "directory": "../../../exports",
+      "workspaceRoot": "/home/felipe/Downloads/editonny",
+      "executionContext": "local",
+      "basename": "cury-villa-lobos-v1",
+      "subtitleFormats": [],
+      "variants": []
+    }
+  }
+}

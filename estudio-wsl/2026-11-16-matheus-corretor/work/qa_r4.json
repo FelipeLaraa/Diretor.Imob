@@ -1,0 +1,50 @@
+{
+ "r4": {
+  "joins_in_speech": [],
+  "n_joins": 14,
+  "energy_longest_quiet": [
+   10.55,
+   0.2
+  ],
+  "energy_runs_gt_0_3": [],
+  "file": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/render/Matheus-Reel4-BarraFunda.mp4",
+  "dur": 25.42,
+  "mb": 5.44,
+  "I": "-14.1",
+  "TP": "-2.3",
+  "max_gap_words": [
+   0.16,
+   13.7
+  ],
+  "longest_silence_38dB": null,
+  "n_silences_gt_0_3": [],
+  "last_word_end": 25.34,
+  "diffs": [
+   [
+    "replace",
+    "quer",
+    "reais é"
+   ],
+   [
+    "insert",
+    "",
+    "reais"
+   ],
+   [
+    "replace",
+    "dois",
+    "2"
+   ],
+   [
+    "replace",
+    "cinco",
+    "5"
+   ],
+   [
+    "replace",
+    "e",
+    "em"
+   ]
+  ]
+ }
+}

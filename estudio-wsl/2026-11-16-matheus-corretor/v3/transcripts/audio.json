@@ -1,0 +1,570 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/v3/audio.wav",
+  "source_sig": "895394:1794867471954866936",
+  "source_sha256": "8e98182cd0cecf9923007e0be2bc8755fd983e07799e621e9297471e664fed62",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 27.979,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Já",
+      "start": 0.0,
+      "end": 0.18,
+      "prob": 0.971
+    },
+    {
+      "text": "pensou",
+      "start": 0.18,
+      "end": 0.66,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 0.66,
+      "end": 0.76,
+      "prob": 1.0
+    },
+    {
+      "text": "morar",
+      "start": 0.76,
+      "end": 1.02,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 1.02,
+      "end": 1.1,
+      "prob": 0.996
+    },
+    {
+      "text": "lado",
+      "start": 1.1,
+      "end": 1.24,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 1.24,
+      "end": 1.36,
+      "prob": 1.0
+    },
+    {
+      "text": "Vila",
+      "start": 1.36,
+      "end": 1.54,
+      "prob": 0.971
+    },
+    {
+      "text": "Lobos",
+      "start": 1.54,
+      "end": 1.86,
+      "prob": 0.951
+    },
+    {
+      "text": "pagando",
+      "start": 1.86,
+      "end": 2.24,
+      "prob": 0.87
+    },
+    {
+      "text": "barato?",
+      "start": 2.24,
+      "end": 2.8,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 3.139,
+      "end": 3.18,
+      "prob": 0.806
+    },
+    {
+      "text": "esse",
+      "start": 3.18,
+      "end": 3.4,
+      "prob": 0.913
+    },
+    {
+      "text": "vídeo",
+      "start": 3.4,
+      "end": 3.68,
+      "prob": 0.999
+    },
+    {
+      "text": "aqui",
+      "start": 3.68,
+      "end": 3.86,
+      "prob": 0.992
+    },
+    {
+      "text": "é",
+      "start": 3.86,
+      "end": 4.0,
+      "prob": 0.739
+    },
+    {
+      "text": "pra",
+      "start": 4.0,
+      "end": 4.16,
+      "prob": 0.792
+    },
+    {
+      "text": "você",
+      "start": 4.16,
+      "end": 4.6,
+      "prob": 1.0
+    },
+    {
+      "text": "Entrada",
+      "start": 5.019,
+      "end": 5.34,
+      "prob": 0.593
+    },
+    {
+      "text": "de",
+      "start": 5.34,
+      "end": 5.46,
+      "prob": 1.0
+    },
+    {
+      "text": "apenas",
+      "start": 5.46,
+      "end": 5.72,
+      "prob": 0.999
+    },
+    {
+      "text": "R$800,",
+      "start": 5.72,
+      "end": 6.16,
+      "prob": 0.607
+    },
+    {
+      "text": "tá?",
+      "start": 6.44,
+      "end": 6.7,
+      "prob": 0.739
+    },
+    {
+      "text": "Você",
+      "start": 7.558,
+      "end": 7.7,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 7.7,
+      "end": 7.84,
+      "prob": 1.0
+    },
+    {
+      "text": "morar",
+      "start": 7.84,
+      "end": 8.08,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 8.08,
+      "end": 8.16,
+      "prob": 0.996
+    },
+    {
+      "text": "lado",
+      "start": 8.16,
+      "end": 8.26,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 8.26,
+      "end": 8.42,
+      "prob": 1.0
+    },
+    {
+      "text": "Parque",
+      "start": 8.42,
+      "end": 8.66,
+      "prob": 0.982
+    },
+    {
+      "text": "Vila",
+      "start": 8.66,
+      "end": 8.86,
+      "prob": 0.963
+    },
+    {
+      "text": "Lobos",
+      "start": 8.86,
+      "end": 9.22,
+      "prob": 0.888
+    },
+    {
+      "text": "Infraestrutura",
+      "start": 9.22,
+      "end": 10.1,
+      "prob": 0.947
+    },
+    {
+      "text": "top",
+      "start": 10.1,
+      "end": 10.56,
+      "prob": 0.966
+    },
+    {
+      "text": "Onde",
+      "start": 10.948,
+      "end": 11.14,
+      "prob": 0.853
+    },
+    {
+      "text": "você",
+      "start": 11.14,
+      "end": 11.38,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 11.38,
+      "end": 11.5,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 11.5,
+      "end": 11.68,
+      "prob": 1.0
+    },
+    {
+      "text": "quadra",
+      "start": 11.68,
+      "end": 12.0,
+      "prob": 0.838
+    },
+    {
+      "text": "de",
+      "start": 12.0,
+      "end": 12.1,
+      "prob": 1.0
+    },
+    {
+      "text": "beach",
+      "start": 12.1,
+      "end": 12.32,
+      "prob": 0.934
+    },
+    {
+      "text": "tennis",
+      "start": 12.32,
+      "end": 12.68,
+      "prob": 0.755
+    },
+    {
+      "text": "Academia",
+      "start": 13.064,
+      "end": 13.78,
+      "prob": 0.928
+    },
+    {
+      "text": "Tem",
+      "start": 13.78,
+      "end": 13.942,
+      "prob": 0.658
+    },
+    {
+      "text": "duas",
+      "start": 14.46,
+      "end": 14.96,
+      "prob": 0.998
+    },
+    {
+      "text": "piscinas",
+      "start": 14.96,
+      "end": 15.72,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 15.72,
+      "end": 16.2,
+      "prob": 0.985
+    },
+    {
+      "text": "o",
+      "start": 16.719,
+      "end": 16.82,
+      "prob": 0.978
+    },
+    {
+      "text": "melhor",
+      "start": 16.82,
+      "end": 17.14,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 17.14,
+      "end": 17.36,
+      "prob": 1.0
+    },
+    {
+      "text": "tudo",
+      "start": 17.36,
+      "end": 17.68,
+      "prob": 1.0
+    },
+    {
+      "text": "Ainda",
+      "start": 17.68,
+      "end": 18.08,
+      "prob": 0.886
+    },
+    {
+      "text": "tem",
+      "start": 18.08,
+      "end": 18.38,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 18.663,
+      "end": 18.78,
+      "prob": 0.999
+    },
+    {
+      "text": "bicicleta",
+      "start": 18.78,
+      "end": 19.42,
+      "prob": 1.0
+    },
+    {
+      "text": "elétrica",
+      "start": 19.42,
+      "end": 19.76,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 19.76,
+      "end": 19.9,
+      "prob": 0.272
+    },
+    {
+      "text": "faz",
+      "start": 19.9,
+      "end": 20.14,
+      "prob": 1.0
+    },
+    {
+      "text": "parte",
+      "start": 20.14,
+      "end": 20.46,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 20.46,
+      "end": 20.6,
+      "prob": 1.0
+    },
+    {
+      "text": "condomínio",
+      "start": 20.6,
+      "end": 21.1,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 21.543,
+      "end": 21.7,
+      "prob": 0.999
+    },
+    {
+      "text": "assim,",
+      "start": 21.7,
+      "end": 21.98,
+      "prob": 0.986
+    },
+    {
+      "text": "a",
+      "start": 22.12,
+      "end": 22.22,
+      "prob": 0.999
+    },
+    {
+      "text": "entrada",
+      "start": 22.22,
+      "end": 22.6,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 22.6,
+      "end": 22.94,
+      "prob": 0.846
+    },
+    {
+      "text": "apenas",
+      "start": 22.94,
+      "end": 23.2,
+      "prob": 0.999
+    },
+    {
+      "text": "R$800",
+      "start": 23.2,
+      "end": 23.54,
+      "prob": 1.0
+    },
+    {
+      "text": "Condomínio",
+      "start": 24.26,
+      "end": 24.82,
+      "prob": 0.925
+    },
+    {
+      "text": "completo",
+      "start": 24.82,
+      "end": 25.38,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 25.38,
+      "end": 25.68,
+      "prob": 0.845
+    },
+    {
+      "text": "uma",
+      "start": 25.68,
+      "end": 25.8,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 25.8,
+      "end": 25.96,
+      "prob": 1.0
+    },
+    {
+      "text": "melhores",
+      "start": 25.96,
+      "end": 26.24,
+      "prob": 1.0
+    },
+    {
+      "text": "localizações",
+      "start": 26.24,
+      "end": 27.04,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 27.04,
+      "end": 27.22,
+      "prob": 0.995
+    },
+    {
+      "text": "São",
+      "start": 27.22,
+      "end": 27.44,
+      "prob": 0.999
+    },
+    {
+      "text": "Paulo",
+      "start": 27.44,
+      "end": 27.84,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.8,
+      "text": "Já pensou em morar do lado do Vila Lobos pagando barato?"
+    },
+    {
+      "start": 3.139,
+      "end": 4.6,
+      "text": "Então esse vídeo aqui é pra você"
+    },
+    {
+      "start": 5.019,
+      "end": 6.7,
+      "text": "Entrada de apenas R$800, tá?"
+    },
+    {
+      "start": 7.558,
+      "end": 9.22,
+      "text": "Você vai morar do lado do Parque Vila Lobos"
+    },
+    {
+      "start": 9.22,
+      "end": 10.56,
+      "text": "Infraestrutura top"
+    },
+    {
+      "start": 10.948,
+      "end": 12.68,
+      "text": "Onde você vai ter quadra de beach tennis"
+    },
+    {
+      "start": 13.064,
+      "end": 13.78,
+      "text": "Academia"
+    },
+    {
+      "start": 13.78,
+      "end": 15.72,
+      "text": "Tem duas piscinas"
+    },
+    {
+      "start": 15.72,
+      "end": 17.68,
+      "text": "E o melhor de tudo"
+    },
+    {
+      "start": 17.68,
+      "end": 21.1,
+      "text": "Ainda tem uma bicicleta elétrica que faz parte do condomínio"
+    },
+    {
+      "start": 21.543,
+      "end": 23.54,
+      "text": "Então assim, a entrada de apenas R$800"
+    },
+    {
+      "start": 24.26,
+      "end": 25.38,
+      "text": "Condomínio completo"
+    },
+    {
+      "start": 25.38,
+      "end": 27.84,
+      "text": "E uma das melhores localizações de São Paulo"
+    }
+  ],
+  "prompt": "",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -18.4
+    ],
+    "noise_db": -23.3,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 10
+  },
+  "timing": {
+    "audio_s": 0.35,
+    "whisper_s": 105.94,
+    "total_s": 106.3
+  },
+  "voice_seconds": 24.27
+}

@@ -1,0 +1,293 @@
+{
+ "mode": "sample",
+ "window": [
+  18.0,
+  33.0
+ ],
+ "files": {
+  "index.html": "2cb7b9f2ac3818fd6b73cfab2fb0ad9a245c9ee9c76b5d59492694885cd5110e",
+  "compositions/a_preco.html": "daf87bf09b0ba70fa0fbcf983f1d74babd06cf11716b0faf5bb280532bc1ddec"
+ },
+ "inputs": {
+  "../edit/captions.json": "93971f81b889d4dc8e849c3d555b529c926dc95c8797ff627d56492cb7299e5d",
+  "../edit/cut.mp4": "7cccb0439ae74cd714797cb0eef50e2bb7c9155051cd5ebec820f22a8a6b93be",
+  "../edit/cut_timeline.json": "8f23276368a802984c3df0ee7e1452da52b999d747fb3dae3f97ccaf280bfc0f",
+  "../edit/transcripts/cut.json": "932e0e130f41a00c4b667a0e33e6374b4c8f318e3d08c5d2f442f732f54839c7",
+  "assets/academia.jpg": "05287f354bf1d13ea01ae45ed32923efe48b6898993c4a4a7629025d7b0a88a1",
+  "assets/cut.mp4": "7cccb0439ae74cd714797cb0eef50e2bb7c9155051cd5ebec820f22a8a6b93be",
+  "assets/fachada.jpg": "b79a9ca5fc8523e88eca123c0e7de69b678823dc3c08ad7f103b6f53e7ec542e",
+  "assets/fonts/Anton.ttf": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+  "assets/fonts/Caveat.ttf": "0bdb6b660482d31531b3945849fba5916b3ef8695da7024a9e6b9ee3c4157988",
+  "assets/fonts/JetBrainsMono.ttf": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda",
+  "assets/fonts/Montserrat.ttf": "0f7b311b2f3279e4eef9b2f968bcdbab6e28f4daeb1f049f4f278a902bcd82f7",
+  "assets/fonts/OFL-Caveat.txt": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+  "assets/fonts/OFL-JetBrainsMono.txt": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+  "assets/fonts/OFL-Montserrat.txt": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e",
+  "assets/fonts/widths.json": "1c7dce76d27150fc7af8c3e05423302867adbb5051d90c2c6aa6e9c9200a91f2",
+  "assets/generated/academia_528x330.jpg": "3dd3d26333a7211d47d148ada57b37b931a62ba780cae048380e7d85d5bd3fc3",
+  "assets/generated/fachada_528x330.jpg": "3f01d3081951d7f4fdf3ecb93f152258562443ffe746ba9976000f3819abe8c3",
+  "assets/generated/jardim_330x330.jpg": "5a8e0fa47ad3ffecf785ed0d0b7564a7b57fce155b8c8d1a03a578a189c45736",
+  "assets/generated/pet_528x330.jpg": "421f18238d1b21f734b786435f2861d7344cc54c6acee39535177cb3f1e8d06d",
+  "assets/generated/planta_344x330.png": "5da8251ed0296df60976ddaeae3bc0f13139ca8e42c256a37d6358b08ae3ed9f",
+  "assets/gsap.min.js": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+  "assets/jardim.jpg": "0129a50191b7a98babc9ec0351398a692e6c472da587bd6021f491d39f58e673",
+  "assets/person.json": "6694b092732d85f25bfb6465cd31879eee043ea41772f7342e12014f58557cf6",
+  "assets/person.webm": "ddc96132f7ba11c1ac8a1db84b5ea3cf1ac61e36db0b4bdb18d50fb52d9a6a85",
+  "assets/pet.jpg": "d5fa78bab7a2708d25eeedc67170740b59b5c7b6d4a0bbaa77b18e38723bd591",
+  "assets/planta.png": "cff07398e682fe0894da71ccd9ff3b5d2eb1c90d58320b64424e518340675417",
+  "assets/three/BufferGeometryUtils.js": "5c959a1dc0866166c7d068e3b6a2d4f01be007a994609d402cbd940fcbc3991b",
+  "assets/three/GLTFLoader.js": "d902e8c4703c761569f434552438a4ce770a92e61f77cc2f9eb876001d5fb9da",
+  "assets/three/LICENSE": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+  "assets/three/RoomEnvironment.js": "d27386998b7c1d284e0ff7904ed98b68b27af397b9dc5536876c166076a4b0c4",
+  "assets/three/SOURCE.txt": "5aac11bb7f9e1db9ed53caef86e30ec45a4e01dcd34845a1c1463b7015f66cf9",
+  "assets/three/three.core.min.js": "295a28f4a9786dd24a2a357a4ce90921eb041127e53a508335b9a0556c1e0875",
+  "assets/three/three.module.min.js": "979c1ae4b0579c9901eacf797602c0b46df129d87102c6443d14be4a1f790b70",
+  "build.py": "13a5152891c2ccde8b252917eb3ee0ad6badb4777605e21a04d77fcf27cf2ddc",
+  "compositions/a_preco.html": "18571c99d65031a41c7d7805a5c3898f392f4cae6868d2973e9abd926b6428f6",
+  "compositions/scenes/2d/before-after.html": "a7f49d35336ab4ccf887a83bc01e8b2db731f1d969039c8b7f2b3c246f11ce20",
+  "compositions/scenes/2d/conversation.html": "1a64b20708c595645f4a5fc0d50d69cd0c06fd3114a70e51566dcd82dde83593",
+  "compositions/scenes/2d/diagram.html": "78e27426b0e720c122b4785594fdf07081fcd3e60c0777f839e56dda2e5f83d9",
+  "compositions/scenes/2d/file.html": "69780e90a597ad0edad16b67a59d1539244370fbc5821bd8b6369e821c155deb",
+  "compositions/scenes/2d/gauge.html": "c1b3e53b6692ecf7d6947e38ea6a3fb7bd54ef6e84714b6bb41cc59a75effe1d",
+  "compositions/scenes/2d/notes.html": "9d07faa443e03f5a3dec21a15990b7d4ac4318ed4201c0707687346905955a53",
+  "compositions/scenes/2d/search.html": "f0d31642781c98687ef02378f6b7818c7b0386dd6d5c3b713ae3cd8ab7b9b50c",
+  "compositions/scenes/2d/terminal.html": "d320cef74b4184c2bda7d54426829eda1234c8601433f6febb16ef74d2c501e5",
+  "compositions/scenes/3d/engine/camera.mjs": "817b522391fc962a41a782ea3100c5abdd837bbd0032f3582d467a83708c2338",
+  "compositions/scenes/3d/engine/labels.mjs": "18117633a98fc3d836e0c17640c64f868e02119edd3e940f529f5def31def2d8",
+  "compositions/scenes/3d/engine/materials.mjs": "68b61bbf51ee0c00abb422b53d652c531e4b7cf475bc5f5eb8703f2120d01243",
+  "compositions/scenes/3d/engine/media.mjs": "caa3b72f754f997e5dd9df4ed65790bdbbbaa2e080299e2a000165630942c0b7",
+  "compositions/scenes/3d/engine/stage.mjs": "3b5bbf79f151abd71a8515912e4149c106aeb1dbc74129dd8ebcb48c17d817fd",
+  "compositions/scenes/3d/engine/text.mjs": "b782af94b615d1d4beb5e0091c4ba88944eb7513561d143dae8863499148ec3a",
+  "compositions/scenes/3d/engine/three.mjs": "0e0ad05adc0db44f21bda490ce861f113a3262804772c7046d5086054f99d974",
+  "compositions/scenes/3d/engine/time.mjs": "49200097a3b8f68537b765ed09f5f491cc6a6b4c46f1cd2e4cb36d32c9ee9983",
+  "compositions/scenes/3d/exploded.html": "9ca6703def24d5d293d09e9443734755bc57a7da8bf39261aea0de56c3180b17",
+  "compositions/scenes/3d/path.html": "4a1204546e23121305da7d8d40120bd1707404d48e768b870a721d54746edb7d",
+  "compositions/scenes/3d/screen.html": "560d95d01ba493545eadb76cdc9f328a1482892cbf0969f73f6dae969e4fc9a2",
+  "compositions/scenes/3d/three-scene.js": "ac6782bd3fa05fe22ad71dd3dca0db8a2f9d5742021ce9d78683ab2052798a41",
+  "compositions/scenes/3d/volume.html": "59ce19892861f84c924712f60b4baf1528cbccc0337f0e7f1452411485d05008",
+  "compositions/scenes/README.md": "2eeb125df85354b397f37ac4261f689b8d90362464642f83be6db6dd1c4e5eec",
+  "project.json": "41f20695ed61af0ed32326fcd897e5771763a34a534174bad32921ece02f16d9"
+ },
+ "overlayMasks": [
+  {
+   "start": 0,
+   "end": 0.5400000000000027,
+   "box": [
+    0.3347777777777778,
+    0.659375,
+    0.6652222222222223,
+    0.715625
+   ]
+  },
+  {
+   "start": 0.6999999999999993,
+   "end": 0.8399999999999999,
+   "box": [
+    0.37694444444444447,
+    0.659375,
+    0.6230555555555556,
+    0.715625
+   ]
+  },
+  {
+   "start": 0.8399999999999999,
+   "end": 1.6099999999999994,
+   "box": [
+    0.1691388888888889,
+    0.659375,
+    0.830861111111111,
+    0.715625
+   ]
+  },
+  {
+   "start": 1.6099999999999994,
+   "end": 2.0,
+   "box": [
+    0.2248888888888889,
+    0.659375,
+    0.7751111111111111,
+    0.715625
+   ]
+  },
+  {
+   "start": 2.4299999999999997,
+   "end": 2.9400000000000013,
+   "box": [
+    0.1815,
+    0.725,
+    0.8185,
+    0.78125
+   ]
+  },
+  {
+   "start": 2.9400000000000013,
+   "end": 3.6999999999999993,
+   "box": [
+    0.29538888888888887,
+    0.725,
+    0.7046111111111111,
+    0.78125
+   ]
+  },
+  {
+   "start": 3.6999999999999993,
+   "end": 4.219999999999999,
+   "box": [
+    0.2414166666666667,
+    0.725,
+    0.7585833333333333,
+    0.78125
+   ]
+  },
+  {
+   "start": 4.219999999999999,
+   "end": 4.900000000000002,
+   "box": [
+    0.3035833333333333,
+    0.725,
+    0.6964166666666667,
+    0.78125
+   ]
+  },
+  {
+   "start": 4.91,
+   "end": 5.420000000000002,
+   "box": [
+    0.2618611111111111,
+    0.725,
+    0.7381388888888889,
+    0.78125
+   ]
+  },
+  {
+   "start": 5.420000000000002,
+   "end": 6.27,
+   "box": [
+    0.21438888888888885,
+    0.725,
+    0.7856111111111111,
+    0.78125
+   ]
+  },
+  {
+   "start": 6.27,
+   "end": 7.039999999999999,
+   "box": [
+    0.17975,
+    0.725,
+    0.82025,
+    0.78125
+   ]
+  },
+  {
+   "start": 7.039999999999999,
+   "end": 7.5,
+   "box": [
+    0.2520555555555556,
+    0.725,
+    0.7479444444444444,
+    0.78125
+   ]
+  },
+  {
+   "start": 7.780000000000001,
+   "end": 8.255000000000003,
+   "box": [
+    0.31133333333333335,
+    0.725,
+    0.6886666666666666,
+    0.78125
+   ]
+  },
+  {
+   "start": 8.43,
+   "end": 8.73,
+   "box": [
+    0.3699722222222222,
+    0.725,
+    0.6300277777777779,
+    0.78125
+   ]
+  },
+  {
+   "start": 8.73,
+   "end": 9.5,
+   "box": [
+    0.22708333333333333,
+    0.725,
+    0.7729166666666667,
+    0.78125
+   ]
+  },
+  {
+   "start": 9.559999999999999,
+   "end": 10.435000000000002,
+   "box": [
+    0.24205555555555552,
+    0.725,
+    0.7579444444444445,
+    0.78125
+   ]
+  },
+  {
+   "start": 10.510000000000002,
+   "end": 11.155000000000001,
+   "box": [
+    0.27894444444444444,
+    0.725,
+    0.7210555555555556,
+    0.78125
+   ]
+  },
+  {
+   "start": 11.309999999999999,
+   "end": 12.315000000000001,
+   "box": [
+    0.2693333333333333,
+    0.725,
+    0.7306666666666667,
+    0.78125
+   ]
+  },
+  {
+   "start": 12.43,
+   "end": 12.600000000000001,
+   "box": [
+    0.18100000000000002,
+    0.725,
+    0.819,
+    0.78125
+   ]
+  },
+  {
+   "start": 13.719999999999999,
+   "end": 14.079999999999998,
+   "box": [
+    0.25625,
+    0.725,
+    0.74375,
+    0.78125
+   ]
+  },
+  {
+   "start": 14.079999999999998,
+   "end": 14.25,
+   "box": [
+    0.20600000000000002,
+    0.725,
+    0.7939999999999999,
+    0.78125
+   ]
+  },
+  {
+   "start": 14.810000000000002,
+   "end": 15.0,
+   "box": [
+    0.42205555555555563,
+    0.659375,
+    0.5779444444444444,
+    0.715625
+   ]
+  }
+ ]
+}

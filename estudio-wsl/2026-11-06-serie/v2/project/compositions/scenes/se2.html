@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>se2</title></head>
+<body>
+<template id="se2-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+
+.a-bar{position:absolute;bottom:0;width:200px;border-radius:24px 24px 0 0;transform-origin:50% 100%}
+.a-blk{position:absolute;width:200px;height:34px;border-radius:10px;background:#3ec3f0}
+.a-xl{position:absolute;left:90px;width:900px;height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #e5484d}
+.a-xl .n{position:absolute;left:24px;top:14px;width:90px;height:90px;border-radius:50%;background:#e5484d;font-family:Anton;font-size:64px;text-align:center;line-height:90px}
+.a-xl .t{position:absolute;left:140px;top:0;line-height:120px;font-weight:900;font-size:40px;white-space:nowrap}
+.a-giant{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#ffc23a;text-shadow:0 14px 50px rgba(0,0,0,.6)}
+</style>
+<div id="atm-root" data-composition-id="se2" data-width="1080" data-height="1920" data-duration="54.0">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+
+ <div class="a-g" id="b1"><div class="a-big" id="b1h0" style="top:140px;font-size:110px">APÊ A <span class="a-cy">5 MIN DA USP</span></div><div class="a-big" id="b1h1" style="top:690px;font-size:80px">TEM UMA COISA QUE<br><span class="a-am">NINGUÉM ESPERA</span></div><svg id="b1k" width="300" height="340" viewBox="0 0 300 340" style="position:absolute;left:390px;top:300px"><path id="b1s" d="M80 150 V95 a70 70 0 0 1 140 0 V150" fill="none" stroke="#ffc23a" stroke-width="30"/><rect x="40" y="150" width="220" height="180" rx="30" fill="#ffc23a"/><circle cx="150" cy="230" r="24" fill="#0d1724"/><rect x="140" y="240" width="20" height="50" fill="#0d1724"/></svg><div class="a-pill" id="b1p" style="left:200px;top:260px;font-size:38px">as 3 coisas que mais me surpreenderam</div></div>
+ <div class="a-g" id="b2"><div class="a-giant" id="b2n" style="top:60px">3</div><div class="a-big" id="b2l0" style="top:170px;font-size:120px">A <span class="a-cy">COZINHA</span></div><div class="a-big" id="b2l1" style="top:320px;font-size:70px">corredor iluminado · tudo à mão</div></div>
+ <div class="a-g" id="b3"><div class="a-giant" id="b3n" style="top:60px">2</div><div class="a-big" id="b3l0" style="top:170px;font-size:110px">QUARTO DAS <span class="a-cy">CRIANÇAS</span></div><div class="a-big" id="b3l1" style="top:320px;font-size:70px">cabe a família inteira</div><div class="a-big" id="b3l2" style="top:440px;font-size:70px">+ casal com espaço</div></div>
+ <div class="a-g" id="b4"><div class="a-giant" id="b4n" style="top:60px">1</div><div class="a-big" id="b4l0" style="top:170px;font-size:120px"><span class="a-am">O SEGREDO:</span></div><div class="a-big" id="b4l1" style="top:320px;font-size:120px">A <span class="a-cy">VARANDA</span></div><div class="a-big" id="b4l2" style="top:470px;font-size:70px">de frente pro verde ☕</div><div id="b4cf" style="position:absolute;left:540px;top:300px"></div></div>
+ <div class="a-g" id="b5"><div class="a-big" id="b5a" style="top:130px;font-size:110px">E O <span class="a-cy">CONDOMÍNIO?</span></div><div class="a-tile" id="b5t0" style="left:80px;top:300px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="none" stroke="#3ec3f0" stroke-width="10" stroke-linecap="round"><path d="M10 70 q15 -15 30 0 t30 0 t30 0 t30 0"/><path d="M10 100 q15 -15 30 0 t30 0 t30 0 t30 0"/></g><circle cx="95" cy="30" r="14" fill="#ffc23a"/></svg></div><div class="tx">Piscinas</div></div><div class="a-tile" id="b5t1" style="left:560px;top:300px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><rect x="20" y="30" width="22" height="60" rx="6"/><rect x="98" y="30" width="22" height="60" rx="6"/><rect x="4" y="42" width="16" height="36" rx="5"/><rect x="120" y="42" width="16" height="36" rx="5"/></g><rect x="42" y="54" width="56" height="12" fill="#ffc23a"/></svg></div><div class="tx">Academia</div></div><div class="a-tile" id="b5t2" style="left:80px;top:640px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><ellipse cx="70" cy="82" rx="30" ry="24"/><circle cx="32" cy="48" r="13"/><circle cx="56" cy="26" r="13"/><circle cx="84" cy="26" r="13"/><circle cx="108" cy="48" r="13"/></g></svg></div><div class="tx">Pet place</div></div><div class="a-tile" id="b5t3" style="left:560px;top:640px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><rect x="10" y="60" width="50" height="50" rx="8"/><rect x="80" y="60" width="50" height="50" rx="8" fill="#ffc23a"/><rect x="45" y="8" width="50" height="50" rx="8"/></g></svg></div><div class="tx">Brinquedoteca</div></div></div>
+ <div class="a-g" id="b6"><svg width="1080" height="1200" style="position:absolute;left:0;top:0"><circle cx="540" cy="620" r="240" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".6"/><circle cx="540" cy="620" r="430" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".35"/><line id="b6l0" x1="540" y1="620" x2="230" y2="380" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/><line id="b6l1" x1="540" y1="620" x2="850" y2="420" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/><line id="b6l2" x1="540" y1="620" x2="780" y2="900" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/></svg><div id="b6mc" style="position:absolute;left:390px;top:580px;width:300px;height:80px;border-radius:999px;background:#3ec3f0;color:#0d1724;font-weight:900;font-size:34px;text-align:center;line-height:80px">ATMOSFERA</div><div class="a-pin" id="b6p0" style="left:230px;top:250px"><div class="dot"></div><div class="t"><span id="b6n0">0</span> MIN</div><div class="s">UNIP</div></div><div class="a-pin" id="b6p1" style="left:850px;top:290px"><div class="dot"></div><div class="t"><span id="b6n1">0</span> MIN</div><div class="s">USP</div></div><div class="a-pin" id="b6p2" style="left:780px;top:770px"><div class="dot"></div><div class="t"><span id="b6n2">0</span> MIN</div><div class="s">Parque Villa-Lobos</div></div></div>
+ <div class="a-g" id="b7"><div class="a-big" id="b7a" style="top:140px;font-size:120px">COMENTA</div>
+  <div id="b7b" style="position:absolute;left:110px;top:290px;width:860px;height:190px;border-radius:50px;background:#3ec3f0;color:#0d1724;font-family:Anton;font-size:140px;text-align:center;line-height:190px">ATMOSFERA</div>
+  <div id="b7t" style="position:absolute;left:180px;top:470px;width:0;height:0;border-left:50px solid transparent;border-right:20px solid transparent;border-top:60px solid #3ec3f0"></div>
+  <div class="a-lbl" id="b7c" style="left:40px;top:580px;width:1000px;font-size:38px;color:#fff;white-space:normal">que eu te mando o tour completo</div></div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+show("#b1", 0, 8.95);tl.from("#b1h0", { scale: 2.0, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 0.1);tl.from("#b1h1", { scale: 0.4, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 2.6);tl.from("#b1k",{scale:0,duration:0.4,ease:"back.out(2.5)"},1.6); tl.to("#b1k",{rotation:8,duration:0.08,yoyo:true,repeat:9},3.4); tl.set("#b1p",{opacity:0},0); tl.to(["#b1k","#b1h1"],{opacity:0,duration:0.2},4.6); tl.fromTo("#b1p",{opacity:0,scale:0},{opacity:1,scale:1,duration:0.35,ease:"back.out(2.5)",immediateRender:false},4.8);
+show("#b2", 8.95, 17.1);tl.fromTo("#b2n",{scale:3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.4,ease:"back.out(2)"},9.0); tl.to("#b2n",{scale:0.3,x:-430,y:-185,duration:0.4,ease:"power3.inOut"},9.0+1.0);tl.from("#b2l0",{x:900,opacity:0,duration:0.35,ease:"power3.out"},10.2);tl.from("#b2l1",{x:900,opacity:0,duration:0.35,ease:"power3.out"},11.8);
+show("#b3", 17.1, 27.23);tl.fromTo("#b3n",{scale:3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.4,ease:"back.out(2)"},17.15); tl.to("#b3n",{scale:0.3,x:-430,y:-185,duration:0.4,ease:"power3.inOut"},17.15+1.0);tl.from("#b3l0",{x:900,opacity:0,duration:0.35,ease:"power3.out"},18.3);tl.from("#b3l1",{x:900,opacity:0,duration:0.35,ease:"power3.out"},21.6);tl.from("#b3l2",{x:900,opacity:0,duration:0.35,ease:"power3.out"},23.9);
+show("#b4", 27.23, 36.4);tl.fromTo("#b4n",{scale:3,opacity:0,rotation:-20},{scale:1,opacity:1,rotation:0,duration:0.4,ease:"back.out(2)"},28.6); tl.to("#b4n",{scale:0.3,x:-430,y:-185,duration:0.4,ease:"power3.inOut"},28.6+1.0);tl.from("#b4l0",{x:900,opacity:0,duration:0.35,ease:"power3.out"},29.4);tl.from("#b4l1",{x:900,opacity:0,duration:0.35,ease:"power3.out"},30.0);tl.from("#b4l2",{x:900,opacity:0,duration:0.35,ease:"power3.out"},31.0);const cf=$("b4cf"),cc=["#ffc23a","#fff","#3ec3f0","#e85d1a"]; for(let i=0;i<40;i++){const p=document.createElement("div"); p.style.cssText="position:absolute;width:22px;height:12px;border-radius:3px;opacity:0;background:"+cc[i%4]; cf.appendChild(p); const a=rnd()*6.28,d=200+rnd()*330; tl.fromTo(p,{x:0,y:0,opacity:1,rotation:0},{x:Math.cos(a)*d,y:Math.sin(a)*d*0.7+160,rotation:rnd()*720,opacity:0,duration:1.4,ease:"power2.out",immediateRender:false},30.0);}
+show("#b5", 36.4, 42.97);pop("#b5t0", 37.6);pop("#b5t1", 39.6);pop("#b5t2", 40.6);pop("#b5t3", 41.4);
+show("#b6", 42.97, 48.2);pop("#b6mc", 43.3-0.1);tl.to("#b6l0", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 43.3); tl.from("#b6p0", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 43.3+0.2); count($("b6n0"), 3, 43.3+0.3, 0.6, Math.round);tl.to("#b6l1", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 44.8); tl.from("#b6p1", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 44.8+0.2); count($("b6n1"), 5, 44.8+0.3, 0.6, Math.round);tl.to("#b6l2", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 46.2); tl.from("#b6p2", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 46.2+0.2); count($("b6n2"), 9, 46.2+0.3, 0.6, Math.round);
+show("#b7", 48.2, 54.2);tl.from("#b7a", { y: -100, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 48.25);
+  tl.from(["#b7b", "#b7t"], { scale: 0, opacity: 0, duration: 0.45, ease: "back.out(2.6)" }, 48.25+0.45);
+  tl.to("#b7b", { scale: 1.06, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, 48.25+1.1);
+  tl.from("#b7c", { opacity: 0, y: 30, duration: 0.3 }, 48.25+1.2);
+  window.__timelines["se2"] = tl;
+})();
+</script>
+</template>
+</body></html>

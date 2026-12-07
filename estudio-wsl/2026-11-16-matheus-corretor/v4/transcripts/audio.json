@@ -1,0 +1,655 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/v4/audio.wav",
+  "source_sig": "902080:1794867580110865814",
+  "source_sha256": "c5a718a6088264d7ab9b8be40c3fa64eb243c2847190e6cbb1c18918ff6cc586",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 28.188,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Quer",
+      "start": 0.0,
+      "end": 0.08,
+      "prob": 0.254
+    },
+    {
+      "text": "morar",
+      "start": 0.08,
+      "end": 0.32,
+      "prob": 0.987
+    },
+    {
+      "text": "na",
+      "start": 0.32,
+      "end": 0.4,
+      "prob": 1.0
+    },
+    {
+      "text": "Barra",
+      "start": 0.4,
+      "end": 0.68,
+      "prob": 0.903
+    },
+    {
+      "text": "Funda",
+      "start": 0.68,
+      "end": 0.92,
+      "prob": 0.975
+    },
+    {
+      "text": "pagando",
+      "start": 0.92,
+      "end": 1.34,
+      "prob": 0.988
+    },
+    {
+      "text": "barato?",
+      "start": 1.34,
+      "end": 1.88,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 1.88,
+      "end": 2.12,
+      "prob": 0.8
+    },
+    {
+      "text": "esse",
+      "start": 2.12,
+      "end": 2.34,
+      "prob": 0.873
+    },
+    {
+      "text": "vídeo",
+      "start": 2.34,
+      "end": 2.56,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 2.56,
+      "end": 2.68,
+      "prob": 0.999
+    },
+    {
+      "text": "pra",
+      "start": 2.68,
+      "end": 2.8,
+      "prob": 0.839
+    },
+    {
+      "text": "você",
+      "start": 2.8,
+      "end": 3.18,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 3.18,
+      "end": 3.34,
+      "prob": 0.951
+    },
+    {
+      "text": "fica",
+      "start": 3.34,
+      "end": 3.52,
+      "prob": 0.999
+    },
+    {
+      "text": "até",
+      "start": 3.52,
+      "end": 3.68,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 3.68,
+      "end": 3.8,
+      "prob": 1.0
+    },
+    {
+      "text": "final",
+      "start": 3.8,
+      "end": 4.08,
+      "prob": 1.0
+    },
+    {
+      "text": "Entrada",
+      "start": 4.793,
+      "end": 5.24,
+      "prob": 0.615
+    },
+    {
+      "text": "de",
+      "start": 5.24,
+      "end": 5.38,
+      "prob": 0.999
+    },
+    {
+      "text": "apenas",
+      "start": 5.38,
+      "end": 5.72,
+      "prob": 0.999
+    },
+    {
+      "text": "500",
+      "start": 5.72,
+      "end": 6.08,
+      "prob": 0.532
+    },
+    {
+      "text": "reais",
+      "start": 6.08,
+      "end": 6.38,
+      "prob": 0.998
+    },
+    {
+      "text": "Onde",
+      "start": 6.767,
+      "end": 6.94,
+      "prob": 0.939
+    },
+    {
+      "text": "você",
+      "start": 6.94,
+      "end": 7.22,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 7.22,
+      "end": 7.38,
+      "prob": 1.0
+    },
+    {
+      "text": "comprar",
+      "start": 7.38,
+      "end": 7.66,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 7.66,
+      "end": 7.74,
+      "prob": 0.967
+    },
+    {
+      "text": "apartamento",
+      "start": 7.74,
+      "end": 8.2,
+      "prob": 1.0
+    },
+    {
+      "text": "100%",
+      "start": 8.2,
+      "end": 8.94,
+      "prob": 0.999
+    },
+    {
+      "text": "financiado",
+      "start": 8.94,
+      "end": 9.66,
+      "prob": 0.972
+    },
+    {
+      "text": "E",
+      "start": 9.66,
+      "end": 10.02,
+      "prob": 0.957
+    },
+    {
+      "text": "parcelas",
+      "start": 10.02,
+      "end": 10.5,
+      "prob": 0.993
+    },
+    {
+      "text": "iniciais",
+      "start": 10.5,
+      "end": 11.04,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 11.04,
+      "end": 11.26,
+      "prob": 0.919
+    },
+    {
+      "text": "a",
+      "start": 11.26,
+      "end": 11.46,
+      "prob": 0.999
+    },
+    {
+      "text": "Caixa",
+      "start": 11.46,
+      "end": 11.68,
+      "prob": 0.989
+    },
+    {
+      "text": "Econômica",
+      "start": 11.68,
+      "end": 12.06,
+      "prob": 1.0
+    },
+    {
+      "text": "Federal",
+      "start": 12.06,
+      "end": 12.36,
+      "prob": 1.0
+    },
+    {
+      "text": "De",
+      "start": 12.36,
+      "end": 12.76,
+      "prob": 0.722
+    },
+    {
+      "text": "apenas",
+      "start": 12.76,
+      "end": 13.04,
+      "prob": 1.0
+    },
+    {
+      "text": "300",
+      "start": 13.04,
+      "end": 13.48,
+      "prob": 1.0
+    },
+    {
+      "text": "reais,",
+      "start": 13.48,
+      "end": 13.96,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 14.02,
+      "end": 14.1,
+      "prob": 0.999
+    },
+    {
+      "text": "isso",
+      "start": 14.1,
+      "end": 14.24,
+      "prob": 1.0
+    },
+    {
+      "text": "mesmo,",
+      "start": 14.24,
+      "end": 14.54,
+      "prob": 1.0
+    },
+    {
+      "text": "tá?",
+      "start": 14.56,
+      "end": 14.68,
+      "prob": 1.0
+    },
+    {
+      "text": "O",
+      "start": 15.046,
+      "end": 15.08,
+      "prob": 0.999
+    },
+    {
+      "text": "empreendimento",
+      "start": 15.08,
+      "end": 15.58,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 15.58,
+      "end": 15.72,
+      "prob": 0.892
+    },
+    {
+      "text": "conta",
+      "start": 15.72,
+      "end": 15.96,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 15.96,
+      "end": 16.12,
+      "prob": 0.996
+    },
+    {
+      "text": "dois",
+      "start": 16.12,
+      "end": 16.36,
+      "prob": 0.51
+    },
+    {
+      "text": "quartos,",
+      "start": 16.36,
+      "end": 16.913,
+      "prob": 1.0
+    },
+    {
+      "text": "tá?",
+      "start": 17.197,
+      "end": 17.26,
+      "prob": 0.997
+    },
+    {
+      "text": "São",
+      "start": 17.44,
+      "end": 17.7,
+      "prob": 0.999
+    },
+    {
+      "text": "cinco",
+      "start": 17.7,
+      "end": 18.06,
+      "prob": 0.957
+    },
+    {
+      "text": "cômodos",
+      "start": 18.06,
+      "end": 18.62,
+      "prob": 0.998
+    },
+    {
+      "text": "E",
+      "start": 18.924,
+      "end": 19.04,
+      "prob": 0.899
+    },
+    {
+      "text": "o",
+      "start": 19.04,
+      "end": 19.28,
+      "prob": 0.995
+    },
+    {
+      "text": "melhor",
+      "start": 19.28,
+      "end": 19.52,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 19.52,
+      "end": 19.72,
+      "prob": 1.0
+    },
+    {
+      "text": "tudo,",
+      "start": 19.72,
+      "end": 19.96,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 20.0,
+      "end": 20.18,
+      "prob": 1.0
+    },
+    {
+      "text": "vaga",
+      "start": 20.18,
+      "end": 20.5,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 20.5,
+      "end": 20.64,
+      "prob": 0.998
+    },
+    {
+      "text": "garagem,",
+      "start": 20.64,
+      "end": 21.18,
+      "prob": 0.999
+    },
+    {
+      "text": "academia",
+      "start": 21.24,
+      "end": 21.74,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 21.74,
+      "end": 21.98,
+      "prob": 0.978
+    },
+    {
+      "text": "piscina",
+      "start": 21.98,
+      "end": 22.36,
+      "prob": 1.0
+    },
+    {
+      "text": "também,",
+      "start": 22.36,
+      "end": 22.68,
+      "prob": 0.997
+    },
+    {
+      "text": "tá?",
+      "start": 22.76,
+      "end": 22.9,
+      "prob": 1.0
+    },
+    {
+      "text": "Em",
+      "start": 23.231,
+      "end": 23.28,
+      "prob": 0.847
+    },
+    {
+      "text": "uma",
+      "start": 23.28,
+      "end": 23.4,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 23.4,
+      "end": 23.58,
+      "prob": 1.0
+    },
+    {
+      "text": "melhores",
+      "start": 23.58,
+      "end": 23.92,
+      "prob": 1.0
+    },
+    {
+      "text": "regiões",
+      "start": 23.92,
+      "end": 24.38,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 24.38,
+      "end": 24.52,
+      "prob": 1.0
+    },
+    {
+      "text": "São",
+      "start": 24.52,
+      "end": 24.68,
+      "prob": 1.0
+    },
+    {
+      "text": "Paulo",
+      "start": 24.68,
+      "end": 25.06,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 25.399,
+      "end": 25.46,
+      "prob": 0.999
+    },
+    {
+      "text": "não",
+      "start": 25.46,
+      "end": 25.68,
+      "prob": 0.999
+    },
+    {
+      "text": "perca",
+      "start": 25.68,
+      "end": 26.02,
+      "prob": 0.999
+    },
+    {
+      "text": "tempo",
+      "start": 26.02,
+      "end": 26.38,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 26.38,
+      "end": 26.72,
+      "prob": 0.912
+    },
+    {
+      "text": "bora",
+      "start": 26.72,
+      "end": 27.04,
+      "prob": 0.997
+    },
+    {
+      "text": "tirar",
+      "start": 27.04,
+      "end": 27.26,
+      "prob": 0.999
+    },
+    {
+      "text": "esse",
+      "start": 27.26,
+      "end": 27.44,
+      "prob": 0.999
+    },
+    {
+      "text": "sonho",
+      "start": 27.44,
+      "end": 27.68,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 27.68,
+      "end": 27.76,
+      "prob": 0.994
+    },
+    {
+      "text": "aluguel",
+      "start": 27.76,
+      "end": 28.08,
+      "prob": 1.0
+    },
+    {
+      "text": "Vamos",
+      "start": 28.08,
+      "end": 28.1,
+      "prob": 0.022
+    },
+    {
+      "text": "lá.",
+      "start": 28.1,
+      "end": 28.14,
+      "prob": 0.773
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.88,
+      "text": "Quer morar na Barra Funda pagando barato?"
+    },
+    {
+      "start": 1.88,
+      "end": 4.08,
+      "text": "Então esse vídeo é pra você e fica até o final"
+    },
+    {
+      "start": 4.793,
+      "end": 6.38,
+      "text": "Entrada de apenas 500 reais"
+    },
+    {
+      "start": 6.767,
+      "end": 9.66,
+      "text": "Onde você vai comprar um apartamento 100% financiado"
+    },
+    {
+      "start": 9.66,
+      "end": 12.36,
+      "text": "E parcelas iniciais com a Caixa Econômica Federal"
+    },
+    {
+      "start": 12.36,
+      "end": 14.68,
+      "text": "De apenas 300 reais, é isso mesmo, tá?"
+    },
+    {
+      "start": 15.046,
+      "end": 17.26,
+      "text": "O empreendimento ele conta com dois quartos, tá?"
+    },
+    {
+      "start": 17.44,
+      "end": 18.62,
+      "text": "São cinco cômodos"
+    },
+    {
+      "start": 18.924,
+      "end": 22.9,
+      "text": "E o melhor de tudo, tem vaga de garagem, academia e piscina também, tá?"
+    },
+    {
+      "start": 23.231,
+      "end": 25.06,
+      "text": "Em uma das melhores regiões de São Paulo"
+    },
+    {
+      "start": 25.399,
+      "end": 28.08,
+      "text": "Então não perca tempo e bora tirar esse sonho do aluguel"
+    },
+    {
+      "start": 28.08,
+      "end": 28.14,
+      "text": "Vamos lá."
+    }
+  ],
+  "prompt": "",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -18.3
+    ],
+    "noise_db": -23.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 8
+  },
+  "timing": {
+    "audio_s": 0.38,
+    "whisper_s": 99.87,
+    "total_s": 100.25
+  },
+  "voice_seconds": 25.87
+}

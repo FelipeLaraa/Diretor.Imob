@@ -1,0 +1,214 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.c{background:radial-gradient(110% 70% at 50% 62%,#1b4166 0%,#0d2238 62%)}
+.stage{position:absolute;inset:0;perspective:2600px;perspective-origin:50% 38%}
+.world{position:absolute;left:-460px;top:-325px;width:2000px;height:2000px;transform-style:preserve-3d;transform-origin:1000px 1000px}
+.world *{transform-style:preserve-3d}
+.f{position:absolute;left:0;top:0;transform-origin:0 0}
+.tree{width:46px;height:58px}
+.tree b{position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4fa36f,#2f7a4f 55%,#1e5b3a)}
+.tree i{position:absolute;left:21px;top:40px;width:5px;height:18px;background:#5b4a32}
+.lab{position:absolute;white-space:nowrap;line-height:1;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.lab.pinj{background:var(--navy);color:#fff;border-radius:999px;padding:12px 28px 12px 12px;font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:34px;display:flex;align-items:center;gap:12px}
+.lab.pinj i{width:34px;height:34px;border-radius:50%;background:var(--ouro);display:block}
+.lab.pill{border-radius:999px;padding:11px 24px;font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:28px;color:#fff}
+.lab.g{background:var(--verde)}.lab.w{background:#fff;color:var(--navy)}.lab.a{background:var(--azul)}
+.lab.bai{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.2em;font-size:25px;color:#fff;background:rgba(13,34,56,.82);border-radius:10px;padding:8px 10px 8px 16px}
+.mk{position:absolute;width:30px;height:30px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ouro);box-shadow:-3px 5px 10px rgba(0,0,0,.45)}
+.mk:after{content:"";position:absolute;left:10px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--navy)}
+.ttl{position:absolute;left:60px;right:60px;top:70px}
+.kick{font-size:30px;color:var(--ouro)}
+.big{font-size:112px;line-height:.96;margin-top:14px}
+.sub{font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:52px;line-height:1.05;margin-top:22px}
+.dirarrow{position:absolute;height:8px;background:var(--ouro);border-radius:4px;transform-origin:0 50%}
+.dirarrow:after{content:"";position:absolute;right:-14px;top:-12px;border-left:24px solid var(--ouro);border-top:16px solid transparent;border-bottom:16px solid transparent}
+.compass{position:absolute;width:74px;height:74px;border-radius:50%;background:rgba(13,34,56,.85);box-shadow:0 8px 20px rgba(0,0,0,.4)}
+.compass .nd{position:absolute;left:50%;top:50%;width:0;height:0;transform-origin:0 0}
+.compass .nd b{position:absolute;left:-12px;top:-60px;border-bottom:24px solid var(--ouro);border-left:12px solid transparent;border-right:12px solid transparent}
+.compass .nd span{position:absolute;left:-10px;top:-6px;font-family:Oswald;font-weight:700;font-size:22px;color:#fff;width:20px;text-align:center}
+.face{position:absolute;border-radius:50%;box-shadow:0 18px 44px rgba(0,0,0,.55);background:url(img/v4_rosto.jpg) no-repeat}
+</style></head><body>
+<div class="c" id="c">
+ <div class="stage"><div class="world" id="w"></div></div>
+ <div id="ov"></div>
+</div>
+<script>
+const W=document.getElementById('w');const C0=document.getElementById('c');
+const scene=(location.hash||'#m2').slice(1);if(scene==='rm'){C0.classList.add('st');W.style.top='-40px';}
+// ---------- câmeras ----------
+const CAM={
+ m1:{p:[1060,1000],s:.56,ty:250,rx:54,rz:-16},
+ m2:{p:[1080,1000],s:.62,ty:125,rx:52,rz:-16},
+ m3:{p:[1230,1000],s:.8,ty:210,rx:56,rz:-16},
+ m5:{p:[1060,1020],s:.5,ty:250,rx:54,rz:-16},
+ rm:{p:[1080,1010],s:.66,ty:120,rx:52,rz:-16},
+ fachada:{p:[770,1080],s:1.25,ty:250,rx:60,rz:-26}
+};
+const cm=CAM[scene];const RX=cm.rx,RZ=cm.rz;
+// ---------- rio (amostrado) ----------
+const RIVER="M 1500 2080 C 1390 1700, 1240 1400, 1185 1100 C 1140 860, 1130 660, 1010 520 C 870 370, 520 330, -80 300";
+const ns="http://www.w3.org/2000/svg";
+const tmp=document.createElementNS(ns,'svg');tmp.setAttribute('width','0');tmp.setAttribute('height','0');document.body.appendChild(tmp);
+const tp=document.createElementNS(ns,'path');tp.setAttribute('d',RIVER);tmp.appendChild(tp);
+const LEN=tp.getTotalLength();const P=[];
+for(let l=0;l<=LEN;l+=8){const a=tp.getPointAtLength(l),b=tp.getPointAtLength(Math.min(LEN,l+4)),c=tp.getPointAtLength(Math.max(0,l-4));let tx=b.x-c.x,ty=b.y-c.y;const m=Math.hypot(tx,ty)||1;P.push({x:a.x,y:a.y,tx:tx/m,ty:ty/m,nx:-ty/m,ny:tx/m});}
+const off=d=>'M '+P.map(p=>`${(p.x+p.nx*d).toFixed(1)} ${(p.y+p.ny*d).toFixed(1)}`).join(' L ');
+const at=y=>{let best=P[0];P.forEach(p=>{if(Math.abs(p.y-y)<Math.abs(best.y-y))best=p});return best};
+const distR=(x,y)=>{let m=1e9;for(const p of P){const d=(p.x-x)**2+(p.y-y)**2;if(d<m)m=d}return Math.sqrt(m)};
+// ---------- geografia (aproximada, sem escala) ----------
+const PARK="M 1380 700 Q 1390 650 1450 652 L 1730 668 Q 1790 672 1792 730 L 1786 1040 Q 1782 1100 1722 1100 L 1440 1092 Q 1385 1090 1382 1035 Z";
+const inPark=(x,y)=>x>1350&&x<1820&&y>620&&y<1130;
+const CIR={x:1080,y:1010,r:730};
+const GROUPS=[[700,900],[880,1180],[520,1390],[720,1540],[1000,1390],[1310,520],[1520,1260],[430,1000]];
+const BR=at(1000);const RW=P.reduce((b,p)=>(p.y<600&&Math.abs(p.x-420)<Math.abs(b.x-420))?p:b,P[P.length-1]);// ponte do Jaguaré
+const ST=at(940);// estação
+// ---------- chão (SVG) ----------
+const svg=`<svg width="2000" height="2000" viewBox="0 0 2000 2000" xmlns="${ns}">
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3a5c"/><stop offset="1" stop-color="#132f4c"/></linearGradient>
+<radialGradient id="raio"><stop offset="0" stop-color="#f2b33d" stop-opacity=".10"/><stop offset=".8" stop-color="#f2b33d" stop-opacity=".17"/><stop offset=".965" stop-color="#f2b33d" stop-opacity=".42"/><stop offset="1" stop-color="#f2b33d" stop-opacity="0"/></radialGradient></defs>
+<rect width="2000" height="2000" fill="url(#gr)"/>
+<g stroke="#244b72" stroke-width="10" opacity=".7">
+${Array.from({length:15},(_,i)=>`<line x1="${i*150}" y1="0" x2="${i*150+50}" y2="2000"/>`).join('')}
+${Array.from({length:15},(_,i)=>`<line x1="0" y1="${i*150}" x2="2000" y2="${i*150-30}"/>`).join('')}
+</g>
+<path d="${PARK}" fill="#1e5b3a"/>
+<path d="M 1440 820 C 1520 740, 1620 900, 1740 780" stroke="#3b8a5b" stroke-width="14" fill="none" stroke-linecap="round"/>
+<ellipse cx="1600" cy="990" rx="80" ry="36" fill="#2f6fa8"/>
+<path d="${off(-118)}" stroke="#d9e2ec" stroke-width="40" fill="none"/><path d="${off(-118)}" stroke="#0d2238" stroke-width="3" stroke-dasharray="22 18" fill="none"/>
+<path d="${off(118)}" stroke="#d9e2ec" stroke-width="40" fill="none"/><path d="${off(118)}" stroke="#0d2238" stroke-width="3" stroke-dasharray="22 18" fill="none"/>
+<path d="${off(170)}" stroke="#eef3f8" stroke-width="18" stroke-dasharray="3 9" fill="none" opacity=".8"/><path d="${off(170)}" stroke="#eef3f8" stroke-width="4" fill="none"/>
+<path d="${RIVER}" stroke="#2f6fa8" stroke-width="112" fill="none"/>
+<path d="${off(-20)}" stroke="#4a8bc4" stroke-width="3" fill="none" stroke-dasharray="40 60" opacity=".8"/>
+<path d="${off(22)}" stroke="#4a8bc4" stroke-width="3" fill="none" stroke-dasharray="30 70" opacity=".7"/>
+<line x1="${BR.x-BR.nx*150}" y1="${BR.y-BR.ny*150}" x2="${BR.x+BR.nx*200}" y2="${BR.y+BR.ny*200}" stroke="#d9e2ec" stroke-width="40"/>
+<line x1="${BR.x-BR.nx*150}" y1="${BR.y-BR.ny*150}" x2="${BR.x+BR.nx*200}" y2="${BR.y+BR.ny*200}" stroke="#0d2238" stroke-width="3" stroke-dasharray="16 14"/>
+<circle cx="${CIR.x}" cy="${CIR.y}" r="${CIR.r}" fill="url(#raio)"/>
+</svg>`;
+function el(cls,html,tf,css){const d=document.createElement('div');d.className=cls;if(html)d.innerHTML=html;d.style.transform=tf;if(css)Object.assign(d.style,css);W.appendChild(d);return d}
+el('f',svg,'translate3d(0,0,0)');
+const T=50,B=2000;
+el('f','',`translate3d(0,${B}px,0) rotateX(-90deg)`,{width:B+'px',height:T+'px',background:'#0a1a2c'});
+el('f','',`translate3d(${B}px,0,0) rotateZ(90deg) rotateX(-90deg)`,{width:B+'px',height:T+'px',background:'#081624'});
+el('f','',`translate3d(-60px,-40px,-${T+2}px)`,{width:(B+160)+'px',height:(B+160)+'px',background:'rgba(0,0,0,.55)',filter:'blur(40px)'});
+function box(x,y,w,d,h,top,side,side2){
+ el('f','',`translate3d(${x+10}px,${y+14}px,1px)`,{width:w+'px',height:d+'px',background:'rgba(0,0,0,.28)',filter:'blur(8px)'});
+ el('f','',`translate3d(${x}px,${y+d}px,${h}px) rotateX(-90deg)`,{width:w+'px',height:h+'px',background:side});
+ el('f','',`translate3d(${x+w}px,${y}px,${h}px) rotateZ(90deg) rotateX(-90deg)`,{width:d+'px',height:h+'px',background:side2});
+ el('f','',`translate3d(${x}px,${y}px,${h}px) rotateX(-90deg)`,{width:w+'px',height:h+'px',background:side2});
+ el('f','',`translate3d(${x}px,${y}px,${h}px) rotateZ(90deg) rotateX(-90deg)`,{width:d+'px',height:h+'px',background:side});
+ el('f','',`translate3d(${x}px,${y}px,${h}px)`,{width:w+'px',height:d+'px',background:top});
+}
+let s=11;const R=()=>{s=(s*9301+49297)%233280;return s/233280};
+const tops=['#2a5580','#24507a','#2d5d8a','#1f4568'];
+for(let x=0;x<B;x+=150)for(let y=0;y<B;y+=150){
+ const bx=x+22+R()*12,by=y+18+R()*10,bw=72+R()*34,bd=62+R()*36;const cx=bx+bw/2,cy=by+bd/2;
+ const r1=R(),r2=R(),r3=R(),r4=R();
+ if(distR(cx,cy)<235||inPark(cx,cy)||GROUPS.some(g=>Math.hypot(g[0]-cx,g[1]-cy)<130))continue;
+ if(Math.hypot(ST.x+ST.nx*170-cx,ST.y+ST.ny*170-cy)<140)continue;
+ if(r1<.2)continue;
+ box(bx,by,bw,bd,16+r2*r3*80,tops[Math.floor(r4*4)],'#1a3b5e','#132e4b');
+}
+// grupos de torres genéricas (claras, sem nome)
+const GTOP=[];
+GROUPS.forEach(([gx,gy],i)=>{
+ const n=2+(i%3===0?1:0);let hmax=0;
+ for(let k=0;k<n;k++){const h=110+((i*37+k*53)%60);hmax=Math.max(hmax,h);box(gx-70+k*58,gy-30+(k%2)*24,46,46,h,'#f2f5f9','#c9d4e0','#9fb0c2');}
+ GTOP.push({x:gx-30,y:gy,z:hmax+8});
+});
+// estação (plataforma + cobertura), alinhada ao trilho
+(function(){const x=ST.x+ST.nx*170,y=ST.y+ST.ny*170;box(x-18,y-80,36,160,24,'#eef3f8','#c9d4e0','#9fb0c2');})();
+// árvores do parque
+for(let i=0;i<46;i++){const x=1410+R()*360,y=690+R()*390;if(Math.hypot(x-1600,y-990)<95)continue;
+ el('f tree','<b></b><i></i>',`translate3d(${x-23}px,${y-58}px,0) rotateZ(${-RZ}deg) rotateX(${-RX}deg)`,{transformOrigin:'23px 58px'});}
+// câmera
+W.style.transform=`translate3d(0,${cm.ty}px,0) scale(${cm.s}) rotateX(${RX}deg) rotateZ(${RZ}deg) translate3d(${1000-cm.p[0]}px,${1000-cm.p[1]}px,0)`;
+// ---------- âncoras 3D -> desenho 2D ----------
+function mark(x,y,z){return el('f','',`translate3d(${x}px,${y}px,${z}px)`,{width:'2px',height:'2px'})}
+const CR=C0.getBoundingClientRect();
+const ctr=e=>{const r=e.getBoundingClientRect();return [r.left+r.width/2-CR.left,r.top+r.height/2-CR.top]};
+const PL=document.createElement('div');PL.style.cssText='position:absolute;inset:0';C0.appendChild(PL);
+const proj=(x,y,z)=>ctr(mark(x,y,z||0));
+function add(html,css){const d=document.createElement('div');d.innerHTML=html;const e=d.firstElementChild;PL.appendChild(e);if(css)Object.assign(e.style,css);return e}
+function place(e,x,y,ax){const w=e.offsetWidth,h=e.offsetHeight;let l=ax==='l'?x-26:ax==='r'?x-w+26:x-w/2;l=Math.min(1080-20-w,Math.max(20,l));e.style.left=l+'px';e.style.top=(y-h/2)+'px';}
+function stick(x,y,len,col,wd){add(`<div></div>`,{position:'absolute',left:(x-(wd||6)/2)+'px',top:(len>0?y-len:y)+'px',width:(wd||6)+'px',height:Math.abs(len)+'px',borderRadius:'3px',background:col});
+ add(`<div></div>`,{position:'absolute',left:(x-12)+'px',top:(y-12)+'px',width:'24px',height:'24px',borderRadius:'50%',background:col,boxShadow:'0 4px 8px rgba(0,0,0,.45)'});}
+const LABS={
+ jag:{a:[640,1110],h:'<div class="lab pinj"><i></i>Jaguaré</div>',col:'var(--ouro)'},
+ park:{a:[1560,860],h:'<div class="lab pill g" style="text-align:center">Parque Villa-Lobos<div class="bc" style="font-size:.62em;letter-spacing:.2em;margin-top:6px;opacity:.9">Alto de Pinheiros</div></div>',col:'#fff'},
+ alto:{a:[1850,950],h:'<div class="lab bai">Alto de Pinheiros</div>'},
+ leo:{a:[1080,250],h:'<div class="lab bai">Vila Leopoldina</div>'},
+ rp:{a:[330,1490],h:'<div class="lab bai">Rio Pequeno</div>'},
+ but:{a:[1020,1600],h:'<div class="lab bai">Butantã</div>'},
+ jag3:{a:[860,980],h:'<div class="lab pinj"><i></i>Jaguaré</div>'},
+ rio:{a:[RW.x,RW.y],h:'<div class="lab pill a">Rio Pinheiros · Marginal</div>'},
+ est:{a:[ST.x+ST.nx*170,ST.y+ST.ny*170],h:'<div class="lab pill w">Estação Villa-Lobos–Jaguaré</div>',col:'#fff',sub:'<div class="lab pill a" style="font-size:22px;padding:8px 18px">Linha 9-Esmeralda</div>'},
+ marg:{a:[at(1330).x-118,1330],h:'<div class="lab pill a">Marginal Pinheiros</div>',col:'#fff'}
+};
+// [stick, align, escala] por cena; stick 0 = rótulo deitado no chão
+const SHOW={
+ m1:{jag:[0,'c',1.15],park:[150,'c'],leo:[0,'c'],rp:[0,'c'],but:[0,'c'],},
+ m2:{jag:[0,'c',1.1],park:[170,'c'],leo:[0,'c'],rp:[0,'c'],but:[0,'c'],rio:[0,'c'],est:[-90,'l']},
+ m3:{park:[170,'c',1.3],est:[-150,'c',1.15],marg:[0,'c',1.15],jag3:[0,'c',1.1]},
+ m5:{},
+ rm:{jag:[0,'c',1.1],park:[170,'c'],leo:[0,'c'],rp:[0,'c'],but:[0,'c'],rio:[0,'c'],est:[-90,'l']},
+ fachada:{jag:[90,'l',1.2]}
+};
+const show=SHOW[scene];
+// pinos ouro dos grupos de torres
+if(scene!=='m3')GTOP.forEach(g=>{const [x,y]=proj(g.x,g.y,g.z);if(scene==="fachada"&&(y<330||y>900))return;const k=scene==='fachada'?1.6:1;add('<div class="mk"></div>',{left:(x-15*k)+'px',top:(y-44*k)+'px',transform:`rotate(-45deg) scale(${k})`});});
+Object.entries(show).forEach(([k,[len,al,sc]])=>{
+ const L=LABS[k];const [x,y]=proj(L.a[0],L.a[1],0);sc=sc||1;
+ if(len){stick(x,y,len,L.col||'#fff',6);}
+ const e=add(L.h);if(sc!==1){e.style.fontSize=(parseFloat(getComputedStyle(e).fontSize)*sc)+'px';}
+ if(k==='jag'&&sc>1){e.querySelector('i').style.width=e.querySelector('i').style.height=(34*sc)+'px'}
+ place(e,x,len>0?y-len-e.offsetHeight/2+6:len<0?y-len+e.offsetHeight/2-6:y,len?al:'c');
+ if(L.sub&&(scene==='m2'||scene==='rm')){const s2=add(L.sub);s2.style.left=e.style.left;s2.style.top=(parseFloat(e.style.top)+e.offsetHeight+10)+'px';}
+});
+// setas sentido norte / sul na marginal (m3)
+if(scene==='m3'){
+ [[600,'sentido norte',1],[1420,'sentido sul',-1]].forEach(([yy,t,dir])=>{
+  const k=P.indexOf(at(yy));const p=P[k],q=P[Math.max(0,Math.min(P.length-1,k+dir*25))];
+  const [a0,b0]=proj(p.x-p.nx*118,p.y-p.ny*118,0),[a1,b1]=proj(q.x-q.nx*118,q.y-q.ny*118,0);
+  const ang=Math.atan2(b1-b0,a1-a0)*180/Math.PI;
+  const tg=add(`<div class="tag o" style="position:absolute;display:flex;align-items:center;gap:16px;font-size:36px"><svg width="44" height="44" viewBox="0 0 44 44" style="transform:rotate(${ang}deg);flex:none"><path d="M4 22 H28" stroke="#0d2238" stroke-width="7" stroke-linecap="round"/><path d="M24 9 L41 22 L24 35 Z" fill="#0d2238"/></svg>${t}</div>`);
+  place(tg,a0,b0,'c');
+ });
+}
+// bússola (m2)
+if(scene==='m2'||scene==='rm'){const [a0,b0]=proj(1000,1000,0),[a1,b1]=proj(1000,700,0);const ang=Math.atan2(b1-b0,a1-a0)*180/Math.PI+90;
+ add(`<div class="compass" style="right:60px;${scene==="rm"?"top:1390px":"bottom:140px"}"><div class="nd" style="transform:rotate(${ang}deg)"><b></b></div><span style="position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;font-family:Oswald;font-weight:700;font-size:30px;color:#fff">N</span></div>`);}
+// véu
+const veil=document.createElement('div');
+const V={m1:'rgba(13,34,56,.97) 0,rgba(13,34,56,.9) 30%,rgba(13,34,56,0) 46%,rgba(13,34,56,0) 82%,rgba(13,34,56,.75) 100%',
+ m2:'rgba(13,34,56,.97) 0,rgba(13,34,56,.88) 19%,rgba(13,34,56,0) 31%,rgba(13,34,56,0) 84%,rgba(13,34,56,.85) 100%',
+ m3:'rgba(13,34,56,.97) 0,rgba(13,34,56,.88) 22%,rgba(13,34,56,0) 34%,rgba(13,34,56,0) 85%,rgba(13,34,56,.8) 100%',
+ m5:'rgba(13,34,56,.93) 0,rgba(13,34,56,.8) 100%',
+ rm:'rgba(13,34,56,.97) 0,rgba(13,34,56,.9) 30%,rgba(13,34,56,0) 40%,rgba(13,34,56,0) 76%,rgba(13,34,56,.92) 86%,rgba(13,34,56,.97) 100%',
+ fachada:'rgba(13,34,56,.96) 0,rgba(13,34,56,.85) 20%,rgba(13,34,56,0) 34%,rgba(13,34,56,0) 58%,rgba(13,34,56,.9) 74%,rgba(13,34,56,.97) 100%'}[scene];
+veil.style.cssText='position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,'+V+')';
+C0.insertBefore(veil,document.getElementById('ov'));
+if(scene==='m5')PL.style.display='none';
+// ---------- textos ----------
+const fc=(sz,l,t)=>{const k=sz/800;return `<div class="face" style="left:${l}px;top:${t}px;width:${sz}px;height:${sz}px;background-size:${1080*k}px auto;background-position:${-109*k}px ${-520*k}px"></div>`};
+const TX={
+ m1:`<div class="ttl" style="top:84px"><div class="bc kick">Zona oeste de SP</div><div class="os big" style="font-size:128px">Do Jaguaré ao<br><em>Villa-Lobos</em></div><div class="sub">tem <em>2 dorms</em> pra você<br>em toda essa região</div></div><div class="swipe" style="right:80px;bottom:62px">arrasta <b></b></div>`,
+ m2:`<div class="ttl"><div class="bc kick">Do Jaguaré ao Villa-Lobos</div><div class="os big">Várias opções<br><em>na região</em></div></div>
+   <div class="bc sh" style="position:absolute;left:64px;bottom:60px;font-size:30px">escolhe o bairro e <span style="color:var(--ouro)">me chama no direct</span></div>`,
+ m3:`<div class="ttl"><div class="bc kick">Do Jaguaré ao Villa-Lobos</div><div class="os big">Perto de <em>tudo</em></div><div class="sub" style="font-size:46px">parque, trem e marginal pro norte e pro sul</div></div>`,
+ m5:`<div class="ctr os sh" style="position:absolute;left:0;width:1080px;text-align:center;top:120px;font-size:120px;line-height:1">Me chama</div>
+   <div class="os" style="position:absolute;left:150px;top:256px;width:780px;height:170px;background:var(--ouro);color:var(--navy);font-size:124px;line-height:1;border-radius:24px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);box-shadow:0 14px 34px rgba(0,0,0,.45)">no direct</div>
+   <div class="os" style="position:absolute;left:0;width:1080px;text-align:center;top:480px;font-size:54px;line-height:1.08">que eu te mostro as opções<br>que <em>cabem no seu bolso</em></div>
+   ${fc(380,350,650)}
+   <div class="tag" style="left:50%;top:1062px;transform:translateX(-50%) rotate(-2deg);font-size:44px;padding:10px 30px;background:var(--azul)">@corretorfloyd</div>
+   <div class="bc sh" style="position:absolute;left:0;width:1080px;text-align:center;top:1160px;font-size:28px">especialista em Minha Casa Minha Vida</div>
+   <div class="pin" style="left:50%;transform:translateX(-50%);top:1222px;font-size:30px;padding:10px 28px 10px 12px"><i style="width:32px;height:32px"></i>Jaguaré · Villa-Lobos</div>`,
+ rm:`<div class="ttl" style="top:290px"><div class="bc kick" style="font-size:34px">Do Jaguaré ao Villa-Lobos</div><div class="os big" style="font-size:130px">Várias opções<br><em>na região</em></div></div>
+   <div class="os sh" style="position:absolute;left:0;width:1080px;text-align:center;top:1532px;font-size:56px;line-height:1.05">escolhe o bairro e<br>me chama no <em>direct</em></div>`,
+ fachada:`<div class="ttl" style="top:80px"><div class="bc kick">Do Jaguaré ao Villa-Lobos</div><div class="os big" style="font-size:124px">Seu apê na<br><em>zona oeste</em></div></div>
+   <div class="bc sh" style="position:absolute;left:64px;top:1000px;font-size:34px">proposta com</div>
+   <div class="stamp" style="left:56px;top:1046px;padding:12px 36px 14px"><div class="t" style="font-size:112px">R$ 800</div><div class="s" style="font-size:30px">de entrada</div></div>
+   <div class="os" style="position:absolute;right:56px;top:1110px;transform:rotate(-2deg);background:var(--navy);color:#fff;border-radius:20px;padding:16px 32px;font-size:50px;line-height:1.02;text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.6)">me chama<br>no <em>direct</em></div>`
+};
+document.getElementById('ov').innerHTML=TX[scene];
+</script>
+</body></html>

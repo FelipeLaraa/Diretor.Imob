@@ -1,0 +1,1199 @@
+{
+  "source": "/mnt/c/Users/Felipe/Downloads/IMG_1494.MOV",
+  "source_sig": "166819185:1793796143584941100",
+  "source_sha256": "cdd9946f4bac4ed53e8325685f445426b9589b28a35e29a9cd7cefb7a7bdc3e9",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "IMG_1494",
+  "duration": 77.87,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "800",
+      "start": 1.1,
+      "end": 1.66,
+      "prob": 0.409
+    },
+    {
+      "text": "reais.",
+      "start": 1.66,
+      "end": 2.22,
+      "prob": 0.992
+    },
+    {
+      "text": "É",
+      "start": 3.425,
+      "end": 3.52,
+      "prob": 0.998
+    },
+    {
+      "text": "só",
+      "start": 3.52,
+      "end": 3.8,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 3.8,
+      "end": 3.94,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 3.94,
+      "end": 4.02,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 4.02,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa",
+      "start": 4.22,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 4.58,
+      "end": 4.74,
+      "prob": 0.387
+    },
+    {
+      "text": "dar",
+      "start": 4.74,
+      "end": 4.88,
+      "prob": 0.999
+    },
+    {
+      "text": "entrada",
+      "start": 4.88,
+      "end": 5.2,
+      "prob": 0.891
+    },
+    {
+      "text": "no",
+      "start": 5.2,
+      "end": 5.36,
+      "prob": 0.999
+    },
+    {
+      "text": "seu",
+      "start": 5.36,
+      "end": 5.54,
+      "prob": 0.999
+    },
+    {
+      "text": "primeiro",
+      "start": 5.54,
+      "end": 6.22,
+      "prob": 0.998
+    },
+    {
+      "text": "AP",
+      "start": 6.22,
+      "end": 6.56,
+      "prob": 0.886
+    },
+    {
+      "text": "em",
+      "start": 6.56,
+      "end": 6.82,
+      "prob": 0.998
+    },
+    {
+      "text": "São",
+      "start": 6.82,
+      "end": 6.92,
+      "prob": 0.996
+    },
+    {
+      "text": "Paulo.",
+      "start": 6.92,
+      "end": 7.293,
+      "prob": 1.0
+    },
+    {
+      "text": "Eu",
+      "start": 8.454,
+      "end": 8.52,
+      "prob": 0.999
+    },
+    {
+      "text": "sei",
+      "start": 8.52,
+      "end": 8.62,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 8.62,
+      "end": 8.68,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 8.68,
+      "end": 8.76,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 8.76,
+      "end": 8.88,
+      "prob": 1.0
+    },
+    {
+      "text": "está",
+      "start": 8.88,
+      "end": 8.98,
+      "prob": 0.89
+    },
+    {
+      "text": "pensando.",
+      "start": 8.98,
+      "end": 9.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Comprar",
+      "start": 10.751,
+      "end": 11.1,
+      "prob": 0.999
+    },
+    {
+      "text": "na",
+      "start": 11.1,
+      "end": 11.24,
+      "prob": 0.999
+    },
+    {
+      "text": "planta",
+      "start": 11.24,
+      "end": 11.58,
+      "prob": 0.999
+    },
+    {
+      "text": "dá",
+      "start": 11.58,
+      "end": 11.68,
+      "prob": 0.987
+    },
+    {
+      "text": "um",
+      "start": 11.68,
+      "end": 11.84,
+      "prob": 1.0
+    },
+    {
+      "text": "frio",
+      "start": 11.84,
+      "end": 11.96,
+      "prob": 0.997
+    },
+    {
+      "text": "na",
+      "start": 11.96,
+      "end": 12.04,
+      "prob": 1.0
+    },
+    {
+      "text": "barriga,",
+      "start": 12.04,
+      "end": 12.64,
+      "prob": 1.0
+    },
+    {
+      "text": "dá",
+      "start": 13.028,
+      "end": 13.1,
+      "prob": 0.995
+    },
+    {
+      "text": "medo.",
+      "start": 13.1,
+      "end": 13.56,
+      "prob": 1.0
+    },
+    {
+      "text": "Mas",
+      "start": 14.48,
+      "end": 14.58,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 14.58,
+      "end": 14.72,
+      "prob": 0.999
+    },
+    {
+      "text": "isso",
+      "start": 14.72,
+      "end": 14.86,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 14.86,
+      "end": 14.98,
+      "prob": 0.924
+    },
+    {
+      "text": "importa",
+      "start": 14.98,
+      "end": 15.32,
+      "prob": 0.999
+    },
+    {
+      "text": "quem",
+      "start": 15.32,
+      "end": 15.62,
+      "prob": 0.999
+    },
+    {
+      "text": "constrói.",
+      "start": 15.62,
+      "end": 16.22,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 16.773,
+      "end": 16.94,
+      "prob": 0.996
+    },
+    {
+      "text": "a",
+      "start": 16.94,
+      "end": 17.1,
+      "prob": 0.992
+    },
+    {
+      "text": "Cury.",
+      "start": 17.1,
+      "end": 17.36,
+      "prob": 0.73
+    },
+    {
+      "text": "Uma",
+      "start": 17.76,
+      "end": 18.32,
+      "prob": 0.998
+    },
+    {
+      "text": "empresa",
+      "start": 18.32,
+      "end": 18.6,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 18.6,
+      "end": 18.74,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 18.74,
+      "end": 18.84,
+      "prob": 1.0
+    },
+    {
+      "text": "entregou",
+      "start": 18.84,
+      "end": 19.12,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 19.12,
+      "end": 19.28,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 19.28,
+      "end": 19.42,
+      "prob": 1.0
+    },
+    {
+      "text": "30",
+      "start": 19.42,
+      "end": 19.78,
+      "prob": 1.0
+    },
+    {
+      "text": "lançamentos",
+      "start": 19.78,
+      "end": 20.4,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 20.4,
+      "end": 20.54,
+      "prob": 1.0
+    },
+    {
+      "text": "2026.",
+      "start": 20.54,
+      "end": 21.26,
+      "prob": 0.994
+    },
+    {
+      "text": "Uma",
+      "start": 21.66,
+      "end": 22.0,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 22.0,
+      "end": 22.12,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 22.12,
+      "end": 22.3,
+      "prob": 0.999
+    },
+    {
+      "text": "mais",
+      "start": 22.3,
+      "end": 22.6,
+      "prob": 1.0
+    },
+    {
+      "text": "entrega",
+      "start": 22.6,
+      "end": 23.24,
+      "prob": 0.998
+    },
+    {
+      "text": "no",
+      "start": 23.24,
+      "end": 23.5,
+      "prob": 1.0
+    },
+    {
+      "text": "Brasil.",
+      "start": 23.5,
+      "end": 24.02,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 25.09,
+      "end": 25.14,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 25.14,
+      "end": 25.22,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 25.22,
+      "end": 25.34,
+      "prob": 1.0
+    },
+    {
+      "text": "estou",
+      "start": 25.34,
+      "end": 25.52,
+      "prob": 0.987
+    },
+    {
+      "text": "falando",
+      "start": 25.52,
+      "end": 25.9,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 25.9,
+      "end": 26.06,
+      "prob": 1.0
+    },
+    {
+      "text": "qualquer",
+      "start": 26.06,
+      "end": 26.46,
+      "prob": 1.0
+    },
+    {
+      "text": "apartamento.",
+      "start": 26.46,
+      "end": 27.152,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 27.968,
+      "end": 28.005,
+      "prob": 0.164
+    },
+    {
+      "text": "o",
+      "start": 28.005,
+      "end": 28.145,
+      "prob": 0.961
+    },
+    {
+      "text": "Cidade",
+      "start": 28.145,
+      "end": 28.625,
+      "prob": 0.968
+    },
+    {
+      "text": "Villa-Lobos,",
+      "start": 28.625,
+      "end": 29.337,
+      "prob": 0.175
+    },
+    {
+      "text": "do",
+      "start": 30.044,
+      "end": 30.205,
+      "prob": 0.996
+    },
+    {
+      "text": "lado",
+      "start": 30.205,
+      "end": 30.605,
+      "prob": 0.998
+    },
+    {
+      "text": "do",
+      "start": 30.605,
+      "end": 30.805,
+      "prob": 0.998
+    },
+    {
+      "text": "Parque",
+      "start": 30.805,
+      "end": 31.185,
+      "prob": 0.969
+    },
+    {
+      "text": "Villa-Lobos",
+      "start": 31.185,
+      "end": 31.845,
+      "prob": 0.936
+    },
+    {
+      "text": "e",
+      "start": 31.845,
+      "end": 32.065,
+      "prob": 0.978
+    },
+    {
+      "text": "do",
+      "start": 32.065,
+      "end": 32.165,
+      "prob": 0.999
+    },
+    {
+      "text": "metrô",
+      "start": 32.165,
+      "end": 32.585,
+      "prob": 0.911
+    },
+    {
+      "text": "Linha",
+      "start": 32.585,
+      "end": 32.865,
+      "prob": 0.825
+    },
+    {
+      "text": "9,",
+      "start": 32.865,
+      "end": 33.245,
+      "prob": 0.945
+    },
+    {
+      "text": "estúdio,",
+      "start": 34.188,
+      "end": 34.805,
+      "prob": 0.994
+    },
+    {
+      "text": "dois",
+      "start": 35.285,
+      "end": 35.525,
+      "prob": 0.897
+    },
+    {
+      "text": "dormitórios",
+      "start": 35.525,
+      "end": 36.365,
+      "prob": 0.994
+    },
+    {
+      "text": "com",
+      "start": 36.365,
+      "end": 36.745,
+      "prob": 0.612
+    },
+    {
+      "text": "piscina,",
+      "start": 36.745,
+      "end": 37.425,
+      "prob": 0.999
+    },
+    {
+      "text": "academia,",
+      "start": 37.805,
+      "end": 38.165,
+      "prob": 0.998
+    },
+    {
+      "text": "pet",
+      "start": 38.797,
+      "end": 38.965,
+      "prob": 0.8
+    },
+    {
+      "text": "care",
+      "start": 38.965,
+      "end": 39.325,
+      "prob": 0.876
+    },
+    {
+      "text": "e",
+      "start": 39.817,
+      "end": 39.985,
+      "prob": 0.992
+    },
+    {
+      "text": "churrasqueira,",
+      "start": 39.985,
+      "end": 41.325,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 42.201,
+      "end": 42.225,
+      "prob": 0.994
+    },
+    {
+      "text": "você",
+      "start": 42.225,
+      "end": 42.385,
+      "prob": 0.998
+    },
+    {
+      "text": "não",
+      "start": 42.385,
+      "end": 42.505,
+      "prob": 0.999
+    },
+    {
+      "text": "vai",
+      "start": 42.505,
+      "end": 42.605,
+      "prob": 1.0
+    },
+    {
+      "text": "acreditar,",
+      "start": 42.605,
+      "end": 43.065,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 43.385,
+      "end": 43.445,
+      "prob": 0.996
+    },
+    {
+      "text": "partir",
+      "start": 43.445,
+      "end": 43.665,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 43.665,
+      "end": 43.865,
+      "prob": 0.999
+    },
+    {
+      "text": "R$",
+      "start": 43.865,
+      "end": 44.085,
+      "prob": 0.543
+    },
+    {
+      "text": "255",
+      "start": 44.085,
+      "end": 45.285,
+      "prob": 0.973
+    },
+    {
+      "text": "mil.",
+      "start": 45.285,
+      "end": 45.585,
+      "prob": 0.876
+    },
+    {
+      "text": "Agora",
+      "start": 47.547,
+      "end": 47.665,
+      "prob": 0.99
+    },
+    {
+      "text": "o",
+      "start": 47.665,
+      "end": 47.805,
+      "prob": 0.824
+    },
+    {
+      "text": "pulo",
+      "start": 47.805,
+      "end": 48.045,
+      "prob": 0.897
+    },
+    {
+      "text": "do",
+      "start": 48.045,
+      "end": 48.105,
+      "prob": 0.996
+    },
+    {
+      "text": "gato",
+      "start": 48.105,
+      "end": 48.413,
+      "prob": 0.995
+    },
+    {
+      "text": "é",
+      "start": 49.212,
+      "end": 49.245,
+      "prob": 0.845
+    },
+    {
+      "text": "que",
+      "start": 49.245,
+      "end": 49.345,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 49.345,
+      "end": 49.505,
+      "prob": 0.997
+    },
+    {
+      "text": "20",
+      "start": 49.505,
+      "end": 49.865,
+      "prob": 0.987
+    },
+    {
+      "text": "de",
+      "start": 49.865,
+      "end": 50.085,
+      "prob": 0.999
+    },
+    {
+      "text": "dezembro",
+      "start": 50.085,
+      "end": 50.545,
+      "prob": 0.998
+    },
+    {
+      "text": "tem",
+      "start": 50.545,
+      "end": 50.685,
+      "prob": 0.997
+    },
+    {
+      "text": "desconto.",
+      "start": 50.685,
+      "end": 51.253,
+      "prob": 1.0
+    },
+    {
+      "text": "Entrada",
+      "start": 52.0,
+      "end": 52.375,
+      "prob": 0.832
+    },
+    {
+      "text": "facilitada",
+      "start": 52.375,
+      "end": 53.155,
+      "prob": 0.997
+    },
+    {
+      "text": "e",
+      "start": 53.155,
+      "end": 53.515,
+      "prob": 0.918
+    },
+    {
+      "text": "a",
+      "start": 53.515,
+      "end": 53.655,
+      "prob": 1.0
+    },
+    {
+      "text": "taxa",
+      "start": 53.655,
+      "end": 53.935,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 53.935,
+      "end": 54.355,
+      "prob": 0.999
+    },
+    {
+      "text": "baixa",
+      "start": 54.355,
+      "end": 54.895,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 54.895,
+      "end": 55.055,
+      "prob": 1.0
+    },
+    {
+      "text": "ano",
+      "start": 55.055,
+      "end": 55.415,
+      "prob": 1.0
+    },
+    {
+      "text": "Que",
+      "start": 55.415,
+      "end": 55.514,
+      "prob": 0.037
+    },
+    {
+      "text": "vocês",
+      "start": 56.395,
+      "end": 56.635,
+      "prob": 0.998
+    },
+    {
+      "text": "sabem",
+      "start": 56.635,
+      "end": 56.875,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 56.875,
+      "end": 57.055,
+      "prob": 0.999
+    },
+    {
+      "text": "em",
+      "start": 57.055,
+      "end": 57.175,
+      "prob": 0.996
+    },
+    {
+      "text": "2026",
+      "start": 57.175,
+      "end": 58.015,
+      "prob": 0.974
+    },
+    {
+      "text": "a",
+      "start": 58.015,
+      "end": 58.329,
+      "prob": 0.698
+    },
+    {
+      "text": "taxa",
+      "start": 59.115,
+      "end": 59.575,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 59.575,
+      "end": 59.715,
+      "prob": 0.721
+    },
+    {
+      "text": "financiamento",
+      "start": 59.715,
+      "end": 60.495,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 60.495,
+      "end": 60.735,
+      "prob": 0.999
+    },
+    {
+      "text": "aumentar",
+      "start": 60.735,
+      "end": 61.175,
+      "prob": 0.999
+    },
+    {
+      "text": "Então",
+      "start": 62.326,
+      "end": 62.595,
+      "prob": 0.997
+    },
+    {
+      "text": "tem",
+      "start": 62.595,
+      "end": 62.673,
+      "prob": 0.849
+    },
+    {
+      "text": "gente",
+      "start": 63.075,
+      "end": 63.275,
+      "prob": 1.0
+    },
+    {
+      "text": "começando",
+      "start": 63.275,
+      "end": 63.655,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 63.655,
+      "end": 63.735,
+      "prob": 1.0
+    },
+    {
+      "text": "pagar",
+      "start": 63.735,
+      "end": 63.935,
+      "prob": 1.0
+    },
+    {
+      "text": "800",
+      "start": 63.935,
+      "end": 64.415,
+      "prob": 0.634
+    },
+    {
+      "text": "reais",
+      "start": 64.415,
+      "end": 64.915,
+      "prob": 0.999
+    },
+    {
+      "text": "por",
+      "start": 64.915,
+      "end": 65.135,
+      "prob": 0.999
+    },
+    {
+      "text": "mês",
+      "start": 65.135,
+      "end": 65.295,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 65.295,
+      "end": 65.435,
+      "prob": 0.911
+    },
+    {
+      "text": "garantir",
+      "start": 65.435,
+      "end": 65.775,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 65.775,
+      "end": 65.875,
+      "prob": 0.965
+    },
+    {
+      "text": "seu",
+      "start": 65.875,
+      "end": 65.955,
+      "prob": 0.999
+    },
+    {
+      "text": "primeiro",
+      "start": 65.955,
+      "end": 66.255,
+      "prob": 0.999
+    },
+    {
+      "text": "imóvel",
+      "start": 66.255,
+      "end": 66.715,
+      "prob": 1.0
+    },
+    {
+      "text": "Antes",
+      "start": 67.937,
+      "end": 68.055,
+      "prob": 0.998
+    },
+    {
+      "text": "que",
+      "start": 68.055,
+      "end": 68.195,
+      "prob": 1.0
+    },
+    {
+      "text": "essa",
+      "start": 68.195,
+      "end": 68.315,
+      "prob": 0.999
+    },
+    {
+      "text": "condição",
+      "start": 68.315,
+      "end": 68.675,
+      "prob": 1.0
+    },
+    {
+      "text": "termine",
+      "start": 68.675,
+      "end": 69.235,
+      "prob": 0.999
+    },
+    {
+      "text": "ou",
+      "start": 69.235,
+      "end": 69.575,
+      "prob": 0.933
+    },
+    {
+      "text": "que",
+      "start": 69.575,
+      "end": 69.675,
+      "prob": 0.998
+    },
+    {
+      "text": "essa",
+      "start": 69.675,
+      "end": 69.795,
+      "prob": 1.0
+    },
+    {
+      "text": "condição",
+      "start": 69.795,
+      "end": 70.155,
+      "prob": 1.0
+    },
+    {
+      "text": "vire",
+      "start": 70.155,
+      "end": 70.475,
+      "prob": 0.992
+    },
+    {
+      "text": "o",
+      "start": 70.475,
+      "end": 70.575,
+      "prob": 1.0
+    },
+    {
+      "text": "ano",
+      "start": 70.575,
+      "end": 70.815,
+      "prob": 1.0
+    },
+    {
+      "text": "Me",
+      "start": 70.815,
+      "end": 70.905,
+      "prob": 0.934
+    },
+    {
+      "text": "chama",
+      "start": 71.495,
+      "end": 71.735,
+      "prob": 0.994
+    },
+    {
+      "text": "no",
+      "start": 71.735,
+      "end": 71.835,
+      "prob": 1.0
+    },
+    {
+      "text": "WhatsApp,",
+      "start": 71.835,
+      "end": 72.315,
+      "prob": 0.882
+    },
+    {
+      "text": "pega",
+      "start": 72.865,
+      "end": 73.015,
+      "prob": 0.974
+    },
+    {
+      "text": "a",
+      "start": 73.015,
+      "end": 73.155,
+      "prob": 1.0
+    },
+    {
+      "text": "tabela",
+      "start": 73.155,
+      "end": 73.555,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 73.909,
+      "end": 73.975,
+      "prob": 0.999
+    },
+    {
+      "text": "agenda",
+      "start": 73.975,
+      "end": 74.395,
+      "prob": 0.961
+    },
+    {
+      "text": "o",
+      "start": 74.395,
+      "end": 74.555,
+      "prob": 0.999
+    },
+    {
+      "text": "seu",
+      "start": 74.555,
+      "end": 74.635,
+      "prob": 1.0
+    },
+    {
+      "text": "turno",
+      "start": 74.635,
+      "end": 74.975,
+      "prob": 0.999
+    },
+    {
+      "text": "decorado",
+      "start": 74.975,
+      "end": 75.556,
+      "prob": 1.0
+    },
+    {
+      "text": "Tô",
+      "start": 76.065,
+      "end": 76.175,
+      "prob": 0.923
+    },
+    {
+      "text": "te",
+      "start": 76.175,
+      "end": 76.275,
+      "prob": 0.975
+    },
+    {
+      "text": "esperando,",
+      "start": 76.275,
+      "end": 76.695,
+      "prob": 1.0
+    },
+    {
+      "text": "vem!",
+      "start": 76.995,
+      "end": 77.175,
+      "prob": 0.999
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.1,
+      "end": 27.152,
+      "text": "800 reais. É só o que você precisa para dar entrada no seu primeiro AP em São Paulo. Eu sei o que você está pensando. Comprar na planta dá um frio na barriga, dá medo. Mas por isso que importa quem constrói. É a Cury. Uma empresa que já entregou mais de 30 lançamentos em 2026. Uma das que mais entrega no Brasil. E eu não estou falando de qualquer apartamento."
+    },
+    {
+      "start": 27.968,
+      "end": 36.365,
+      "text": "é o Cidade Villa-Lobos, do lado do Parque Villa-Lobos e do metrô Linha 9, estúdio, dois dormitórios"
+    },
+    {
+      "start": 36.365,
+      "end": 45.585,
+      "text": "com piscina, academia, pet care e churrasqueira, e você não vai acreditar, a partir de R$ 255 mil."
+    },
+    {
+      "start": 47.547,
+      "end": 51.253,
+      "text": "Agora o pulo do gato é que até 20 de dezembro tem desconto."
+    },
+    {
+      "start": 52.0,
+      "end": 55.415,
+      "text": "Entrada facilitada e a taxa mais baixa do ano"
+    },
+    {
+      "start": 55.415,
+      "end": 61.175,
+      "text": "Que vocês sabem que em 2026 a taxa para financiamento vai aumentar"
+    },
+    {
+      "start": 62.326,
+      "end": 66.715,
+      "text": "Então tem gente começando a pagar 800 reais por mês para garantir o seu primeiro imóvel"
+    },
+    {
+      "start": 67.937,
+      "end": 70.815,
+      "text": "Antes que essa condição termine ou que essa condição vire o ano"
+    },
+    {
+      "start": 70.815,
+      "end": 75.556,
+      "text": "Me chama no WhatsApp, pega a tabela e agenda o seu turno decorado"
+    },
+    {
+      "start": 76.065,
+      "end": 77.175,
+      "text": "Tô te esperando, vem!"
+    }
+  ],
+  "prompt": " Cury, Cidade Villa Lobos, Jaguaré, Parque Villa-Lobos, decorado",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -23.4,
+      -22.2
+    ],
+    "mix_db": -23.0,
+    "used": "mix",
+    "noise_db": -31.8,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 31
+  },
+  "timing": {
+    "audio_s": 2.63,
+    "whisper_s": 125.93,
+    "total_s": 128.57
+  },
+  "voice_seconds": 58.15
+}

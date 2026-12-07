@@ -1,0 +1,50 @@
+{
+ "window": [
+  18.0,
+  33.0
+ ],
+ "sounds": [
+  {
+   "type": "whoosh",
+   "at": 20.1,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "whoosh",
+   "at": 25.6,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "whoosh",
+   "at": 27.6,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "whoosh",
+   "at": 28.558,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "whoosh",
+   "at": 29.35,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "whoosh",
+   "at": 30.7,
+   "db": -18,
+   "piece": "greenScreen"
+  },
+  {
+   "type": "tick",
+   "at": 32.2,
+   "db": -18,
+   "piece": "a_preco"
+  }
+ ]
+}

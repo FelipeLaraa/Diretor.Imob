@@ -1,0 +1,49 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Oswald,150,&H00FFFFFF,&H00FFFFFF,&H0038220D,&H64000000,-1,0,0,0,100,100,0,0,1,9,3,5,40,40,0,1
+Style: L,Barlow Condensed ExtraBold,60,&H0038220D,&H0038220D,&H003DB3F2,&H003DB3F2,-1,0,0,0,100,100,4,0,3,14,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:17.14,0:00:21.74,L,,0,0,0,,{\pos(540,711)ad(120,150)}NO DIRECT
+Dialogue: 0,0:00:00.00,0:00:00.44,C,,0,0,0,,{\pos(540,1420)}ESTAMOS
+Dialogue: 0,0:00:00.44,0:00:00.88,C,,0,0,0,,{\pos(540,1420)}CHEGANDO
+Dialogue: 0,0:00:00.88,0:00:01.64,C,,0,0,0,,{\pos(540,1420)}NA BLACK FRIDAY
+Dialogue: 0,0:00:01.64,0:00:02.16,C,,0,0,0,,{\pos(540,1420)}E NÃO
+Dialogue: 0,0:00:02.16,0:00:02.80,C,,0,0,0,,{\pos(540,1420)}TEM MOMENTO
+Dialogue: 0,0:00:02.80,0:00:03.08,C,,0,0,0,,{\pos(540,1420)}MELHOR
+Dialogue: 0,0:00:03.08,0:00:03.54,C,,0,0,0,,{\pos(540,1420)}PARA VOCÊ
+Dialogue: 0,0:00:03.54,0:00:03.90,C,,0,0,0,,{\pos(540,1420)}REALIZAR
+Dialogue: 0,0:00:03.90,0:00:04.42,C,,0,0,0,,{\pos(540,1420)}A CONQUISTA
+Dialogue: 0,0:00:04.42,0:00:05.18,C,,0,0,0,,{\pos(540,1420)}DO SEU IMÓVEL
+Dialogue: 0,0:00:05.42,0:00:06.00,C,,0,0,0,,{\pos(540,1420)}SOMENTE ATÉ
+Dialogue: 0,0:00:06.00,0:00:06.34,C,,0,0,0,,{\pos(540,1420)}O FINAL
+Dialogue: 0,0:00:06.34,0:00:07.30,C,,0,0,0,,{\pos(540,1420)}DESSE MÊS EU
+Dialogue: 0,0:00:07.44,0:00:08.28,C,,0,0,0,,{\pos(540,1420)}O SEU CORRETOR
+Dialogue: 0,0:00:08.64,0:00:08.88,C,,0,0,0,,{\pos(540,1420)}VAI ESTAR
+Dialogue: 0,0:00:08.88,0:00:09.32,C,,0,0,0,,{\pos(540,1420)}PAGANDO
+Dialogue: 0,0:00:09.82,0:00:10.10,C,,0,0,0,,{\pos(540,1420)}TODAS
+Dialogue: 0,0:00:10.10,0:00:10.86,C,,0,0,0,,{\pos(540,1420)}AS ENTRADAS
+Dialogue: 0,0:00:10.86,0:00:11.46,C,,0,0,0,,{\pos(540,1420)}POSSÍVEIS
+Dialogue: 0,0:00:11.62,0:00:12.04,C,,0,0,0,,{\pos(540,1420)}ENTÃO AQUELE
+Dialogue: 0,0:00:12.04,0:00:12.32,C,,0,0,0,,{\pos(540,1420)}ATINHO
+Dialogue: 0,0:00:12.32,0:00:13.32,C,,0,0,0,,{\pos(540,1420)}DE R$ 800 JÁ
+Dialogue: 0,0:00:13.74,0:00:14.36,C,,0,0,0,,{\pos(540,1420)}ESTÁ GARANTIDO
+Dialogue: 0,0:00:14.36,0:00:14.74,C,,0,0,0,,{\pos(540,1420)}PARA VOCÊ
+Dialogue: 0,0:00:14.74,0:00:15.04,C,,0,0,0,,{\pos(540,1420)}REALIZAR
+Dialogue: 0,0:00:15.04,0:00:15.44,C,,0,0,0,,{\pos(540,1420)}A CONQUISTA
+Dialogue: 0,0:00:15.44,0:00:16.02,C,,0,0,0,,{\pos(540,1420)}DO SEU IMÓVEL
+Dialogue: 0,0:00:16.12,0:00:16.20,C,,0,0,0,,{\pos(540,1420)}TÁ?
+Dialogue: 0,0:00:16.46,0:00:17.24,C,,0,0,0,,{\pos(540,1420)}ME CHAMA AQUI
+Dialogue: 0,0:00:17.24,0:00:17.82,C,,0,0,0,,{\pos(540,1420)}QUE EU VOU
+Dialogue: 0,0:00:17.82,0:00:18.22,C,,0,0,0,,{\pos(540,1420)}PASSAR MAIS
+Dialogue: 0,0:00:18.22,0:00:18.74,C,,0,0,0,,{\pos(540,1420)}INFORMAÇÕES
+Dialogue: 0,0:00:18.74,0:00:19.16,C,,0,0,0,,{\pos(540,1420)}E A GENTE
+Dialogue: 0,0:00:19.16,0:00:19.74,C,,0,0,0,,{\pos(540,1420)}VAI ENCONTRAR
+Dialogue: 0,0:00:19.74,0:00:20.44,C,,0,0,0,,{\pos(540,1420)}O APARTAMENTO
+Dialogue: 0,0:00:20.44,0:00:21.32,C,,0,0,0,,{\pos(540,1420)}IDEAL PARA VOCÊ
+Dialogue: 0,0:00:21.88,0:00:22.06,C,,0,0,0,,{\pos(540,1420)}VEM!

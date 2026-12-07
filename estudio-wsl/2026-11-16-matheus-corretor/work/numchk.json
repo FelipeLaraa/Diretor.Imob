@@ -1,0 +1,162 @@
+{
+ "r1": [
+  {
+   "t": [
+    5.4,
+    5.96
+   ],
+   "isolado": "comprar um imóvel 100 % financiado.",
+   "caption_whisper": "um imóvel 100 % financiado."
+  },
+  {
+   "t": [
+    8.58,
+    9.66
+   ],
+   "isolado": "uma renda de 4 ,708 mil reais. Consigo comprar?",
+   "caption_whisper": "renda de R $ 4 .700 a R $ 8 .000. Consegui comprar?"
+  },
+  {
+   "t": [
+    13.7,
+    14.1
+   ],
+   "isolado": "350 reais com a caixa de",
+   "caption_whisper": "R $ 350 com a Caixa Econômica"
+  },
+  {
+   "t": [
+    16.86,
+    17.14
+   ],
+   "isolado": "Você vai financiar 100 % do seu imóvel.",
+   "caption_whisper": "vai financiar 100 % do seu imóvel,"
+  },
+  {
+   "t": [
+    19.62,
+    20.0
+   ],
+   "isolado": "colocar aí até três pessoas dentro do",
+   "caption_whisper": "aí até três pessoas dentro do mesmo"
+  },
+  {
+   "t": [
+    25.22,
+    25.32
+   ],
+   "isolado": "Apenas 500 reais. O restante...",
+   "caption_whisper": "R $ 500. O restante"
+  },
+  {
+   "t": [
+    30.44,
+    31.36
+   ],
+   "isolado": "Apartamento são cinco cômodos, conta com piscina.",
+   "caption_whisper": "são cinco cômodos, conta com piscina,"
+  }
+ ],
+ "r2": [
+  {
+   "t": [
+    0.8,
+    1.76
+   ],
+   "isolado": "eu ganho 4 .700 reais eu consigo comprar",
+   "caption_whisper": "eu ganho R $4 .700 ,00, eu consigo comprar um"
+  },
+  {
+   "t": [
+    10.36,
+    10.96
+   ],
+   "isolado": "de apenas 500 reais. O restante...",
+   "caption_whisper": "apenas R $500 ,00. O restante, a construtora"
+  },
+  {
+   "t": [
+    15.98,
+    16.3
+   ],
+   "isolado": "Iniciais aí de 300 reais por mês, tá?",
+   "caption_whisper": "aí de R $300 ,00 por mês, tá? E"
+  },
+  {
+   "t": [
+    19.4,
+    20.32
+   ],
+   "isolado": "Apenas 1 .200 reais.",
+   "caption_whisper": "R $1 .200 ,00. Matheus, eu posso"
+  },
+  {
+   "t": [
+    27.82,
+    28.06
+   ],
+   "isolado": "você consegue colocar até três pessoas pra conseguir",
+   "caption_whisper": "consegue colocar até 3 pessoas Pra conseguir"
+  },
+  {
+   "t": [
+    31.04,
+    32.18
+   ],
+   "isolado": "Se você ganhar dois, junta com mais dois Consegue um apartamento",
+   "caption_whisper": "você ganhar 2, junta com mais 2 Consegue um apartamento"
+  },
+  {
+   "t": [
+    34.0,
+    36.22
+   ],
+   "isolado": "top de cinco cômodos, com vaga de garagem, duas piscinas e ainda",
+   "caption_whisper": "top de 5 cômodos Com vaga de garagem, 2 piscinas E ainda"
+  }
+ ],
+ "r3": [
+  {
+   "t": [
+    1.08,
+    1.14
+   ],
+   "isolado": "De apenas 800 reais Você vai morar do lado",
+   "caption_whisper": "apenas R $ 800, você vai morar do lado"
+  },
+  {
+   "t": [
+    14.6,
+    14.6
+   ],
+   "isolado": "De apenas 800 reais, condomínio...",
+   "caption_whisper": "apenas R $ 800, condomínio completo"
+  }
+ ],
+ "r4": [
+  {
+   "t": [
+    1.18,
+    1.76
+   ],
+   "isolado": "De apenas R $500 É morar na barra funda",
+   "caption_whisper": "de apenas R $500 ,00, é morar na Barra Funda pagando"
+  },
+  {
+   "t": [
+    6.46,
+    6.82
+   ],
+   "isolado": "comprar um apartamento 100 % financiado.",
+   "caption_whisper": "um apartamento 100 % financiado"
+  },
+  {
+   "t": [
+    11.3,
+    14.92
+   ],
+   "isolado": "De apenas 300 reais O empreendimento conta com dois quartos São cinco cômodos E o melhor de...",
+   "caption_whisper": "apenas R $300 ,00. O empreendimento conta com dois quartos, são cinco cômodos e o melhor de tudo,"
+  }
+ ]
+}

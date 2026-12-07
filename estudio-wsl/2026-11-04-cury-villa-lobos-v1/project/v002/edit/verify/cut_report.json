@@ -1,0 +1,1527 @@
+{
+  "video": "/home/felipe/Downloads/editonny/2026-11-04-cury-villa-lobos-v1/project/v001/edit/cut.mp4",
+  "edl": "/home/felipe/Downloads/editonny/2026-11-04-cury-villa-lobos-v1/project/v001/edit/edl.json",
+  "timeline": "/home/felipe/Downloads/editonny/2026-11-04-cury-villa-lobos-v1/project/v001/edit/cut_timeline.json",
+  "created_at": "2026-11-04T10:26:05-03:00",
+  "min_silence": 0.7,
+  "duration": {
+    "video": 59.25,
+    "audio": 59.25,
+    "frames": 1422,
+    "fps": 24.0,
+    "timeline": 59.25,
+    "timeline_frames": 1422,
+    "decoded_frames": 1422
+  },
+  "loudness": {
+    "integrated": -14.1,
+    "lra": 2.9,
+    "true_peak": -1.4,
+    "sample_peak_db": -1.38,
+    "clipped_samples": 0,
+    "true_peak_loudnorm": -1.35
+  },
+  "speech_ref_db": -12.6,
+  "silence_noise_db": -23.3,
+  "junctions": [
+    {
+      "time": 1.417,
+      "between": [
+        "r001",
+        "r002"
+      ],
+      "jump": 0.00583,
+      "ratio": 0.14,
+      "click": false
+    },
+    {
+      "time": 5.417,
+      "between": [
+        "r002",
+        "r003"
+      ],
+      "jump": 0.00678,
+      "ratio": 0.19,
+      "click": false
+    },
+    {
+      "time": 7.25,
+      "between": [
+        "r003",
+        "r004"
+      ],
+      "jump": 0.00071,
+      "ratio": 0.09,
+      "click": false
+    },
+    {
+      "time": 9.292,
+      "between": [
+        "r004",
+        "r005"
+      ],
+      "jump": 0.0007,
+      "ratio": 0.06,
+      "click": false
+    },
+    {
+      "time": 10.083,
+      "between": [
+        "r005",
+        "r006"
+      ],
+      "jump": 0.00069,
+      "ratio": 0.03,
+      "click": false
+    },
+    {
+      "time": 11.958,
+      "between": [
+        "r006",
+        "r007"
+      ],
+      "jump": 0.00099,
+      "ratio": 0.05,
+      "click": false
+    },
+    {
+      "time": 12.708,
+      "between": [
+        "r007",
+        "r008"
+      ],
+      "jump": 0.00119,
+      "ratio": 0.09,
+      "click": false
+    },
+    {
+      "time": 16.167,
+      "between": [
+        "r008",
+        "r009"
+      ],
+      "jump": 0.01408,
+      "ratio": 0.52,
+      "click": false
+    },
+    {
+      "time": 18.667,
+      "between": [
+        "r009",
+        "r010"
+      ],
+      "jump": 0.00076,
+      "ratio": 0.06,
+      "click": false
+    },
+    {
+      "time": 20.833,
+      "between": [
+        "r010",
+        "r011"
+      ],
+      "jump": 0.00391,
+      "ratio": 0.13,
+      "click": false
+    },
+    {
+      "time": 22.167,
+      "between": [
+        "r011",
+        "r012"
+      ],
+      "jump": 0.0017,
+      "ratio": 0.12,
+      "click": false
+    },
+    {
+      "time": 25.5,
+      "between": [
+        "r012",
+        "r013"
+      ],
+      "jump": 0.00314,
+      "ratio": 0.13,
+      "click": false
+    },
+    {
+      "time": 26.292,
+      "between": [
+        "r013",
+        "r014"
+      ],
+      "jump": 0.0004,
+      "ratio": 0.02,
+      "click": false
+    },
+    {
+      "time": 27.5,
+      "between": [
+        "r014",
+        "r015"
+      ],
+      "jump": 0.01422,
+      "ratio": 0.76,
+      "click": false
+    },
+    {
+      "time": 28.458,
+      "between": [
+        "r015",
+        "r016"
+      ],
+      "jump": 0.00074,
+      "ratio": 0.05,
+      "click": false
+    },
+    {
+      "time": 29.25,
+      "between": [
+        "r016",
+        "r017"
+      ],
+      "jump": 0.00069,
+      "ratio": 0.03,
+      "click": false
+    },
+    {
+      "time": 29.958,
+      "between": [
+        "r017",
+        "r018"
+      ],
+      "jump": 0.00089,
+      "ratio": 0.03,
+      "click": false
+    },
+    {
+      "time": 31.667,
+      "between": [
+        "r018",
+        "r019"
+      ],
+      "jump": 0.00061,
+      "ratio": 0.03,
+      "click": false
+    },
+    {
+      "time": 32.75,
+      "between": [
+        "r019",
+        "r020"
+      ],
+      "jump": 0.00524,
+      "ratio": 0.32,
+      "click": false
+    },
+    {
+      "time": 35.708,
+      "between": [
+        "r020",
+        "r021"
+      ],
+      "jump": 0.00839,
+      "ratio": 0.48,
+      "click": false
+    },
+    {
+      "time": 36.708,
+      "between": [
+        "r021",
+        "r022"
+      ],
+      "jump": 0.00347,
+      "ratio": 0.13,
+      "click": false
+    },
+    {
+      "time": 38.875,
+      "between": [
+        "r022",
+        "r023"
+      ],
+      "jump": 0.00338,
+      "ratio": 0.39,
+      "click": false
+    },
+    {
+      "time": 40.208,
+      "between": [
+        "r023",
+        "r024"
+      ],
+      "jump": 0.00173,
+      "ratio": 0.08,
+      "click": false
+    },
+    {
+      "time": 42.375,
+      "between": [
+        "r024",
+        "r025"
+      ],
+      "jump": 0.01434,
+      "ratio": 0.65,
+      "click": false
+    },
+    {
+      "time": 44.5,
+      "between": [
+        "r025",
+        "r026"
+      ],
+      "jump": 0.01808,
+      "ratio": 0.62,
+      "click": false
+    },
+    {
+      "time": 46.875,
+      "between": [
+        "r026",
+        "r027"
+      ],
+      "jump": 0.00103,
+      "ratio": 0.07,
+      "click": false
+    },
+    {
+      "time": 47.375,
+      "between": [
+        "r027",
+        "r028"
+      ],
+      "jump": 0.00062,
+      "ratio": 0.04,
+      "click": false
+    },
+    {
+      "time": 51.25,
+      "between": [
+        "r028",
+        "r029"
+      ],
+      "jump": 0.00044,
+      "ratio": 0.02,
+      "click": false
+    },
+    {
+      "time": 54.333,
+      "between": [
+        "r029",
+        "r030"
+      ],
+      "jump": 0.00051,
+      "ratio": 0.02,
+      "click": false
+    },
+    {
+      "time": 55.458,
+      "between": [
+        "r030",
+        "r031"
+      ],
+      "jump": 0.00056,
+      "ratio": 0.02,
+      "click": false
+    },
+    {
+      "time": 56.333,
+      "between": [
+        "r031",
+        "r032"
+      ],
+      "jump": 0.00065,
+      "ratio": 0.02,
+      "click": false
+    },
+    {
+      "time": 58.042,
+      "between": [
+        "r032",
+        "r033"
+      ],
+      "jump": 0.0018,
+      "ratio": 0.06,
+      "click": false
+    },
+    {
+      "time": 58.875,
+      "between": [
+        "r033",
+        "r034"
+      ],
+      "jump": 0.00236,
+      "ratio": 0.08,
+      "click": false
+    }
+  ],
+  "edges": [
+    {
+      "range": "r001",
+      "side": "start",
+      "src_time": 0.89,
+      "out_time": 0.0,
+      "inside_db": -46.6,
+      "outside_db": -48.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r001",
+      "side": "end",
+      "src_time": 2.292,
+      "out_time": 1.417,
+      "inside_db": -44.9,
+      "outside_db": -40.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r002",
+      "side": "start",
+      "src_time": 3.36,
+      "out_time": 1.417,
+      "inside_db": -46.7,
+      "outside_db": -48.2,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r002",
+      "side": "end",
+      "src_time": 7.375,
+      "out_time": 5.417,
+      "inside_db": -39.8,
+      "outside_db": -46.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r003",
+      "side": "start",
+      "src_time": 8.39,
+      "out_time": 5.375,
+      "inside_db": -51.7,
+      "outside_db": -51.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r003",
+      "side": "end",
+      "src_time": 10.25,
+      "out_time": 7.25,
+      "inside_db": -41.8,
+      "outside_db": -45.3,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r004",
+      "side": "start",
+      "src_time": 10.69,
+      "out_time": 7.25,
+      "inside_db": -45.7,
+      "outside_db": -44.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r004",
+      "side": "end",
+      "src_time": 12.75,
+      "out_time": 9.292,
+      "inside_db": -44.3,
+      "outside_db": -46.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r005",
+      "side": "start",
+      "src_time": 12.97,
+      "out_time": 9.292,
+      "inside_db": -47.4,
+      "outside_db": -49.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r005",
+      "side": "end",
+      "src_time": 13.75,
+      "out_time": 10.083,
+      "inside_db": -42.1,
+      "outside_db": -43.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r006",
+      "side": "start",
+      "src_time": 14.42,
+      "out_time": 10.083,
+      "inside_db": -44.2,
+      "outside_db": -46.2,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r006",
+      "side": "end",
+      "src_time": 16.292,
+      "out_time": 11.958,
+      "inside_db": -38.8,
+      "outside_db": -42.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r007",
+      "side": "start",
+      "src_time": 16.78,
+      "out_time": 11.958,
+      "inside_db": -38.2,
+      "outside_db": -39.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "É",
+      "in_word": false,
+      "word_gap_s": 0.0
+    },
+    {
+      "range": "r007",
+      "side": "end",
+      "src_time": 17.542,
+      "out_time": 12.708,
+      "inside_db": -40.6,
+      "outside_db": -41.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r008",
+      "side": "start",
+      "src_time": 18.05,
+      "out_time": 12.708,
+      "inside_db": -35.9,
+      "outside_db": -39.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r008",
+      "side": "end",
+      "src_time": 21.5,
+      "out_time": 16.167,
+      "inside_db": -35.8,
+      "outside_db": -38.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r009",
+      "side": "start",
+      "src_time": 21.84,
+      "out_time": 16.167,
+      "inside_db": -42.1,
+      "outside_db": -39.2,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "uma",
+      "in_word": false,
+      "word_gap_s": 0.21
+    },
+    {
+      "range": "r009",
+      "side": "end",
+      "src_time": 24.333,
+      "out_time": 18.667,
+      "inside_db": -40.8,
+      "outside_db": -42.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r010",
+      "side": "start",
+      "src_time": 25.05,
+      "out_time": 18.667,
+      "inside_db": -40.4,
+      "outside_db": -44.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r010",
+      "side": "end",
+      "src_time": 27.208,
+      "out_time": 20.833,
+      "inside_db": -43.8,
+      "outside_db": -43.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r011",
+      "side": "start",
+      "src_time": 27.91,
+      "out_time": 20.833,
+      "inside_db": -49.1,
+      "outside_db": -47.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r011",
+      "side": "end",
+      "src_time": 29.25,
+      "out_time": 22.167,
+      "inside_db": -37.7,
+      "outside_db": -40.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "Villa-Lobos,",
+      "in_word": false,
+      "word_gap_s": 0.2
+    },
+    {
+      "range": "r012",
+      "side": "start",
+      "src_time": 29.99,
+      "out_time": 22.167,
+      "inside_db": -48.3,
+      "outside_db": -46.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r012",
+      "side": "end",
+      "src_time": 33.333,
+      "out_time": 25.5,
+      "inside_db": -41.4,
+      "outside_db": -44.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r013",
+      "side": "start",
+      "src_time": 34.16,
+      "out_time": 25.5,
+      "inside_db": -38.8,
+      "outside_db": -50.3,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r013",
+      "side": "end",
+      "src_time": 34.958,
+      "out_time": 26.292,
+      "inside_db": -43.8,
+      "outside_db": -45.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r014",
+      "side": "start",
+      "src_time": 35.21,
+      "out_time": 26.292,
+      "inside_db": -44.3,
+      "outside_db": -48.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r014",
+      "side": "end",
+      "src_time": 36.417,
+      "out_time": 27.5,
+      "inside_db": -35.7,
+      "outside_db": -41.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "com",
+      "in_word": false,
+      "word_gap_s": 0.19
+    },
+    {
+      "range": "r015",
+      "side": "start",
+      "src_time": 36.6,
+      "out_time": 27.5,
+      "inside_db": -45.0,
+      "outside_db": -44.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "com",
+      "in_word": false,
+      "word_gap_s": 0.21
+    },
+    {
+      "range": "r015",
+      "side": "end",
+      "src_time": 37.542,
+      "out_time": 28.458,
+      "inside_db": -42.1,
+      "outside_db": -46.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r016",
+      "side": "start",
+      "src_time": 37.69,
+      "out_time": 28.458,
+      "inside_db": -46.2,
+      "outside_db": -45.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r016",
+      "side": "end",
+      "src_time": 38.5,
+      "out_time": 29.25,
+      "inside_db": -44.1,
+      "outside_db": -45.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r017",
+      "side": "start",
+      "src_time": 38.73,
+      "out_time": 29.25,
+      "inside_db": -47.4,
+      "outside_db": -43.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r017",
+      "side": "end",
+      "src_time": 39.458,
+      "out_time": 29.958,
+      "inside_db": -43.8,
+      "outside_db": -44.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r018",
+      "side": "start",
+      "src_time": 39.75,
+      "out_time": 29.958,
+      "inside_db": -41.9,
+      "outside_db": -44.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r018",
+      "side": "end",
+      "src_time": 41.458,
+      "out_time": 31.667,
+      "inside_db": -40.1,
+      "outside_db": -43.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r019",
+      "side": "start",
+      "src_time": 42.13,
+      "out_time": 31.667,
+      "inside_db": -48.0,
+      "outside_db": -47.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r019",
+      "side": "end",
+      "src_time": 43.208,
+      "out_time": 32.75,
+      "inside_db": -40.4,
+      "outside_db": -40.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r020",
+      "side": "start",
+      "src_time": 43.32,
+      "out_time": 32.75,
+      "inside_db": -38.5,
+      "outside_db": -40.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r020",
+      "side": "end",
+      "src_time": 46.292,
+      "out_time": 35.708,
+      "inside_db": -38.8,
+      "outside_db": -41.3,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r021",
+      "side": "start",
+      "src_time": 47.48,
+      "out_time": 35.708,
+      "inside_db": -46.5,
+      "outside_db": -46.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r021",
+      "side": "end",
+      "src_time": 48.5,
+      "out_time": 36.708,
+      "inside_db": -43.0,
+      "outside_db": -46.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r022",
+      "side": "start",
+      "src_time": 49.15,
+      "out_time": 36.708,
+      "inside_db": -44.6,
+      "outside_db": -44.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r022",
+      "side": "end",
+      "src_time": 51.333,
+      "out_time": 38.875,
+      "inside_db": -43.0,
+      "outside_db": -45.3,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r023",
+      "side": "start",
+      "src_time": 51.94,
+      "out_time": 38.875,
+      "inside_db": -47.7,
+      "outside_db": -44.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r023",
+      "side": "end",
+      "src_time": 53.292,
+      "out_time": 40.208,
+      "inside_db": -41.8,
+      "outside_db": -41.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "e",
+      "in_word": false,
+      "word_gap_s": 0.22
+    },
+    {
+      "range": "r024",
+      "side": "start",
+      "src_time": 53.4,
+      "out_time": 40.208,
+      "inside_db": -45.0,
+      "outside_db": -43.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "e",
+      "in_word": false,
+      "word_gap_s": 0.21
+    },
+    {
+      "range": "r024",
+      "side": "end",
+      "src_time": 55.583,
+      "out_time": 42.375,
+      "inside_db": -43.6,
+      "outside_db": -46.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r025",
+      "side": "start",
+      "src_time": 56.37,
+      "out_time": 42.375,
+      "inside_db": -31.0,
+      "outside_db": -45.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r025",
+      "side": "end",
+      "src_time": 58.5,
+      "out_time": 44.5,
+      "inside_db": -36.7,
+      "outside_db": -40.7,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r026",
+      "side": "start",
+      "src_time": 58.95,
+      "out_time": 44.5,
+      "inside_db": -49.3,
+      "outside_db": -47.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r026",
+      "side": "end",
+      "src_time": 61.333,
+      "out_time": 46.875,
+      "inside_db": -43.3,
+      "outside_db": -49.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r027",
+      "side": "start",
+      "src_time": 62.26,
+      "out_time": 46.875,
+      "inside_db": -51.0,
+      "outside_db": -50.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r027",
+      "side": "end",
+      "src_time": 62.75,
+      "out_time": 47.375,
+      "inside_db": -43.5,
+      "outside_db": -49.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r028",
+      "side": "start",
+      "src_time": 62.97,
+      "out_time": 47.375,
+      "inside_db": -50.2,
+      "outside_db": -47.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r028",
+      "side": "end",
+      "src_time": 66.833,
+      "out_time": 51.25,
+      "inside_db": -42.9,
+      "outside_db": -45.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r029",
+      "side": "start",
+      "src_time": 67.88,
+      "out_time": 51.25,
+      "inside_db": -46.5,
+      "outside_db": -48.1,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r029",
+      "side": "end",
+      "src_time": 70.958,
+      "out_time": 54.333,
+      "inside_db": -41.0,
+      "outside_db": -43.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r030",
+      "side": "start",
+      "src_time": 71.35,
+      "out_time": 54.333,
+      "inside_db": -46.6,
+      "outside_db": -45.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r030",
+      "side": "end",
+      "src_time": 72.458,
+      "out_time": 55.458,
+      "inside_db": -44.8,
+      "outside_db": -47.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r031",
+      "side": "start",
+      "src_time": 72.8,
+      "out_time": 55.458,
+      "inside_db": -46.3,
+      "outside_db": -47.9,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r031",
+      "side": "end",
+      "src_time": 73.667,
+      "out_time": 56.333,
+      "inside_db": -42.3,
+      "outside_db": -48.2,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r032",
+      "side": "start",
+      "src_time": 73.84,
+      "out_time": 56.333,
+      "inside_db": -48.7,
+      "outside_db": -49.0,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r032",
+      "side": "end",
+      "src_time": 75.542,
+      "out_time": 58.042,
+      "inside_db": -36.8,
+      "outside_db": -37.3,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": "decorado",
+      "in_word": false,
+      "word_gap_s": 0.0
+    },
+    {
+      "range": "r033",
+      "side": "start",
+      "src_time": 76.0,
+      "out_time": 58.042,
+      "inside_db": -48.4,
+      "outside_db": -48.6,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r033",
+      "side": "end",
+      "src_time": 76.833,
+      "out_time": 58.875,
+      "inside_db": -43.0,
+      "outside_db": -45.4,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r034",
+      "side": "start",
+      "src_time": 76.98,
+      "out_time": 58.875,
+      "inside_db": -40.4,
+      "outside_db": -49.8,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    },
+    {
+      "range": "r034",
+      "side": "end",
+      "src_time": 77.375,
+      "out_time": 59.25,
+      "inside_db": -39.7,
+      "outside_db": -44.5,
+      "gate_db": -33.2,
+      "in_speech": false,
+      "word": null,
+      "in_word": false,
+      "word_gap_s": null
+    }
+  ],
+  "dead_air": [],
+  "black": [],
+  "reference_level_db": -16.2,
+  "ranges": [
+    {
+      "id": "r001",
+      "level_db": -16.1,
+      "source_level_db": -20.6,
+      "speech_seconds": 1.05,
+      "gain_db": 0.0,
+      "delta_db": 0.1
+    },
+    {
+      "id": "r002",
+      "level_db": -16.8,
+      "source_level_db": -21.7,
+      "speech_seconds": 3.0,
+      "gain_db": 0.0,
+      "delta_db": -0.6
+    },
+    {
+      "id": "r003",
+      "level_db": -16.2,
+      "source_level_db": -21.4,
+      "speech_seconds": 1.55,
+      "gain_db": 0.0,
+      "delta_db": 0.0
+    },
+    {
+      "id": "r004",
+      "level_db": -15.5,
+      "source_level_db": -20.3,
+      "speech_seconds": 1.7,
+      "gain_db": 0.0,
+      "delta_db": 0.7
+    },
+    {
+      "id": "r005",
+      "level_db": -17.4,
+      "source_level_db": -22.9,
+      "speech_seconds": 0.65,
+      "gain_db": 0.0,
+      "delta_db": -1.2
+    },
+    {
+      "id": "r006",
+      "level_db": -16.4,
+      "source_level_db": -22.0,
+      "speech_seconds": 1.35,
+      "gain_db": 0.0,
+      "delta_db": -0.2
+    },
+    {
+      "id": "r007",
+      "level_db": -15.6,
+      "source_level_db": -23.1,
+      "speech_seconds": 0.4,
+      "gain_db": 0.0,
+      "delta_db": 0.6
+    },
+    {
+      "id": "r008",
+      "level_db": -17.2,
+      "source_level_db": -22.1,
+      "speech_seconds": 2.65,
+      "gain_db": 0.0,
+      "delta_db": -1.0
+    },
+    {
+      "id": "r009",
+      "level_db": -14.8,
+      "source_level_db": -18.0,
+      "speech_seconds": 1.95,
+      "gain_db": 0.0,
+      "delta_db": 1.4
+    },
+    {
+      "id": "r010",
+      "level_db": -14.7,
+      "source_level_db": -19.4,
+      "speech_seconds": 1.65,
+      "gain_db": 0.0,
+      "delta_db": 1.5
+    },
+    {
+      "id": "r011",
+      "level_db": -16.6,
+      "source_level_db": -19.7,
+      "speech_seconds": 1.15,
+      "gain_db": 0.0,
+      "delta_db": -0.4
+    },
+    {
+      "id": "r012",
+      "level_db": -15.1,
+      "source_level_db": -18.9,
+      "speech_seconds": 2.65,
+      "gain_db": 0.0,
+      "delta_db": 1.1
+    },
+    {
+      "id": "r013",
+      "level_db": -16.8,
+      "source_level_db": -23.4,
+      "speech_seconds": 0.4,
+      "gain_db": 0.0,
+      "delta_db": -0.6
+    },
+    {
+      "id": "r014",
+      "level_db": -13.6,
+      "source_level_db": -18.5,
+      "speech_seconds": 1.0,
+      "gain_db": 0.0,
+      "delta_db": 2.6
+    },
+    {
+      "id": "r015",
+      "level_db": -17.3,
+      "source_level_db": -22.9,
+      "speech_seconds": 0.65,
+      "gain_db": 0.0,
+      "delta_db": -1.1
+    },
+    {
+      "id": "r016",
+      "level_db": -17.6,
+      "source_level_db": -22.4,
+      "speech_seconds": 0.65,
+      "gain_db": 0.0,
+      "delta_db": -1.4
+    },
+    {
+      "id": "r017",
+      "level_db": -14.4,
+      "source_level_db": -18.6,
+      "speech_seconds": 0.45,
+      "gain_db": 0.0,
+      "delta_db": 1.8
+    },
+    {
+      "id": "r018",
+      "level_db": -14.7,
+      "source_level_db": -20.2,
+      "speech_seconds": 1.0,
+      "gain_db": 0.0,
+      "delta_db": 1.5
+    },
+    {
+      "id": "r019",
+      "level_db": -15.8,
+      "source_level_db": -19.6,
+      "speech_seconds": 0.7,
+      "gain_db": 0.0,
+      "delta_db": 0.4
+    },
+    {
+      "id": "r020",
+      "level_db": -18.5,
+      "source_level_db": -24.1,
+      "speech_seconds": 2.0,
+      "gain_db": 0.0,
+      "delta_db": -2.3
+    },
+    {
+      "id": "r021",
+      "level_db": -14.2,
+      "source_level_db": -17.9,
+      "speech_seconds": 0.8,
+      "gain_db": 0.0,
+      "delta_db": 2.0
+    },
+    {
+      "id": "r022",
+      "level_db": -18.8,
+      "source_level_db": -24.3,
+      "speech_seconds": 1.7,
+      "gain_db": 0.0,
+      "delta_db": -2.6
+    },
+    {
+      "id": "r023",
+      "level_db": -14.8,
+      "source_level_db": -20.0,
+      "speech_seconds": 0.85,
+      "gain_db": 0.0,
+      "delta_db": 1.4
+    },
+    {
+      "id": "r024",
+      "level_db": -14.9,
+      "source_level_db": -19.6,
+      "speech_seconds": 1.85,
+      "gain_db": 0.0,
+      "delta_db": 1.3
+    },
+    {
+      "id": "r025",
+      "level_db": -15.5,
+      "source_level_db": -20.6,
+      "speech_seconds": 1.5,
+      "gain_db": 0.0,
+      "delta_db": 0.7
+    },
+    {
+      "id": "r026",
+      "level_db": -17.4,
+      "source_level_db": -22.4,
+      "speech_seconds": 1.7,
+      "gain_db": 0.0,
+      "delta_db": -1.2
+    },
+    {
+      "id": "r027",
+      "level_db": -16.4,
+      "source_level_db": -22.5,
+      "speech_seconds": 0.25,
+      "gain_db": 0.0,
+      "delta_db": -0.2
+    },
+    {
+      "id": "r028",
+      "level_db": -16.2,
+      "source_level_db": -20.6,
+      "speech_seconds": 3.2,
+      "gain_db": 0.0,
+      "delta_db": 0.0
+    },
+    {
+      "id": "r029",
+      "level_db": -16.9,
+      "source_level_db": -23.2,
+      "speech_seconds": 2.05,
+      "gain_db": 0.0,
+      "delta_db": -0.7
+    },
+    {
+      "id": "r030",
+      "level_db": -15.1,
+      "source_level_db": -19.8,
+      "speech_seconds": 0.8,
+      "gain_db": 0.0,
+      "delta_db": 1.1
+    },
+    {
+      "id": "r031",
+      "level_db": -14.2,
+      "source_level_db": -18.8,
+      "speech_seconds": 0.65,
+      "gain_db": 0.0,
+      "delta_db": 2.0
+    },
+    {
+      "id": "r032",
+      "level_db": -15.8,
+      "source_level_db": -20.1,
+      "speech_seconds": 1.45,
+      "gain_db": 0.0,
+      "delta_db": 0.4
+    },
+    {
+      "id": "r033",
+      "level_db": -14.2,
+      "source_level_db": -17.3,
+      "speech_seconds": 0.6,
+      "gain_db": 0.0,
+      "delta_db": 2.0
+    },
+    {
+      "id": "r034",
+      "level_db": -14.9,
+      "source_level_db": -17.5,
+      "speech_seconds": 0.25,
+      "gain_db": 0.0,
+      "delta_db": 1.3
+    }
+  ],
+  "warnings": [],
+  "flags": [],
+  "ok": true,
+  "verificationIdentity": "2de27ff80e80ea1972cfbe79abe814105c2397cc9ae2cce66cbac2342c1832e3",
+  "status": "passed",
+  "approval_requested": true
+}

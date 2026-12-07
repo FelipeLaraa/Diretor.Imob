@@ -1,0 +1,359 @@
+{
+  "version": 1,
+  "sources": {
+    "IMG_1494_sdr": "/home/felipe/editonny-jobs/cury-tenor/IMG_1494_sdr.mp4"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "24"
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r001",
+      "source": "IMG_1494_sdr",
+      "start": 0.89,
+      "end": 2.29,
+      "beat": "",
+      "quote": "800 reais.",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r002",
+      "source": "IMG_1494_sdr",
+      "start": 3.36,
+      "end": 7.38,
+      "beat": "",
+      "quote": "É só o que você precisa pra dar entrada no seu primeiro AP em São Paulo.",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r003",
+      "source": "IMG_1494_sdr",
+      "start": 8.39,
+      "end": 10.27,
+      "beat": "",
+      "quote": "Eu sei o que você tá pensando,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r004",
+      "source": "IMG_1494_sdr",
+      "start": 10.69,
+      "end": 12.76,
+      "beat": "",
+      "quote": "comprar na planta dá um frio na barriga, dá medo,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r005",
+      "source": "IMG_1494_sdr",
+      "start": 12.97,
+      "end": 13.77,
+      "beat": "",
+      "quote": "comprar na planta dá um frio na barriga, dá medo,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r006",
+      "source": "IMG_1494_sdr",
+      "start": 14.42,
+      "end": 16.29,
+      "beat": "",
+      "quote": "mas por isso que importa quem constrói.",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r007",
+      "source": "IMG_1494_sdr",
+      "start": 16.78,
+      "end": 17.54,
+      "beat": "",
+      "quote": "É a Cury, uma empresa que já entregou mais de 30 lançamentos em 2026,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r008",
+      "source": "IMG_1494_sdr",
+      "start": 18.05,
+      "end": 21.5,
+      "beat": "",
+      "quote": "É a Cury, uma empresa que já entregou mais de 30 lançamentos em 2026,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r009",
+      "source": "IMG_1494_sdr",
+      "start": 21.84,
+      "end": 24.32,
+      "beat": "",
+      "quote": "das que mais entrega no Brasil,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r010",
+      "source": "IMG_1494_sdr",
+      "start": 25.05,
+      "end": 27.22,
+      "beat": "",
+      "quote": "eu não tô falando de qualquer apartamento.",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r011",
+      "source": "IMG_1494_sdr",
+      "start": 27.91,
+      "end": 29.26,
+      "beat": "",
+      "quote": "é o Cidade Villa-Lobos,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r012",
+      "source": "IMG_1494_sdr",
+      "start": 29.99,
+      "end": 33.33,
+      "beat": "",
+      "quote": "do lado do Parque Villa-Lobos e do metrô Linha 9,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r013",
+      "source": "IMG_1494_sdr",
+      "start": 34.16,
+      "end": 34.97,
+      "beat": "",
+      "quote": "estúdio,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r014",
+      "source": "IMG_1494_sdr",
+      "start": 35.21,
+      "end": 36.43,
+      "beat": "",
+      "quote": "dois dormitórios com piscina, academia,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r015",
+      "source": "IMG_1494_sdr",
+      "start": 36.6,
+      "end": 37.55,
+      "beat": "",
+      "quote": "dois dormitórios com piscina, academia,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r016",
+      "source": "IMG_1494_sdr",
+      "start": 37.69,
+      "end": 38.5,
+      "beat": "",
+      "quote": "dois dormitórios com piscina, academia,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r017",
+      "source": "IMG_1494_sdr",
+      "start": 38.73,
+      "end": 39.46,
+      "beat": "",
+      "quote": "pet care",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r018",
+      "source": "IMG_1494_sdr",
+      "start": 39.75,
+      "end": 41.46,
+      "beat": "",
+      "quote": "e churrasqueira,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r019",
+      "source": "IMG_1494_sdr",
+      "start": 42.13,
+      "end": 43.22,
+      "beat": "",
+      "quote": "e você não vai acreditar, a partir de 255 mil reais,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r020",
+      "source": "IMG_1494_sdr",
+      "start": 43.32,
+      "end": 46.28,
+      "beat": "",
+      "quote": "e você não vai acreditar, a partir de 255 mil reais,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r021",
+      "source": "IMG_1494_sdr",
+      "start": 47.48,
+      "end": 48.48,
+      "beat": "",
+      "quote": "agora o pulo do gato",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r022",
+      "source": "IMG_1494_sdr",
+      "start": 49.15,
+      "end": 51.32,
+      "beat": "",
+      "quote": "é que até 20 de dezembro tem desconto.",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r023",
+      "source": "IMG_1494_sdr",
+      "start": 51.94,
+      "end": 53.3,
+      "beat": "",
+      "quote": "Entrada facilitada e a taxa mais baixa do ano Que",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r024",
+      "source": "IMG_1494_sdr",
+      "start": 53.4,
+      "end": 55.57,
+      "beat": "",
+      "quote": "Entrada facilitada e a taxa mais baixa do ano Que",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r025",
+      "source": "IMG_1494_sdr",
+      "start": 56.37,
+      "end": 58.48,
+      "beat": "",
+      "quote": "vocês sabem que em 2026 a",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r026",
+      "source": "IMG_1494_sdr",
+      "start": 58.95,
+      "end": 61.33,
+      "beat": "",
+      "quote": "taxa para financiamento vai aumentar",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r027",
+      "source": "IMG_1494_sdr",
+      "start": 62.26,
+      "end": 62.74,
+      "beat": "",
+      "quote": "Então tem",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r028",
+      "source": "IMG_1494_sdr",
+      "start": 62.97,
+      "end": 66.83,
+      "beat": "",
+      "quote": "gente começando a pagar 800 reais por mês para garantir o seu primeiro imóvel",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r029",
+      "source": "IMG_1494_sdr",
+      "start": 67.88,
+      "end": 70.94,
+      "beat": "",
+      "quote": "Antes que essa condição termine ou que essa condição vire o ano Me",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r030",
+      "source": "IMG_1494_sdr",
+      "start": 71.35,
+      "end": 72.45,
+      "beat": "",
+      "quote": "chama no WhatsApp,",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r031",
+      "source": "IMG_1494_sdr",
+      "start": 72.8,
+      "end": 73.68,
+      "beat": "",
+      "quote": "pega a tabela e agenda o seu turno decorado",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r032",
+      "source": "IMG_1494_sdr",
+      "start": 73.84,
+      "end": 75.56,
+      "beat": "",
+      "quote": "pega a tabela e agenda o seu turno decorado",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r033",
+      "source": "IMG_1494_sdr",
+      "start": 76.0,
+      "end": 76.83,
+      "beat": "",
+      "quote": "Tô te esperando, vem!",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    },
+    {
+      "id": "r034",
+      "source": "IMG_1494_sdr",
+      "start": 76.98,
+      "end": 77.39,
+      "beat": "",
+      "quote": "Tô te esperando, vem!",
+      "reason": "assemble_cut: final complete take of the phrase + waveform cutting",
+      "gain_db": 0
+    }
+  ],
+  "contractHash": "1395cf5aeaaffb5e297729fc19dc77cc2bffee00dc19fa974cf7381715981ab9"
+}

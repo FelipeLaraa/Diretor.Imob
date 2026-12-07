@@ -1,0 +1,641 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4",
+  "source_sig": "633135:1794445993783514000",
+  "source_sha256": "e7c8ed2564c21f1073e49553a422834bdfc1da27e4c74fb804b27ab380bc1228",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "voz",
+  "duration": 43.667,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Ganha",
+      "start": 0.0,
+      "end": 0.46,
+      "prob": 0.989
+    },
+    {
+      "text": "de",
+      "start": 0.46,
+      "end": 0.58,
+      "prob": 1.0
+    },
+    {
+      "text": "3",
+      "start": 0.58,
+      "end": 0.78,
+      "prob": 0.783
+    },
+    {
+      "text": "a",
+      "start": 0.78,
+      "end": 0.96,
+      "prob": 1.0
+    },
+    {
+      "text": "6",
+      "start": 0.96,
+      "end": 1.14,
+      "prob": 1.0
+    },
+    {
+      "text": "salários",
+      "start": 1.14,
+      "end": 1.56,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 1.56,
+      "end": 1.7,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 1.7,
+      "end": 1.9,
+      "prob": 1.0
+    },
+    {
+      "text": "sair",
+      "start": 1.9,
+      "end": 2.2,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 2.2,
+      "end": 2.36,
+      "prob": 1.0
+    },
+    {
+      "text": "aluguel?",
+      "start": 2.36,
+      "end": 2.74,
+      "prob": 1.0
+    },
+    {
+      "text": "Olha",
+      "start": 3.645,
+      "end": 3.82,
+      "prob": 0.997
+    },
+    {
+      "text": "esse",
+      "start": 3.82,
+      "end": 4.0,
+      "prob": 0.987
+    },
+    {
+      "text": "AP",
+      "start": 4.0,
+      "end": 4.16,
+      "prob": 0.635
+    },
+    {
+      "text": "novo",
+      "start": 4.16,
+      "end": 4.5,
+      "prob": 0.972
+    },
+    {
+      "text": "na",
+      "start": 4.5,
+      "end": 4.66,
+      "prob": 1.0
+    },
+    {
+      "text": "Barra",
+      "start": 4.66,
+      "end": 4.92,
+      "prob": 0.993
+    },
+    {
+      "text": "Funda,",
+      "start": 4.92,
+      "end": 5.28,
+      "prob": 0.986
+    },
+    {
+      "text": "perto",
+      "start": 5.62,
+      "end": 5.84,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 5.84,
+      "end": 5.98,
+      "prob": 1.0
+    },
+    {
+      "text": "metrô.",
+      "start": 5.98,
+      "end": 6.32,
+      "prob": 0.995
+    },
+    {
+      "text": "É",
+      "start": 7.138,
+      "end": 7.22,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 7.22,
+      "end": 7.4,
+      "prob": 1.0
+    },
+    {
+      "text": "Parque",
+      "start": 7.4,
+      "end": 7.7,
+      "prob": 0.986
+    },
+    {
+      "text": "das",
+      "start": 7.7,
+      "end": 7.84,
+      "prob": 0.997
+    },
+    {
+      "text": "Perdizes,",
+      "start": 7.84,
+      "end": 8.36,
+      "prob": 0.98
+    },
+    {
+      "text": "lançamento",
+      "start": 8.749,
+      "end": 9.4,
+      "prob": 0.998
+    },
+    {
+      "text": "da",
+      "start": 9.4,
+      "end": 9.52,
+      "prob": 1.0
+    },
+    {
+      "text": "Cury.",
+      "start": 9.52,
+      "end": 9.8,
+      "prob": 0.788
+    },
+    {
+      "text": "Fica",
+      "start": 10.712,
+      "end": 10.94,
+      "prob": 1.0
+    },
+    {
+      "text": "perto",
+      "start": 10.94,
+      "end": 11.3,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 11.3,
+      "end": 11.46,
+      "prob": 1.0
+    },
+    {
+      "text": "Estação",
+      "start": 11.46,
+      "end": 11.76,
+      "prob": 0.879
+    },
+    {
+      "text": "Palmeiras",
+      "start": 11.76,
+      "end": 12.22,
+      "prob": 1.0
+    },
+    {
+      "text": "Barra",
+      "start": 12.22,
+      "end": 12.58,
+      "prob": 0.995
+    },
+    {
+      "text": "Funda,",
+      "start": 12.58,
+      "end": 12.9,
+      "prob": 0.999
+    },
+    {
+      "text": "metrô,",
+      "start": 13.18,
+      "end": 13.6,
+      "prob": 0.999
+    },
+    {
+      "text": "trem",
+      "start": 13.86,
+      "end": 14.0,
+      "prob": 0.995
+    },
+    {
+      "text": "e",
+      "start": 14.0,
+      "end": 14.18,
+      "prob": 1.0
+    },
+    {
+      "text": "rodoviária",
+      "start": 14.18,
+      "end": 14.72,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 14.72,
+      "end": 14.84,
+      "prob": 1.0
+    },
+    {
+      "text": "mesmo",
+      "start": 14.84,
+      "end": 15.12,
+      "prob": 1.0
+    },
+    {
+      "text": "lugar.",
+      "start": 15.12,
+      "end": 15.5,
+      "prob": 1.0
+    },
+    {
+      "text": "Tem",
+      "start": 16.361,
+      "end": 16.48,
+      "prob": 0.999
+    },
+    {
+      "text": "planta",
+      "start": 16.48,
+      "end": 16.92,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 16.92,
+      "end": 17.04,
+      "prob": 1.0
+    },
+    {
+      "text": "1",
+      "start": 17.04,
+      "end": 17.2,
+      "prob": 0.664
+    },
+    {
+      "text": "e",
+      "start": 17.2,
+      "end": 17.3,
+      "prob": 1.0
+    },
+    {
+      "text": "2",
+      "start": 17.3,
+      "end": 17.5,
+      "prob": 1.0
+    },
+    {
+      "text": "dormitórios,",
+      "start": 17.5,
+      "end": 18.14,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 18.34,
+      "end": 18.58,
+      "prob": 0.998
+    },
+    {
+      "text": "terraço",
+      "start": 18.58,
+      "end": 19.04,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 19.342,
+      "end": 19.4,
+      "prob": 0.755
+    },
+    {
+      "text": "opção",
+      "start": 19.4,
+      "end": 19.84,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 19.84,
+      "end": 20.08,
+      "prob": 1.0
+    },
+    {
+      "text": "suíte.",
+      "start": 20.08,
+      "end": 20.48,
+      "prob": 0.996
+    },
+    {
+      "text": "No",
+      "start": 21.374,
+      "end": 21.48,
+      "prob": 1.0
+    },
+    {
+      "text": "condomínio,",
+      "start": 21.48,
+      "end": 22.04,
+      "prob": 0.999
+    },
+    {
+      "text": "piscina,",
+      "start": 22.3,
+      "end": 22.76,
+      "prob": 1.0
+    },
+    {
+      "text": "beach",
+      "start": 23.06,
+      "end": 23.28,
+      "prob": 0.875
+    },
+    {
+      "text": "tennis,",
+      "start": 23.28,
+      "end": 23.58,
+      "prob": 0.454
+    },
+    {
+      "text": "sauna,",
+      "start": 24.0,
+      "end": 24.28,
+      "prob": 1.0
+    },
+    {
+      "text": "academia,",
+      "start": 24.6,
+      "end": 24.94,
+      "prob": 1.0
+    },
+    {
+      "text": "pet",
+      "start": 25.46,
+      "end": 25.64,
+      "prob": 0.725
+    },
+    {
+      "text": "place",
+      "start": 25.64,
+      "end": 26.06,
+      "prob": 0.971
+    },
+    {
+      "text": "e",
+      "start": 26.06,
+      "end": 26.22,
+      "prob": 0.997
+    },
+    {
+      "text": "churrasqueira.",
+      "start": 26.22,
+      "end": 26.78,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 27.655,
+      "end": 27.725,
+      "prob": 0.137
+    },
+    {
+      "text": "na",
+      "start": 27.725,
+      "end": 27.825,
+      "prob": 0.969
+    },
+    {
+      "text": "região,",
+      "start": 27.825,
+      "end": 28.225,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 28.445,
+      "end": 28.685,
+      "prob": 0.999
+    },
+    {
+      "text": "Parque",
+      "start": 28.685,
+      "end": 28.985,
+      "prob": 0.578
+    },
+    {
+      "text": "da",
+      "start": 28.985,
+      "end": 29.125,
+      "prob": 0.996
+    },
+    {
+      "text": "Água",
+      "start": 29.125,
+      "end": 29.365,
+      "prob": 0.998
+    },
+    {
+      "text": "Branca.",
+      "start": 29.365,
+      "end": 29.725,
+      "prob": 0.998
+    },
+    {
+      "text": "Quando",
+      "start": 30.612,
+      "end": 30.805,
+      "prob": 0.999
+    },
+    {
+      "text": "pegar",
+      "start": 30.805,
+      "end": 31.085,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 31.085,
+      "end": 31.245,
+      "prob": 1.0
+    },
+    {
+      "text": "chave,",
+      "start": 31.245,
+      "end": 31.545,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 31.705,
+      "end": 31.885,
+      "prob": 1.0
+    },
+    {
+      "text": "parcela",
+      "start": 31.885,
+      "end": 32.245,
+      "prob": 1.0
+    },
+    {
+      "text": "troca",
+      "start": 32.245,
+      "end": 32.625,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 32.625,
+      "end": 32.705,
+      "prob": 0.986
+    },
+    {
+      "text": "aluguel.",
+      "start": 32.705,
+      "end": 33.065,
+      "prob": 0.998
+    },
+    {
+      "text": "Não",
+      "start": 33.974,
+      "end": 34.185,
+      "prob": 0.993
+    },
+    {
+      "text": "soma.",
+      "start": 34.185,
+      "end": 34.665,
+      "prob": 0.997
+    },
+    {
+      "text": "As",
+      "start": 35.517,
+      "end": 35.685,
+      "prob": 0.998
+    },
+    {
+      "text": "vendas",
+      "start": 35.685,
+      "end": 36.065,
+      "prob": 1.0
+    },
+    {
+      "text": "acabaram",
+      "start": 36.065,
+      "end": 36.505,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 36.505,
+      "end": 36.645,
+      "prob": 1.0
+    },
+    {
+      "text": "abrir.",
+      "start": 36.645,
+      "end": 36.925,
+      "prob": 1.0
+    },
+    {
+      "text": "Comenta",
+      "start": 37.78,
+      "end": 38.125,
+      "prob": 0.999
+    },
+    {
+      "text": "Perdizes",
+      "start": 38.125,
+      "end": 38.665,
+      "prob": 0.628
+    },
+    {
+      "text": "que",
+      "start": 38.665,
+      "end": 38.825,
+      "prob": 0.998
+    },
+    {
+      "text": "eu",
+      "start": 38.825,
+      "end": 38.945,
+      "prob": 1.0
+    },
+    {
+      "text": "faço",
+      "start": 38.945,
+      "end": 39.245,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 39.245,
+      "end": 39.385,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 39.385,
+      "end": 39.525,
+      "prob": 1.0
+    },
+    {
+      "text": "simulação.",
+      "start": 39.525,
+      "end": 40.165,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 26.78,
+      "text": "Ganha de 3 a 6 salários e quer sair do aluguel? Olha esse AP novo na Barra Funda, perto do metrô. É o Parque das Perdizes, lançamento da Cury. Fica perto da Estação Palmeiras Barra Funda, metrô, trem e rodoviária no mesmo lugar. Tem planta de 1 e 2 dormitórios, com terraço e opção com suíte. No condomínio, piscina, beach tennis, sauna, academia, pet place e churrasqueira."
+    },
+    {
+      "start": 27.655,
+      "end": 40.165,
+      "text": "e na região, o Parque da Água Branca. Quando pegar a chave, a parcela troca o aluguel. Não soma. As vendas acabaram de abrir. Comenta Perdizes que eu faço a sua simulação."
+    }
+  ],
+  "prompt": " Cury, Palmeiras-Barra Funda, Parque das Perdizes, Barra Funda, beach tennis, pet place, Água Branca",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -21.5
+    ],
+    "noise_db": -51.3,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 14
+  },
+  "timing": {
+    "audio_s": 0.57,
+    "whisper_s": 88.59,
+    "total_s": 89.17
+  },
+  "voice_seconds": 30.88
+}

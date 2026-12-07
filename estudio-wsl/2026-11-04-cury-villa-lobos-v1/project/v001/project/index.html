@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<title>Cury Villa Lobos v1 (compose)</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Caveat;src:url("assets/fonts/Caveat.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:Mono;src:url("assets/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 800;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:100%;height:100%;overflow:hidden;font-family:Montserrat;background:#000;color:#352c40}
+#stage{position:absolute;inset:0}
+#bg{position:absolute;inset:0;opacity:0;background-color:#fffdfd;background-image:linear-gradient(#e6ddf8 2px,transparent 2px),linear-gradient(90deg,#e6ddf8 2px,transparent 2px);background-size:60px 60px}
+#border{position:absolute;left:520px;top:980px;width:400px;height:540px;border-radius:40px;opacity:0;box-shadow:0 0 0 6px #c7b7ef, 0 16px 0 2px #665080, 0 30px 50px rgba(53,44,64,.35)}
+#frame{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#inner,#innerp{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#cam,.person-behind,.last{position:absolute;left:0px;top:0px;width:1080px;height:1920px;object-fit:cover}
+#behind,#pieces,#backgrounds{position:absolute;inset:0}
+.parallax-background{position:absolute;inset:0;transform-origin:50% 50%}
+.track{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:40px;right:40px;text-align:center;white-space:nowrap;font-weight:900;color:#ffffff;
+  opacity:0;letter-spacing:.5px;-webkit-text-stroke:10px #352c40;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);z-index:50}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="59.25" data-width="1080" data-height="1920" data-fps="24">
+<div id="stage" data-track-index="60" data-timeline-label="Camera and scenes">
+<div id="bg" data-track-index="63" data-timeline-label="Background paper"></div>
+<div id="border" data-track-index="64" data-timeline-label="Frame border"></div>
+<div id="frame" data-track-index="62" data-timeline-label="Frame crop"><div id="inner" class="camera" data-track-index="61" data-timeline-label="Camera: zoom and position">
+  <video id="cam" src="assets/cut.mp4" muted playsinline data-start="0" data-duration="59.25" data-media-start="0.0" data-track-index="0" data-timeline-label="Cut video"></video>
+</div></div>
+<div id="pieces" data-track-index="67" data-timeline-label="Animation layer">
+<div class="cap caption-cue clip" id="cap0" data-start="0.06" data-duration="1.36" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 800 REAIS" style="top:1202px;font-size:60px">800 REAIS</div>
+<div class="cap caption-cue clip" id="cap1" data-start="1.48" data-duration="0.38" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · É SÓ" style="top:1202px;font-size:60px">É SÓ</div>
+<div class="cap caption-cue clip" id="cap2" data-start="1.86" data-duration="0.58" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O QUE VOCÊ" style="top:1202px;font-size:60px">O QUE VOCÊ</div>
+<div class="cap caption-cue clip" id="cap3" data-start="2.55" data-duration="0.34" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PRECISA PRA" style="top:1202px;font-size:60px">PRECISA PRA</div>
+<div class="cap caption-cue clip" id="cap4" data-start="2.89" data-duration="0.63" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DAR ENTRADA NO" style="top:1202px;font-size:60px">DAR ENTRADA NO</div>
+<div class="cap caption-cue clip" id="cap5" data-start="3.52" data-duration="0.74" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · SEU PRIMEIRO" style="top:1202px;font-size:60px">SEU PRIMEIRO</div>
+<div class="cap caption-cue clip" id="cap6" data-start="4.26" data-duration="0.84" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · AP EM SÃO" style="top:1202px;font-size:60px">AP EM SÃO</div>
+<div class="cap caption-cue clip" id="cap7" data-start="5.15" data-duration="0.45" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PAULO EU SEI" style="top:1202px;font-size:60px">PAULO EU SEI</div>
+<div class="cap caption-cue clip" id="cap8" data-start="5.6" data-duration="0.31" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O QUE VOCÊ" style="top:1202px;font-size:60px">O QUE VOCÊ</div>
+<div class="cap caption-cue clip" id="cap9" data-start="5.91" data-duration="0.81" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · TÁ PENSANDO" style="top:1202px;font-size:60px">TÁ PENSANDO</div>
+<div class="cap caption-cue clip" id="cap10" data-start="6.72" data-duration="0.83" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · COMPRAR" style="top:1202px;font-size:60px">COMPRAR</div>
+<div class="cap caption-cue clip" id="cap11" data-start="7.55" data-duration="0.6" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NA PLANTA" style="top:1202px;font-size:60px">NA PLANTA</div>
+<div class="cap caption-cue clip" id="cap12" data-start="8.15" data-duration="0.41" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DÁ UM FRIO" style="top:1202px;font-size:60px">DÁ UM FRIO</div>
+<div class="cap caption-cue clip" id="cap13" data-start="8.56" data-duration="0.76" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NA BARRIGA" style="top:1202px;font-size:60px">NA BARRIGA</div>
+<div class="cap caption-cue clip" id="cap14" data-start="9.35" data-duration="0.63" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DÁ MEDO" style="top:1202px;font-size:60px">DÁ MEDO</div>
+<div class="cap caption-cue clip" id="cap15" data-start="10.14" data-duration="0.38" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MAS POR ISSO" style="top:1202px;font-size:60px">MAS POR ISSO</div>
+<div class="cap caption-cue clip" id="cap16" data-start="10.52" data-duration="0.58" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE IMPORTA" style="top:1202px;font-size:60px">QUE IMPORTA</div>
+<div class="cap caption-cue clip" id="cap17" data-start="11.16" data-duration="0.84" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUEM CONSTRÓI" style="top:1202px;font-size:60px">QUEM CONSTRÓI</div>
+<div class="cap caption-cue clip" id="cap18" data-start="12.05" data-duration="0.61" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · É A CURY" style="top:1202px;font-size:60px">É A CURY</div>
+<div class="cap caption-cue clip" id="cap19" data-start="12.72" data-duration="0.64" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · UMA EMPRESA" style="top:1202px;font-size:60px">UMA EMPRESA</div>
+<div class="cap caption-cue clip" id="cap20" data-start="13.36" data-duration="0.27" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE JÁ" style="top:1202px;font-size:60px">QUE JÁ</div>
+<div class="cap caption-cue clip" id="cap21" data-start="13.63" data-duration="0.29" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ENTREGOU MAIS" style="top:1202px;font-size:60px">ENTREGOU MAIS</div>
+<div class="cap caption-cue clip" id="cap22" data-start="13.92" data-duration="0.62" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DE 30" style="top:1202px;font-size:60px">DE 30</div>
+<div class="cap caption-cue clip" id="cap23" data-start="14.77" data-duration="0.31" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · LANÇAMENTOS" style="top:1202px;font-size:60px">LANÇAMENTOS</div>
+<div class="cap caption-cue clip" id="cap24" data-start="15.08" data-duration="1.0" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · EM 2026" style="top:1202px;font-size:60px">EM 2026</div>
+<div class="cap caption-cue clip" id="cap25" data-start="16.23" data-duration="0.49" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · UMA DAS QUE" style="top:1202px;font-size:60px">UMA DAS QUE</div>
+<div class="cap caption-cue clip" id="cap26" data-start="16.72" data-duration="0.98" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MAIS ENTREGA" style="top:1202px;font-size:60px">MAIS ENTREGA</div>
+<div class="cap caption-cue clip" id="cap27" data-start="17.75" data-duration="0.79" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NO BRASIL" style="top:1202px;font-size:60px">NO BRASIL</div>
+<div class="cap caption-cue clip" id="cap28" data-start="18.7" data-duration="0.14" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E EU" style="top:1202px;font-size:60px">E EU</div>
+<div class="cap caption-cue clip" id="cap29" data-start="18.84" data-duration="0.77" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NÃO TÔ FALANDO" style="top:1202px;font-size:60px">NÃO TÔ FALANDO</div>
+<div class="cap caption-cue clip" id="cap30" data-start="19.61" data-duration="0.59" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DE QUALQUER" style="top:1202px;font-size:60px">DE QUALQUER</div>
+<div class="cap caption-cue clip" id="cap31" data-start="20.43" data-duration="0.51" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · APARTAMENTO É" style="top:1202px;font-size:60px">APARTAMENTO É</div>
+<div class="cap caption-cue clip" id="cap32" data-start="20.94" data-duration="0.76" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O CIDADE" style="top:1202px;font-size:60px">O CIDADE</div>
+<div class="cap caption-cue clip" id="cap33" data-start="21.7" data-duration="0.52" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VILLA-LOBOS" style="top:1202px;font-size:60px">VILLA-LOBOS</div>
+<div class="cap caption-cue clip" id="cap34" data-start="22.22" data-duration="0.68" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO LADO" style="top:1202px;font-size:60px">DO LADO</div>
+<div class="cap caption-cue clip" id="cap35" data-start="22.91" data-duration="0.51" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO PARQUE" style="top:1202px;font-size:60px">DO PARQUE</div>
+<div class="cap caption-cue clip" id="cap36" data-start="23.42" data-duration="0.85" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VILLA-LOBOS E" style="top:1202px;font-size:60px">VILLA-LOBOS E</div>
+<div class="cap caption-cue clip" id="cap37" data-start="24.27" data-duration="0.77" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO METRÔ LINHA" style="top:1202px;font-size:60px">DO METRÔ LINHA</div>
+<div class="cap caption-cue clip" id="cap38" data-start="25.04" data-duration="0.467" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 9 OBRIGADO" style="top:1202px;font-size:60px">9 OBRIGADO</div>
+<div class="cap caption-cue clip" id="cap39" data-start="25.78" data-duration="0.475" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ESTÚDIO" style="top:1202px;font-size:60px">ESTÚDIO</div>
+<div class="cap caption-cue clip" id="cap40" data-start="26.43" data-duration="0.3" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DOIS" style="top:1202px;font-size:60px">DOIS</div>
+<div class="cap caption-cue clip" id="cap41" data-start="26.73" data-duration="0.825" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DORMITÓRIOS" style="top:1202px;font-size:60px">DORMITÓRIOS</div>
+<div class="cap caption-cue clip" id="cap42" data-start="27.56" data-duration="0.875" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · COM PISCINA" style="top:1202px;font-size:60px">COM PISCINA</div>
+<div class="cap caption-cue clip" id="cap43" data-start="28.51" data-duration="0.645" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ACADEMIA" style="top:1202px;font-size:60px">ACADEMIA</div>
+<div class="cap caption-cue clip" id="cap44" data-start="29.31" data-duration="1.005" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PET CARE E" style="top:1202px;font-size:60px">PET CARE E</div>
+<div class="cap caption-cue clip" id="cap45" data-start="30.43" data-duration="0.619" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · CHURRASQUEIRA" style="top:1202px;font-size:60px">CHURRASQUEIRA</div>
+<div class="cap caption-cue clip" id="cap46" data-start="31.72" data-duration="0.36" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E VOCÊ NÃO" style="top:1202px;font-size:60px">E VOCÊ NÃO</div>
+<div class="cap caption-cue clip" id="cap47" data-start="32.08" data-duration="0.635" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VAI ACREDITAR" style="top:1202px;font-size:60px">VAI ACREDITAR</div>
+<div class="cap caption-cue clip" id="cap48" data-start="32.81" data-duration="0.285" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · A PARTIR" style="top:1202px;font-size:60px">A PARTIR</div>
+<div class="cap caption-cue clip" id="cap49" data-start="33.095" data-duration="1.655" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DE R$ 255" style="top:1202px;font-size:60px">DE R$ 255</div>
+<div class="cap caption-cue clip" id="cap50" data-start="34.75" data-duration="1.35" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MIL AGORA O" style="top:1202px;font-size:60px">MIL AGORA O</div>
+<div class="cap caption-cue clip" id="cap51" data-start="36.1" data-duration="0.67" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PULO DO GATO" style="top:1202px;font-size:60px">PULO DO GATO</div>
+<div class="cap caption-cue clip" id="cap52" data-start="36.77" data-duration="0.41" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · É QUE ATÉ" style="top:1202px;font-size:60px">É QUE ATÉ</div>
+<div class="cap caption-cue clip" id="cap53" data-start="37.25" data-duration="0.94" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 20 DE DEZEMBRO" style="top:1202px;font-size:60px">20 DE DEZEMBRO</div>
+<div class="cap caption-cue clip" id="cap54" data-start="38.19" data-duration="0.75" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · TEM DESCONTO" style="top:1202px;font-size:60px">TEM DESCONTO</div>
+<div class="cap caption-cue clip" id="cap55" data-start="38.94" data-duration="0.49" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ENTRADA" style="top:1202px;font-size:60px">ENTRADA</div>
+<div class="cap caption-cue clip" id="cap56" data-start="39.43" data-duration="0.885" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · FACILITADA E" style="top:1202px;font-size:60px">FACILITADA E</div>
+<div class="cap caption-cue clip" id="cap57" data-start="40.315" data-duration="0.545" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · A TAXA" style="top:1202px;font-size:60px">A TAXA</div>
+<div class="cap caption-cue clip" id="cap58" data-start="40.86" data-duration="0.83" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MAIS BAIXA" style="top:1202px;font-size:60px">MAIS BAIXA</div>
+<div class="cap caption-cue clip" id="cap59" data-start="41.69" data-duration="0.78" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO ANO QUE" style="top:1202px;font-size:60px">DO ANO QUE</div>
+<div class="cap caption-cue clip" id="cap60" data-start="42.47" data-duration="0.425" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VOCÊS SABEM" style="top:1202px;font-size:60px">VOCÊS SABEM</div>
+<div class="cap caption-cue clip" id="cap61" data-start="42.895" data-duration="1.2" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE EM 2026" style="top:1202px;font-size:60px">QUE EM 2026</div>
+<div class="cap caption-cue clip" id="cap62" data-start="44.56" data-duration="0.825" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · A TAXA PRA" style="top:1202px;font-size:60px">A TAXA PRA</div>
+<div class="cap caption-cue clip" id="cap63" data-start="45.41" data-duration="0.875" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · FINANCIAMENTO VAI" style="top:1202px;font-size:60px">FINANCIAMENTO VAI</div>
+<div class="cap caption-cue clip" id="cap64" data-start="46.285" data-duration="1.02" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · AUMENTAR ENTÃO" style="top:1202px;font-size:60px">AUMENTAR ENTÃO</div>
+<div class="cap caption-cue clip" id="cap65" data-start="47.44" data-duration="0.33" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · TEM GENTE" style="top:1202px;font-size:60px">TEM GENTE</div>
+<div class="cap caption-cue clip" id="cap66" data-start="47.77" data-duration="0.41" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · COMEÇANDO A" style="top:1202px;font-size:60px">COMEÇANDO A</div>
+<div class="cap caption-cue clip" id="cap67" data-start="48.18" data-duration="0.67" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PAGAR 800" style="top:1202px;font-size:60px">PAGAR 800</div>
+<div class="cap caption-cue clip" id="cap68" data-start="48.85" data-duration="0.93" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · REAIS POR MÊS" style="top:1202px;font-size:60px">REAIS POR MÊS</div>
+<div class="cap caption-cue clip" id="cap69" data-start="49.78" data-duration="0.405" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PRA GARANTIR" style="top:1202px;font-size:60px">PRA GARANTIR</div>
+<div class="cap caption-cue clip" id="cap70" data-start="50.185" data-duration="0.395" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O SEU PRIMEIRO" style="top:1202px;font-size:60px">O SEU PRIMEIRO</div>
+<div class="cap caption-cue clip" id="cap71" data-start="50.58" data-duration="0.96" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · IMÓVEL ANTES" style="top:1202px;font-size:60px">IMÓVEL ANTES</div>
+<div class="cap caption-cue clip" id="cap72" data-start="51.54" data-duration="0.47" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE ESSA CONDIÇÃO" style="top:1202px;font-size:60px">QUE ESSA CONDIÇÃO</div>
+<div class="cap caption-cue clip" id="cap73" data-start="52.01" data-duration="1.035" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · TERMINE OU QUE" style="top:1202px;font-size:60px">TERMINE OU QUE</div>
+<div class="cap caption-cue clip" id="cap74" data-start="53.045" data-duration="0.425" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ESSA CONDIÇÃO" style="top:1202px;font-size:60px">ESSA CONDIÇÃO</div>
+<div class="cap caption-cue clip" id="cap75" data-start="53.47" data-duration="0.835" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VIRE O ANO" style="top:1202px;font-size:60px">VIRE O ANO</div>
+<div class="cap caption-cue clip" id="cap76" data-start="54.4" data-duration="0.325" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ME CHAMA" style="top:1202px;font-size:60px">ME CHAMA</div>
+<div class="cap caption-cue clip" id="cap77" data-start="54.725" data-duration="0.663" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NO WHATSAPP" style="top:1202px;font-size:60px">NO WHATSAPP</div>
+<div class="cap caption-cue clip" id="cap78" data-start="55.52" data-duration="0.805" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PEGA A TABELA" style="top:1202px;font-size:60px">PEGA A TABELA</div>
+<div class="cap caption-cue clip" id="cap79" data-start="56.4" data-duration="0.465" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E AGENDA" style="top:1202px;font-size:60px">E AGENDA</div>
+<div class="cap caption-cue clip" id="cap80" data-start="56.865" data-duration="0.72" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O SEU TURNO" style="top:1202px;font-size:60px">O SEU TURNO</div>
+<div class="cap caption-cue clip" id="cap81" data-start="57.67" data-duration="0.575" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DECORADO TÔ" style="top:1202px;font-size:60px">DECORADO TÔ</div>
+<div class="cap caption-cue clip" id="cap82" data-start="58.245" data-duration="0.6" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · TE ESPERANDO" style="top:1202px;font-size:60px">TE ESPERANDO</div>
+<div class="cap caption-cue clip" id="cap83" data-start="58.93" data-duration="0.32" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VEM!" style="top:1202px;font-size:60px">VEM!</div>
+</div>
+</div>
+<audio id="voice" src="assets/cut.mp4" data-start="0" data-duration="59.25" data-media-start="0.0" data-track-index="80" data-timeline-label="Voice"></audio>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#frame",{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1},{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1,"duration":0.04,"ease":"none"},0);
+tl.fromTo(".camera",{"x":0.0,"y":0.0,"scale":1.0},{"x":0.0,"y":0.0,"scale":1.0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#border",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},1.417);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},5.417);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},7.25);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},9.292);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},10.083);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},11.958);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},12.708);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},16.167);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},18.667);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},20.833);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},22.167);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},25.5);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},26.292);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},27.5);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},28.458);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},29.25);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},29.958);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},31.667);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},32.75);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},35.708);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},36.708);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},38.875);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},40.208);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},42.375);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},44.5);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},46.875);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},47.375);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},51.25);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},54.333);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},55.458);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},56.333);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},58.042);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},58.875);
+tl.fromTo("#cap0",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.06);
+tl.set("#cap0",{"opacity":0},1.42);
+tl.fromTo("#cap1",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},1.48);
+tl.set("#cap1",{"opacity":0},1.86);
+tl.fromTo("#cap2",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},1.86);
+tl.set("#cap2",{"opacity":0},2.44);
+tl.fromTo("#cap3",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},2.55);
+tl.set("#cap3",{"opacity":0},2.89);
+tl.fromTo("#cap4",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},2.89);
+tl.set("#cap4",{"opacity":0},3.52);
+tl.fromTo("#cap5",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},3.52);
+tl.set("#cap5",{"opacity":0},4.26);
+tl.fromTo("#cap6",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},4.26);
+tl.set("#cap6",{"opacity":0},5.1);
+tl.fromTo("#cap7",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},5.15);
+tl.set("#cap7",{"opacity":0},5.6);
+tl.fromTo("#cap8",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},5.6);
+tl.set("#cap8",{"opacity":0},5.91);
+tl.fromTo("#cap9",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},5.91);
+tl.set("#cap9",{"opacity":0},6.72);
+tl.fromTo("#cap10",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},6.72);
+tl.set("#cap10",{"opacity":0},7.55);
+tl.fromTo("#cap11",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},7.55);
+tl.set("#cap11",{"opacity":0},8.15);
+tl.fromTo("#cap12",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.15);
+tl.set("#cap12",{"opacity":0},8.56);
+tl.fromTo("#cap13",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.56);
+tl.set("#cap13",{"opacity":0},9.32);
+tl.fromTo("#cap14",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},9.35);
+tl.set("#cap14",{"opacity":0},9.98);
+tl.fromTo("#cap15",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.14);
+tl.set("#cap15",{"opacity":0},10.52);
+tl.fromTo("#cap16",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.52);
+tl.set("#cap16",{"opacity":0},11.1);
+tl.fromTo("#cap17",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},11.16);
+tl.set("#cap17",{"opacity":0},12.0);
+tl.fromTo("#cap18",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},12.05);
+tl.set("#cap18",{"opacity":0},12.66);
+tl.fromTo("#cap19",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},12.72);
+tl.set("#cap19",{"opacity":0},13.36);
+tl.fromTo("#cap20",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},13.36);
+tl.set("#cap20",{"opacity":0},13.63);
+tl.fromTo("#cap21",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},13.63);
+tl.set("#cap21",{"opacity":0},13.92);
+tl.fromTo("#cap22",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},13.92);
+tl.set("#cap22",{"opacity":0},14.54);
+tl.fromTo("#cap23",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},14.77);
+tl.set("#cap23",{"opacity":0},15.08);
+tl.fromTo("#cap24",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},15.08);
+tl.set("#cap24",{"opacity":0},16.08);
+tl.fromTo("#cap25",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},16.23);
+tl.set("#cap25",{"opacity":0},16.72);
+tl.fromTo("#cap26",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},16.72);
+tl.set("#cap26",{"opacity":0},17.7);
+tl.fromTo("#cap27",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},17.75);
+tl.set("#cap27",{"opacity":0},18.54);
+tl.fromTo("#cap28",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},18.7);
+tl.set("#cap28",{"opacity":0},18.84);
+tl.fromTo("#cap29",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},18.84);
+tl.set("#cap29",{"opacity":0},19.61);
+tl.fromTo("#cap30",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},19.61);
+tl.set("#cap30",{"opacity":0},20.2);
+tl.fromTo("#cap31",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},20.43);
+tl.set("#cap31",{"opacity":0},20.94);
+tl.fromTo("#cap32",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},20.94);
+tl.set("#cap32",{"opacity":0},21.7);
+tl.fromTo("#cap33",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},21.7);
+tl.set("#cap33",{"opacity":0},22.22);
+tl.fromTo("#cap34",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},22.22);
+tl.set("#cap34",{"opacity":0},22.9);
+tl.fromTo("#cap35",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},22.91);
+tl.set("#cap35",{"opacity":0},23.42);
+tl.fromTo("#cap36",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},23.42);
+tl.set("#cap36",{"opacity":0},24.27);
+tl.fromTo("#cap37",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},24.27);
+tl.set("#cap37",{"opacity":0},25.04);
+tl.fromTo("#cap38",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},25.04);
+tl.set("#cap38",{"opacity":0},25.507);
+tl.fromTo("#cap39",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},25.78);
+tl.set("#cap39",{"opacity":0},26.255);
+tl.fromTo("#cap40",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},26.43);
+tl.set("#cap40",{"opacity":0},26.73);
+tl.fromTo("#cap41",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},26.73);
+tl.set("#cap41",{"opacity":0},27.555);
+tl.fromTo("#cap42",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},27.56);
+tl.set("#cap42",{"opacity":0},28.435);
+tl.fromTo("#cap43",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},28.51);
+tl.set("#cap43",{"opacity":0},29.155);
+tl.fromTo("#cap44",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},29.31);
+tl.set("#cap44",{"opacity":0},30.315);
+tl.fromTo("#cap45",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},30.43);
+tl.set("#cap45",{"opacity":0},31.049);
+tl.fromTo("#cap46",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},31.72);
+tl.set("#cap46",{"opacity":0},32.08);
+tl.fromTo("#cap47",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},32.08);
+tl.set("#cap47",{"opacity":0},32.715);
+tl.fromTo("#cap48",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},32.81);
+tl.set("#cap48",{"opacity":0},33.095);
+tl.fromTo("#cap49",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},33.095);
+tl.set("#cap49",{"opacity":0},34.75);
+tl.fromTo("#cap50",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},34.75);
+tl.set("#cap50",{"opacity":0},36.1);
+tl.fromTo("#cap51",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},36.1);
+tl.set("#cap51",{"opacity":0},36.77);
+tl.fromTo("#cap52",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},36.77);
+tl.set("#cap52",{"opacity":0},37.18);
+tl.fromTo("#cap53",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},37.25);
+tl.set("#cap53",{"opacity":0},38.19);
+tl.fromTo("#cap54",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},38.19);
+tl.set("#cap54",{"opacity":0},38.94);
+tl.fromTo("#cap55",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},38.94);
+tl.set("#cap55",{"opacity":0},39.43);
+tl.fromTo("#cap56",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},39.43);
+tl.set("#cap56",{"opacity":0},40.315);
+tl.fromTo("#cap57",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},40.315);
+tl.set("#cap57",{"opacity":0},40.86);
+tl.fromTo("#cap58",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},40.86);
+tl.set("#cap58",{"opacity":0},41.69);
+tl.fromTo("#cap59",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},41.69);
+tl.set("#cap59",{"opacity":0},42.47);
+tl.fromTo("#cap60",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},42.47);
+tl.set("#cap60",{"opacity":0},42.895);
+tl.fromTo("#cap61",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},42.895);
+tl.set("#cap61",{"opacity":0},44.095);
+tl.fromTo("#cap62",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},44.56);
+tl.set("#cap62",{"opacity":0},45.385);
+tl.fromTo("#cap63",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},45.41);
+tl.set("#cap63",{"opacity":0},46.285);
+tl.fromTo("#cap64",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},46.285);
+tl.set("#cap64",{"opacity":0},47.305);
+tl.fromTo("#cap65",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},47.44);
+tl.set("#cap65",{"opacity":0},47.77);
+tl.fromTo("#cap66",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},47.77);
+tl.set("#cap66",{"opacity":0},48.18);
+tl.fromTo("#cap67",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},48.18);
+tl.set("#cap67",{"opacity":0},48.85);
+tl.fromTo("#cap68",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},48.85);
+tl.set("#cap68",{"opacity":0},49.78);
+tl.fromTo("#cap69",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},49.78);
+tl.set("#cap69",{"opacity":0},50.185);
+tl.fromTo("#cap70",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},50.185);
+tl.set("#cap70",{"opacity":0},50.58);
+tl.fromTo("#cap71",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},50.58);
+tl.set("#cap71",{"opacity":0},51.54);
+tl.fromTo("#cap72",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},51.54);
+tl.set("#cap72",{"opacity":0},52.01);
+tl.fromTo("#cap73",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},52.01);
+tl.set("#cap73",{"opacity":0},53.045);
+tl.fromTo("#cap74",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},53.045);
+tl.set("#cap74",{"opacity":0},53.47);
+tl.fromTo("#cap75",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},53.47);
+tl.set("#cap75",{"opacity":0},54.305);
+tl.fromTo("#cap76",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},54.4);
+tl.set("#cap76",{"opacity":0},54.725);
+tl.fromTo("#cap77",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},54.725);
+tl.set("#cap77",{"opacity":0},55.388);
+tl.fromTo("#cap78",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},55.52);
+tl.set("#cap78",{"opacity":0},56.325);
+tl.fromTo("#cap79",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},56.4);
+tl.set("#cap79",{"opacity":0},56.865);
+tl.fromTo("#cap80",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},56.865);
+tl.set("#cap80",{"opacity":0},57.585);
+tl.fromTo("#cap81",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},57.67);
+tl.set("#cap81",{"opacity":0},58.245);
+tl.fromTo("#cap82",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},58.245);
+tl.set("#cap82",{"opacity":0},58.845);
+tl.fromTo("#cap83",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},58.93);
+tl.set("#cap83",{"opacity":0},59.25);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

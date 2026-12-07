@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: C,Montserrat ExtraBold X,132,&H00FFFFFF,&H00FFFFFF,&H50202020,&H90000000,0,0,0,0,100,100,1,0,1,3,6,5,40,40,40,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.12,0:00:01.20,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}AQUI,
+Dialogue: 0,0:00:01.22,0:00:01.86,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}TODOS OS NOSSOS
+Dialogue: 0,0:00:01.88,0:00:02.68,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}PEDIDOS SÃO
+Dialogue: 0,0:00:02.70,0:00:03.32,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}FEITOS
+Dialogue: 0,0:00:03.34,0:00:04.54,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&H50AF4C&}NA HORA,
+Dialogue: 0,0:00:04.56,0:00:05.86,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}COM PRODUTOS
+Dialogue: 0,0:00:05.88,0:00:06.98,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&H50AF4C&}FRESQUINHOS
+Dialogue: 0,0:00:07.00,0:00:08.19,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}E DE {\c&H50AF4C&}QUALIDADE.
+Dialogue: 0,0:00:08.40,0:00:09.64,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}FAÇA SEU {\c&H1F8AFF&}PEDIDO
+Dialogue: 0,0:00:09.66,0:00:10.50,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}ATRAVÉS DO
+Dialogue: 0,0:00:10.52,0:00:10.98,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&H1F8AFF&}WHATSAPP
+Dialogue: 0,0:00:11.00,0:00:12.10,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}OU PELAS
+Dialogue: 0,0:00:12.12,0:00:13.52,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}PLATAFORMAS
+Dialogue: 0,0:00:13.54,0:00:15.24,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&H1F8AFF&}99FOOD
+Dialogue: 0,0:00:15.26,0:00:16.81,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}E {\c&H1F8AFF&}IFOOD.
+Dialogue: 0,0:00:16.92,0:00:17.86,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}ESPERAMOS
+Dialogue: 0,0:00:17.88,0:00:19.35,C,,0,0,0,,{\an5\pos(540,1575)\q2\fad(50,70)\fscx86\fscy86\t(0,130,\fscx105\fscy105)\t(130,250,\fscx100\fscy100)}{\c&HFFFFFF&}SEU {\c&H1F8AFF&}PEDIDO.

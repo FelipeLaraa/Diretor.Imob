@@ -1,0 +1,1242 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-09-juros-corretor/raw/corretor.mp4",
+  "source_sig": "254278725:1794251148747344086",
+  "source_sha256": "551d838d1b101399ac545e720e9026d027828f5c7890c4ae3ad258ce770ea3e6",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "corretor",
+  "duration": 71.614,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "O",
+      "start": 0.983,
+      "end": 1.22,
+      "prob": 0.876
+    },
+    {
+      "text": "banco",
+      "start": 1.22,
+      "end": 1.58,
+      "prob": 0.986
+    },
+    {
+      "text": "te",
+      "start": 1.58,
+      "end": 1.78,
+      "prob": 0.998
+    },
+    {
+      "text": "cobra",
+      "start": 1.78,
+      "end": 2.14,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 2.14,
+      "end": 2.4,
+      "prob": 0.997
+    },
+    {
+      "text": "12%",
+      "start": 2.4,
+      "end": 3.32,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 3.32,
+      "end": 3.58,
+      "prob": 1.0
+    },
+    {
+      "text": "juros",
+      "start": 3.58,
+      "end": 3.84,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 3.84,
+      "end": 3.96,
+      "prob": 0.999
+    },
+    {
+      "text": "financiamento,",
+      "start": 3.96,
+      "end": 4.7,
+      "prob": 1.0
+    },
+    {
+      "text": "só",
+      "start": 5.19,
+      "end": 5.3,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 5.3,
+      "end": 5.44,
+      "prob": 1.0
+    },
+    {
+      "text": "esse",
+      "start": 5.44,
+      "end": 5.66,
+      "prob": 0.987
+    },
+    {
+      "text": "AP",
+      "start": 5.66,
+      "end": 6.28,
+      "prob": 0.943
+    },
+    {
+      "text": "aqui",
+      "start": 6.28,
+      "end": 6.62,
+      "prob": 0.963
+    },
+    {
+      "text": "pode",
+      "start": 6.62,
+      "end": 6.98,
+      "prob": 0.999
+    },
+    {
+      "text": "sair",
+      "start": 6.98,
+      "end": 7.24,
+      "prob": 1.0
+    },
+    {
+      "text": "por",
+      "start": 7.24,
+      "end": 7.44,
+      "prob": 1.0
+    },
+    {
+      "text": "4%.",
+      "start": 7.44,
+      "end": 8.343,
+      "prob": 0.993
+    },
+    {
+      "text": "E",
+      "start": 9.118,
+      "end": 9.16,
+      "prob": 0.999
+    },
+    {
+      "text": "eu",
+      "start": 9.16,
+      "end": 9.22,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 9.22,
+      "end": 9.32,
+      "prob": 1.0
+    },
+    {
+      "text": "explico",
+      "start": 9.32,
+      "end": 9.6,
+      "prob": 1.0
+    },
+    {
+      "text": "como,",
+      "start": 9.6,
+      "end": 9.9,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 10.06,
+      "end": 10.28,
+      "prob": 1.0
+    },
+    {
+      "text": "fácil.",
+      "start": 10.28,
+      "end": 10.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Olha",
+      "start": 11.24,
+      "end": 11.44,
+      "prob": 0.984
+    },
+    {
+      "text": "só,",
+      "start": 11.44,
+      "end": 11.62,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 12.06,
+      "end": 12.34,
+      "prob": 1.0
+    },
+    {
+      "text": "financiamento",
+      "start": 12.34,
+      "end": 12.86,
+      "prob": 1.0
+    },
+    {
+      "text": "comum",
+      "start": 12.86,
+      "end": 13.22,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 13.22,
+      "end": 13.44,
+      "prob": 0.846
+    },
+    {
+      "text": "taxa",
+      "start": 13.44,
+      "end": 13.64,
+      "prob": 1.0
+    },
+    {
+      "text": "chega",
+      "start": 13.64,
+      "end": 13.82,
+      "prob": 0.999
+    },
+    {
+      "text": "perto",
+      "start": 13.82,
+      "end": 14.1,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 14.1,
+      "end": 14.26,
+      "prob": 1.0
+    },
+    {
+      "text": "12%",
+      "start": 14.26,
+      "end": 14.84,
+      "prob": 1.0
+    },
+    {
+      "text": "ao",
+      "start": 14.84,
+      "end": 15.08,
+      "prob": 0.999
+    },
+    {
+      "text": "ano.",
+      "start": 15.08,
+      "end": 15.28,
+      "prob": 1.0
+    },
+    {
+      "text": "Por",
+      "start": 15.805,
+      "end": 15.9,
+      "prob": 1.0
+    },
+    {
+      "text": "outro",
+      "start": 15.9,
+      "end": 16.08,
+      "prob": 1.0
+    },
+    {
+      "text": "lado,",
+      "start": 16.08,
+      "end": 16.42,
+      "prob": 1.0
+    },
+    {
+      "text": "nos",
+      "start": 16.5,
+      "end": 16.62,
+      "prob": 0.999
+    },
+    {
+      "text": "programas",
+      "start": 16.62,
+      "end": 16.96,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 16.96,
+      "end": 17.08,
+      "prob": 1.0
+    },
+    {
+      "text": "habitação",
+      "start": 17.08,
+      "end": 17.56,
+      "prob": 0.995
+    },
+    {
+      "text": "da",
+      "start": 17.56,
+      "end": 17.72,
+      "prob": 1.0
+    },
+    {
+      "text": "Caixa,",
+      "start": 17.72,
+      "end": 18.22,
+      "prob": 0.755
+    },
+    {
+      "text": "por",
+      "start": 18.609,
+      "end": 18.68,
+      "prob": 1.0
+    },
+    {
+      "text": "exemplo",
+      "start": 18.68,
+      "end": 18.9,
+      "prob": 1.0
+    },
+    {
+      "text": "Minha",
+      "start": 18.9,
+      "end": 19.18,
+      "prob": 0.739
+    },
+    {
+      "text": "Casa",
+      "start": 19.18,
+      "end": 19.34,
+      "prob": 0.998
+    },
+    {
+      "text": "Minha",
+      "start": 19.34,
+      "end": 19.58,
+      "prob": 0.999
+    },
+    {
+      "text": "Vida,",
+      "start": 19.58,
+      "end": 19.76,
+      "prob": 1.0
+    },
+    {
+      "text": "ele",
+      "start": 20.344,
+      "end": 20.44,
+      "prob": 1.0
+    },
+    {
+      "text": "começa",
+      "start": 20.44,
+      "end": 20.72,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 20.72,
+      "end": 20.9,
+      "prob": 1.0
+    },
+    {
+      "text": "torno",
+      "start": 20.9,
+      "end": 21.04,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 21.04,
+      "end": 21.18,
+      "prob": 1.0
+    },
+    {
+      "text": "4%,",
+      "start": 21.18,
+      "end": 22.009,
+      "prob": 0.909
+    },
+    {
+      "text": "para",
+      "start": 22.618,
+      "end": 22.68,
+      "prob": 0.699
+    },
+    {
+      "text": "quem",
+      "start": 22.68,
+      "end": 22.86,
+      "prob": 1.0
+    },
+    {
+      "text": "ganha",
+      "start": 22.86,
+      "end": 23.16,
+      "prob": 1.0
+    },
+    {
+      "text": "até",
+      "start": 23.16,
+      "end": 23.5,
+      "prob": 1.0
+    },
+    {
+      "text": "6",
+      "start": 23.5,
+      "end": 24.06,
+      "prob": 0.975
+    },
+    {
+      "text": "salários",
+      "start": 24.06,
+      "end": 24.54,
+      "prob": 1.0
+    },
+    {
+      "text": "mínimos.",
+      "start": 24.54,
+      "end": 24.98,
+      "prob": 1.0
+    },
+    {
+      "text": "Ou",
+      "start": 25.718,
+      "end": 25.82,
+      "prob": 0.865
+    },
+    {
+      "text": "seja,",
+      "start": 25.82,
+      "end": 26.1,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 26.652,
+      "end": 26.725,
+      "prob": 0.834
+    },
+    {
+      "text": "um",
+      "start": 26.725,
+      "end": 26.885,
+      "prob": 0.886
+    },
+    {
+      "text": "terço",
+      "start": 26.885,
+      "end": 27.425,
+      "prob": 0.999
+    },
+    {
+      "text": "dos",
+      "start": 27.425,
+      "end": 27.585,
+      "prob": 0.855
+    },
+    {
+      "text": "juros",
+      "start": 27.585,
+      "end": 27.825,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 27.825,
+      "end": 27.925,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 27.925,
+      "end": 28.125,
+      "prob": 1.0
+    },
+    {
+      "text": "pagaria",
+      "start": 28.125,
+      "end": 28.465,
+      "prob": 1.0
+    },
+    {
+      "text": "pelo",
+      "start": 28.465,
+      "end": 28.665,
+      "prob": 0.999
+    },
+    {
+      "text": "banco,",
+      "start": 28.665,
+      "end": 28.953,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 29.444,
+      "end": 29.505,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 29.505,
+      "end": 29.665,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 29.665,
+      "end": 29.805,
+      "prob": 0.991
+    },
+    {
+      "text": "teto",
+      "start": 29.805,
+      "end": 30.045,
+      "prob": 1.0
+    },
+    {
+      "text": "alto",
+      "start": 30.045,
+      "end": 30.425,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 30.425,
+      "end": 30.585,
+      "prob": 0.74
+    },
+    {
+      "text": "até",
+      "start": 30.585,
+      "end": 30.765,
+      "prob": 1.0
+    },
+    {
+      "text": "6",
+      "start": 30.765,
+      "end": 31.125,
+      "prob": 0.492
+    },
+    {
+      "text": "salários",
+      "start": 31.125,
+      "end": 31.545,
+      "prob": 1.0
+    },
+    {
+      "text": "mínimos.",
+      "start": 31.545,
+      "end": 31.816,
+      "prob": 1.0
+    },
+    {
+      "text": "Isso",
+      "start": 33.141,
+      "end": 33.305,
+      "prob": 0.999
+    },
+    {
+      "text": "muda",
+      "start": 33.305,
+      "end": 33.625,
+      "prob": 1.0
+    },
+    {
+      "text": "tudo",
+      "start": 33.625,
+      "end": 34.065,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 34.065,
+      "end": 34.225,
+      "prob": 1.0
+    },
+    {
+      "text": "valor",
+      "start": 34.225,
+      "end": 34.485,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 34.485,
+      "end": 34.625,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 34.625,
+      "end": 34.825,
+      "prob": 1.0
+    },
+    {
+      "text": "parcela.",
+      "start": 34.825,
+      "end": 35.305,
+      "prob": 1.0
+    },
+    {
+      "text": "Imagina",
+      "start": 35.811,
+      "end": 36.105,
+      "prob": 0.998
+    },
+    {
+      "text": "pagar",
+      "start": 36.105,
+      "end": 36.345,
+      "prob": 0.983
+    },
+    {
+      "text": "só",
+      "start": 36.345,
+      "end": 36.565,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 36.565,
+      "end": 36.765,
+      "prob": 1.0
+    },
+    {
+      "text": "terço",
+      "start": 36.765,
+      "end": 37.145,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 37.145,
+      "end": 37.245,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 37.245,
+      "end": 37.345,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 37.345,
+      "end": 37.505,
+      "prob": 1.0
+    },
+    {
+      "text": "pagaria",
+      "start": 37.505,
+      "end": 37.865,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 37.865,
+      "end": 38.045,
+      "prob": 0.999
+    },
+    {
+      "text": "um",
+      "start": 38.045,
+      "end": 38.145,
+      "prob": 0.809
+    },
+    {
+      "text": "banco",
+      "start": 38.145,
+      "end": 38.405,
+      "prob": 1.0
+    },
+    {
+      "text": "tradicional.",
+      "start": 38.405,
+      "end": 38.865,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 40.114,
+      "end": 40.165,
+      "prob": 0.999
+    },
+    {
+      "text": "agora,",
+      "start": 40.165,
+      "end": 40.465,
+      "prob": 0.999
+    },
+    {
+      "text": "olha",
+      "start": 41.017,
+      "end": 41.145,
+      "prob": 0.995
+    },
+    {
+      "text": "o",
+      "start": 41.145,
+      "end": 41.205,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 41.205,
+      "end": 41.265,
+      "prob": 1.0
+    },
+    {
+      "text": "esse",
+      "start": 41.265,
+      "end": 41.365,
+      "prob": 0.509
+    },
+    {
+      "text": "juros",
+      "start": 41.365,
+      "end": 41.605,
+      "prob": 0.999
+    },
+    {
+      "text": "menor",
+      "start": 41.605,
+      "end": 41.825,
+      "prob": 0.998
+    },
+    {
+      "text": "te",
+      "start": 41.825,
+      "end": 42.025,
+      "prob": 1.0
+    },
+    {
+      "text": "dá.",
+      "start": 42.025,
+      "end": 42.225,
+      "prob": 1.0
+    },
+    {
+      "text": "Cozinha,",
+      "start": 42.883,
+      "end": 43.325,
+      "prob": 0.997
+    },
+    {
+      "text": "varanda",
+      "start": 43.773,
+      "end": 44.105,
+      "prob": 0.998
+    },
+    {
+      "text": "de",
+      "start": 44.105,
+      "end": 44.305,
+      "prob": 1.0
+    },
+    {
+      "text": "frente",
+      "start": 44.305,
+      "end": 44.505,
+      "prob": 0.999
+    },
+    {
+      "text": "pro",
+      "start": 44.505,
+      "end": 44.705,
+      "prob": 0.532
+    },
+    {
+      "text": "verde,",
+      "start": 44.705,
+      "end": 45.025,
+      "prob": 0.989
+    },
+    {
+      "text": "e",
+      "start": 45.795,
+      "end": 45.845,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 45.845,
+      "end": 45.965,
+      "prob": 0.996
+    },
+    {
+      "text": "quarto",
+      "start": 45.965,
+      "end": 46.265,
+      "prob": 1.0
+    },
+    {
+      "text": "das",
+      "start": 46.265,
+      "end": 46.425,
+      "prob": 1.0
+    },
+    {
+      "text": "crianças",
+      "start": 46.425,
+      "end": 46.765,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 46.765,
+      "end": 46.945,
+      "prob": 0.999
+    },
+    {
+      "text": "cabe",
+      "start": 46.945,
+      "end": 47.165,
+      "prob": 0.977
+    },
+    {
+      "text": "até",
+      "start": 47.165,
+      "end": 47.385,
+      "prob": 1.0
+    },
+    {
+      "text": "beliche.",
+      "start": 47.385,
+      "end": 48.005,
+      "prob": 0.93
+    },
+    {
+      "text": "Além",
+      "start": 48.881,
+      "end": 49.065,
+      "prob": 0.967
+    },
+    {
+      "text": "disso,",
+      "start": 49.065,
+      "end": 49.405,
+      "prob": 0.999
+    },
+    {
+      "text": "tem",
+      "start": 49.845,
+      "end": 49.925,
+      "prob": 0.997
+    },
+    {
+      "text": "academia,",
+      "start": 49.925,
+      "end": 50.405,
+      "prob": 0.858
+    },
+    {
+      "text": "piscina,",
+      "start": 51.116,
+      "end": 51.645,
+      "prob": 1.0
+    },
+    {
+      "text": "pet",
+      "start": 52.056,
+      "end": 52.225,
+      "prob": 0.518
+    },
+    {
+      "text": "place,",
+      "start": 52.225,
+      "end": 52.725,
+      "prob": 0.741
+    },
+    {
+      "text": "a",
+      "start": 53.365,
+      "end": 53.485,
+      "prob": 0.591
+    },
+    {
+      "text": "5",
+      "start": 53.485,
+      "end": 53.945,
+      "prob": 0.858
+    },
+    {
+      "text": "minutos",
+      "start": 53.945,
+      "end": 54.405,
+      "prob": 0.985
+    },
+    {
+      "text": "da",
+      "start": 54.405,
+      "end": 54.645,
+      "prob": 1.0
+    },
+    {
+      "text": "USP",
+      "start": 54.645,
+      "end": 55.025,
+      "prob": 0.998
+    },
+    {
+      "text": "e",
+      "start": 55.807,
+      "end": 56.005,
+      "prob": 0.795
+    },
+    {
+      "text": "ainda",
+      "start": 56.005,
+      "end": 56.225,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 56.225,
+      "end": 56.505,
+      "prob": 0.999
+    },
+    {
+      "text": "mais.",
+      "start": 56.505,
+      "end": 56.985,
+      "prob": 1.0
+    },
+    {
+      "text": "As",
+      "start": 57.766,
+      "end": 57.905,
+      "prob": 0.998
+    },
+    {
+      "text": "vendas",
+      "start": 57.905,
+      "end": 58.165,
+      "prob": 1.0
+    },
+    {
+      "text": "abriram",
+      "start": 58.165,
+      "end": 58.465,
+      "prob": 0.99
+    },
+    {
+      "text": "agora",
+      "start": 58.465,
+      "end": 58.645,
+      "prob": 0.999
+    },
+    {
+      "text": "em",
+      "start": 58.645,
+      "end": 58.805,
+      "prob": 1.0
+    },
+    {
+      "text": "novembro.",
+      "start": 58.805,
+      "end": 59.365,
+      "prob": 0.997
+    },
+    {
+      "text": "Então",
+      "start": 59.98,
+      "end": 60.145,
+      "prob": 0.997
+    },
+    {
+      "text": "já",
+      "start": 60.145,
+      "end": 60.305,
+      "prob": 0.904
+    },
+    {
+      "text": "pensou",
+      "start": 60.305,
+      "end": 60.725,
+      "prob": 1.0
+    },
+    {
+      "text": "passar",
+      "start": 60.725,
+      "end": 61.025,
+      "prob": 0.951
+    },
+    {
+      "text": "o",
+      "start": 61.025,
+      "end": 61.165,
+      "prob": 1.0
+    },
+    {
+      "text": "Natal",
+      "start": 61.165,
+      "end": 61.545,
+      "prob": 0.962
+    },
+    {
+      "text": "com",
+      "start": 61.545,
+      "end": 61.705,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 61.705,
+      "end": 61.865,
+      "prob": 1.0
+    },
+    {
+      "text": "planta",
+      "start": 61.865,
+      "end": 62.205,
+      "prob": 0.995
+    },
+    {
+      "text": "na",
+      "start": 62.205,
+      "end": 62.305,
+      "prob": 0.775
+    },
+    {
+      "text": "mão",
+      "start": 62.305,
+      "end": 62.525,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 62.525,
+      "end": 62.905,
+      "prob": 0.999
+    },
+    {
+      "text": "começar",
+      "start": 62.905,
+      "end": 63.345,
+      "prob": 1.0
+    },
+    {
+      "text": "2027",
+      "start": 63.345,
+      "end": 64.345,
+      "prob": 0.931
+    },
+    {
+      "text": "com",
+      "start": 64.345,
+      "end": 64.725,
+      "prob": 0.992
+    },
+    {
+      "text": "a",
+      "start": 64.725,
+      "end": 64.905,
+      "prob": 1.0
+    },
+    {
+      "text": "chave",
+      "start": 64.905,
+      "end": 65.205,
+      "prob": 0.998
+    },
+    {
+      "text": "lá",
+      "start": 65.205,
+      "end": 65.385,
+      "prob": 0.998
+    },
+    {
+      "text": "no",
+      "start": 65.385,
+      "end": 65.545,
+      "prob": 1.0
+    },
+    {
+      "text": "horizonte?",
+      "start": 65.545,
+      "end": 66.005,
+      "prob": 0.997
+    },
+    {
+      "text": "Comenta",
+      "start": 66.993,
+      "end": 67.325,
+      "prob": 0.989
+    },
+    {
+      "text": "atmosfera",
+      "start": 67.325,
+      "end": 68.285,
+      "prob": 0.729
+    },
+    {
+      "text": "e",
+      "start": 68.285,
+      "end": 68.406,
+      "prob": 0.999
+    },
+    {
+      "text": "garanta",
+      "start": 68.725,
+      "end": 69.045,
+      "prob": 0.974
+    },
+    {
+      "text": "sua",
+      "start": 69.045,
+      "end": 69.205,
+      "prob": 0.963
+    },
+    {
+      "text": "simulação",
+      "start": 69.205,
+      "end": 69.785,
+      "prob": 0.999
+    },
+    {
+      "text": "antes",
+      "start": 69.785,
+      "end": 70.225,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 70.225,
+      "end": 70.385,
+      "prob": 1.0
+    },
+    {
+      "text": "fim",
+      "start": 70.385,
+      "end": 70.525,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 70.525,
+      "end": 70.645,
+      "prob": 1.0
+    },
+    {
+      "text": "ano.",
+      "start": 70.645,
+      "end": 70.865,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.983,
+      "end": 8.343,
+      "text": "O banco te cobra até 12% de juros no financiamento, só que esse AP aqui pode sair por 4%."
+    },
+    {
+      "start": 9.118,
+      "end": 10.72,
+      "text": "E eu te explico como, é fácil."
+    },
+    {
+      "start": 11.24,
+      "end": 15.28,
+      "text": "Olha só, no financiamento comum a taxa chega perto de 12% ao ano."
+    },
+    {
+      "start": 15.805,
+      "end": 19.76,
+      "text": "Por outro lado, nos programas de habitação da Caixa, por exemplo Minha Casa Minha Vida,"
+    },
+    {
+      "start": 20.344,
+      "end": 24.98,
+      "text": "ele começa em torno de 4%, para quem ganha até 6 salários mínimos."
+    },
+    {
+      "start": 25.718,
+      "end": 26.1,
+      "text": "Ou seja,"
+    },
+    {
+      "start": 26.652,
+      "end": 31.816,
+      "text": "É um terço dos juros que você pagaria pelo banco, e com um teto alto de até 6 salários mínimos."
+    },
+    {
+      "start": 33.141,
+      "end": 35.305,
+      "text": "Isso muda tudo no valor da sua parcela."
+    },
+    {
+      "start": 35.811,
+      "end": 38.865,
+      "text": "Imagina pagar só um terço do que você pagaria com um banco tradicional."
+    },
+    {
+      "start": 40.114,
+      "end": 42.225,
+      "text": "E agora, olha o que esse juros menor te dá."
+    },
+    {
+      "start": 42.883,
+      "end": 48.005,
+      "text": "Cozinha, varanda de frente pro verde, e o quarto das crianças que cabe até beliche."
+    },
+    {
+      "start": 48.881,
+      "end": 56.985,
+      "text": "Além disso, tem academia, piscina, pet place, a 5 minutos da USP e ainda tem mais."
+    },
+    {
+      "start": 57.766,
+      "end": 59.365,
+      "text": "As vendas abriram agora em novembro."
+    },
+    {
+      "start": 59.98,
+      "end": 66.005,
+      "text": "Então já pensou passar o Natal com a planta na mão e começar 2027 com a chave lá no horizonte?"
+    },
+    {
+      "start": 66.993,
+      "end": 70.865,
+      "text": "Comenta atmosfera e garanta sua simulação antes do fim do ano."
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -21.3,
+      -19.7
+    ],
+    "mix_db": -20.6,
+    "used": "mix",
+    "noise_db": -34.0,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 30
+  },
+  "timing": {
+    "audio_s": 0.98,
+    "whisper_s": 105.09,
+    "total_s": 106.07
+  },
+  "voice_seconds": 55.29
+}

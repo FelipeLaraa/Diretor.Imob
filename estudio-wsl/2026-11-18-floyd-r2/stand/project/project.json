@@ -1,0 +1,100 @@
+{
+  "title": "floyd r2 stand",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 0.9700000000000001,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 1.37,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 5.35,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 5.75,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 8.81,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 9.209999999999999,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 9.75,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 10.149999999999999,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 12.39,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 12.79,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 16.59,
+      "db": -21
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 16.99,
+      "db": -18
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/fr2.html",
+      "start": 0,
+      "end": 22.2
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "key": "d3085f34efec5942",
+  "engine": "mc256-3",
+  "provider": "CPUExecutionProvider",
+  "id": "t1",
+  "method": "cut",
+  "source": null,
+  "base": "cut.mp4",
+  "note": "interval is absent from cut_timeline.json",
+  "frames": 1927,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "stats": {
+    "frames": 1927,
+    "person_frames": 1927,
+    "top": 0.25312,
+    "top_median": 0.28854,
+    "left": 0.0,
+    "right": 1.0,
+    "head_cx": 0.43189,
+    "touch_left": 1.0,
+    "touch_right": 1.0,
+    "touch_bottom": 1.0
+  },
+  "sync": null,
+  "seconds": 471.94,
+  "created_at": "2026-11-10T20:06:17-03:00"
+}

@@ -1,0 +1,533 @@
+{
+ "caps": [
+  {
+   "lines": [
+    [
+     "ENTRADA"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.0,
+   "last": 0.96,
+   "show": 0,
+   "hide": 0.96
+  },
+  {
+   "lines": [
+    [
+     "R$ 500"
+    ],
+    [
+     "QUER",
+     "MORAR"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.96,
+   "last": 2.12,
+   "show": 0.96,
+   "hide": 2.12
+  },
+  {
+   "lines": [
+    [
+     "NA",
+     "BARRA",
+     "FUNDA"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 2.12,
+   "last": 2.72,
+   "show": 2.12,
+   "hide": 2.72
+  },
+  {
+   "lines": [
+    [
+     "PAGANDO"
+    ],
+    [
+     "BARATO",
+     "ENTÃO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 2.72,
+   "last": 3.8,
+   "show": 2.72,
+   "hide": 3.8
+  },
+  {
+   "lines": [
+    [
+     "ESSE",
+     "VÍDEO",
+     "É"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 3.8,
+   "last": 4.36,
+   "show": 3.8,
+   "hide": 4.36
+  },
+  {
+   "lines": [
+    [
+     "PRA",
+     "VOCÊS",
+     "ONDE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 4.36,
+   "last": 5.18,
+   "show": 4.36,
+   "hide": 5.18
+  },
+  {
+   "lines": [
+    [
+     "VOCÊ",
+     "VAI"
+    ],
+    [
+     "COMPRAR"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 5.18,
+   "last": 5.92,
+   "show": 5.18,
+   "hide": 5.92
+  },
+  {
+   "lines": [
+    [
+     "UM",
+     "APARTAMENTO"
+    ],
+    [
+     "100%"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 5.92,
+   "last": 7.16,
+   "show": 5.92,
+   "hide": 7.16
+  },
+  {
+   "lines": [
+    [
+     "FINANCIADO"
+    ],
+    [
+     "E",
+     "PARCELAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 7.16,
+   "last": 8.64,
+   "show": 7.16,
+   "hide": 8.64
+  },
+  {
+   "lines": [
+    [
+     "INICIAIS",
+     "COM",
+     "A"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 8.64,
+   "last": 9.6,
+   "show": 8.64,
+   "hide": 9.6
+  },
+  {
+   "lines": [
+    [
+     "CAIXA"
+    ],
+    [
+     "ECONÔMICA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 9.6,
+   "last": 10.2,
+   "show": 9.6,
+   "hide": 10.2
+  },
+  {
+   "lines": [
+    [
+     "FEDERAL"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 10.2,
+   "last": 11.06,
+   "show": 10.2,
+   "hide": 11.06
+  },
+  {
+   "lines": [
+    [
+     "R$ 300",
+     "O"
+    ],
+    [
+     "EMPREENDIMENTO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 11.06,
+   "last": 12.5,
+   "show": 11.06,
+   "hide": 12.5
+  },
+  {
+   "lines": [
+    [
+     "CONTA",
+     "COM",
+     "DOIS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 12.5,
+   "last": 13.18,
+   "show": 12.5,
+   "hide": 13.18
+  },
+  {
+   "lines": [
+    [
+     "QUARTOS"
+    ],
+    [
+     "SÃO",
+     "CINCO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 13.18,
+   "last": 14.4,
+   "show": 13.18,
+   "hide": 14.4
+  },
+  {
+   "lines": [
+    [
+     "CÔMODOS",
+     "E",
+     "O"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 14.4,
+   "last": 15.42,
+   "show": 14.4,
+   "hide": 15.42
+  },
+  {
+   "lines": [
+    [
+     "MELHOR",
+     "DE",
+     "TUDO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 15.42,
+   "last": 16.08,
+   "show": 15.42,
+   "hide": 16.08
+  },
+  {
+   "lines": [
+    [
+     "TEM",
+     "VAGA",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 16.22,
+   "last": 16.76,
+   "show": 16.08,
+   "hide": 16.76
+  },
+  {
+   "lines": [
+    [
+     "GARAGEM"
+    ],
+    [
+     "ACADEMIA",
+     "E"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 16.76,
+   "last": 18.12,
+   "show": 16.76,
+   "hide": 18.12
+  },
+  {
+   "lines": [
+    [
+     "PISCINA"
+    ],
+    [
+     "TAMBÉM",
+     "E"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 18.12,
+   "last": 18.92,
+   "show": 18.12,
+   "hide": 18.92
+  },
+  {
+   "lines": [
+    [
+     "UMA",
+     "DAS"
+    ],
+    [
+     "MELHORES"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 18.92,
+   "last": 19.56,
+   "show": 18.92,
+   "hide": 19.56
+  },
+  {
+   "lines": [
+    [
+     "REGIÕES",
+     "DE",
+     "SÃO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 19.56,
+   "last": 20.3,
+   "show": 19.56,
+   "hide": 20.3
+  },
+  {
+   "lines": [
+    [
+     "PAULO"
+    ],
+    [
+     "ENTÃO",
+     "NÃO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 20.3,
+   "last": 21.04,
+   "show": 20.3,
+   "hide": 21.04
+  },
+  {
+   "lines": [
+    [
+     "PERCA",
+     "TEMPO",
+     "E"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 21.04,
+   "last": 21.98,
+   "show": 21.04,
+   "hide": 21.98
+  },
+  {
+   "lines": [
+    [
+     "BORA"
+    ],
+    [
+     "TIRAR",
+     "ESSE"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 21.98,
+   "last": 22.7,
+   "show": 21.98,
+   "hide": 22.7
+  },
+  {
+   "lines": [
+    [
+     "SONHO",
+     "DO"
+    ],
+    [
+     "ALUGUEL"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 22.7,
+   "last": 23.3,
+   "show": 22.7,
+   "hide": 23.3
+  },
+  {
+   "lines": [
+    [
+     "VAI",
+     "PERDER"
+    ],
+    [
+     "TEMPO?"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 23.36,
+   "last": 24.02,
+   "show": 23.3,
+   "hide": 24.02
+  },
+  {
+   "lines": [
+    [
+     "NÃO",
+     "VAI",
+     "NÉ?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 24.16,
+   "last": 24.66,
+   "show": 24.02,
+   "hide": 24.66
+  },
+  {
+   "lines": [
+    [
+     "ENTÃO",
+     "ME",
+     "CHAMA"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 24.8,
+   "last": 25.3,
+   "show": 24.66,
+   "hide": 25.48
+  }
+ ],
+ "log": [
+  "'É morar' -> 'Quer morar' (Felipe confirmou 'Quer' no ouvido)"
+ ]
+}

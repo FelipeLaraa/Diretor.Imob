@@ -1,0 +1,426 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r3/edit/voz.mp4",
+  "source_sig": "372336:1794511077252151650",
+  "source_sha256": "7a145fe4900ba66f05070ba2ac367d4aa61974bd61105c3b3e480c0080155ea4",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "voz",
+  "duration": 26.533,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Paga",
+      "start": 0.0,
+      "end": 0.36,
+      "prob": 0.988
+    },
+    {
+      "text": "aluguel",
+      "start": 0.36,
+      "end": 0.7,
+      "prob": 1.0
+    },
+    {
+      "text": "no",
+      "start": 0.7,
+      "end": 0.84,
+      "prob": 1.0
+    },
+    {
+      "text": "Jaguaré",
+      "start": 0.84,
+      "end": 1.24,
+      "prob": 0.981
+    },
+    {
+      "text": "e",
+      "start": 1.24,
+      "end": 1.38,
+      "prob": 1.0
+    },
+    {
+      "text": "acha",
+      "start": 1.38,
+      "end": 1.64,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 1.64,
+      "end": 1.78,
+      "prob": 1.0
+    },
+    {
+      "text": "comprar",
+      "start": 1.78,
+      "end": 2.1,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 2.1,
+      "end": 2.24,
+      "prob": 1.0
+    },
+    {
+      "text": "impossível?",
+      "start": 2.24,
+      "end": 2.76,
+      "prob": 1.0
+    },
+    {
+      "text": "Olha",
+      "start": 3.669,
+      "end": 3.86,
+      "prob": 0.915
+    },
+    {
+      "text": "o",
+      "start": 3.86,
+      "end": 3.98,
+      "prob": 1.0
+    },
+    {
+      "text": "caminho,",
+      "start": 3.98,
+      "end": 4.3,
+      "prob": 1.0
+    },
+    {
+      "text": "em",
+      "start": 4.52,
+      "end": 4.76,
+      "prob": 1.0
+    },
+    {
+      "text": "três",
+      "start": 4.76,
+      "end": 5.0,
+      "prob": 0.875
+    },
+    {
+      "text": "passos",
+      "start": 5.0,
+      "end": 5.52,
+      "prob": 1.0
+    },
+    {
+      "text": "1.",
+      "start": 5.52,
+      "end": 5.57,
+      "prob": 0.004
+    },
+    {
+      "text": "A",
+      "start": 6.78,
+      "end": 7.0,
+      "prob": 0.921
+    },
+    {
+      "text": "simulação",
+      "start": 7.0,
+      "end": 7.54,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 7.54,
+      "end": 7.7,
+      "prob": 1.0
+    },
+    {
+      "text": "caixa,",
+      "start": 7.7,
+      "end": 8.08,
+      "prob": 0.969
+    },
+    {
+      "text": "pela",
+      "start": 8.379,
+      "end": 8.52,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 8.52,
+      "end": 8.74,
+      "prob": 1.0
+    },
+    {
+      "text": "renda",
+      "start": 8.74,
+      "end": 9.172,
+      "prob": 1.0
+    },
+    {
+      "text": "2.",
+      "start": 9.992,
+      "end": 10.18,
+      "prob": 0.989
+    },
+    {
+      "text": "A",
+      "start": 10.52,
+      "end": 10.7,
+      "prob": 1.0
+    },
+    {
+      "text": "proposta,",
+      "start": 10.7,
+      "end": 11.24,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 11.4,
+      "end": 11.66,
+      "prob": 1.0
+    },
+    {
+      "text": "oitocentos",
+      "start": 11.66,
+      "end": 12.32,
+      "prob": 0.808
+    },
+    {
+      "text": "reais",
+      "start": 12.32,
+      "end": 12.56,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 12.56,
+      "end": 12.8,
+      "prob": 1.0
+    },
+    {
+      "text": "entrada",
+      "start": 12.8,
+      "end": 13.14,
+      "prob": 1.0
+    },
+    {
+      "text": "3.",
+      "start": 13.14,
+      "end": 13.242,
+      "prob": 0.999
+    },
+    {
+      "text": "Financiamento",
+      "start": 14.76,
+      "end": 15.32,
+      "prob": 0.997
+    },
+    {
+      "text": "de",
+      "start": 15.32,
+      "end": 15.46,
+      "prob": 0.997
+    },
+    {
+      "text": "até",
+      "start": 15.46,
+      "end": 15.62,
+      "prob": 1.0
+    },
+    {
+      "text": "cem",
+      "start": 15.62,
+      "end": 15.92,
+      "prob": 0.882
+    },
+    {
+      "text": "por",
+      "start": 15.92,
+      "end": 16.1,
+      "prob": 1.0
+    },
+    {
+      "text": "cento",
+      "start": 16.1,
+      "end": 16.467,
+      "prob": 0.922
+    },
+    {
+      "text": "Tudo",
+      "start": 17.287,
+      "end": 17.48,
+      "prob": 0.935
+    },
+    {
+      "text": "isso",
+      "start": 17.48,
+      "end": 17.76,
+      "prob": 0.999
+    },
+    {
+      "text": "perto",
+      "start": 17.76,
+      "end": 18.08,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 18.08,
+      "end": 18.26,
+      "prob": 1.0
+    },
+    {
+      "text": "Parque",
+      "start": 18.26,
+      "end": 18.56,
+      "prob": 0.945
+    },
+    {
+      "text": "Villa-Lobos",
+      "start": 18.56,
+      "end": 19.18,
+      "prob": 0.101
+    },
+    {
+      "text": "e",
+      "start": 19.18,
+      "end": 19.28,
+      "prob": 1.0
+    },
+    {
+      "text": "da",
+      "start": 19.28,
+      "end": 19.4,
+      "prob": 1.0
+    },
+    {
+      "text": "estação",
+      "start": 19.4,
+      "end": 19.8,
+      "prob": 0.965
+    },
+    {
+      "text": "Me",
+      "start": 20.692,
+      "end": 20.82,
+      "prob": 0.901
+    },
+    {
+      "text": "chama",
+      "start": 20.82,
+      "end": 21.1,
+      "prob": 0.992
+    },
+    {
+      "text": "no",
+      "start": 21.1,
+      "end": 21.24,
+      "prob": 1.0
+    },
+    {
+      "text": "direct,",
+      "start": 21.24,
+      "end": 21.58,
+      "prob": 0.732
+    },
+    {
+      "text": "que",
+      "start": 22.006,
+      "end": 22.08,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 22.08,
+      "end": 22.2,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 22.2,
+      "end": 22.3,
+      "prob": 0.999
+    },
+    {
+      "text": "passo",
+      "start": 22.3,
+      "end": 22.62,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 22.62,
+      "end": 22.78,
+      "prob": 0.88
+    },
+    {
+      "text": "seu",
+      "start": 22.78,
+      "end": 22.86,
+      "prob": 1.0
+    },
+    {
+      "text": "cenário",
+      "start": 22.86,
+      "end": 23.26,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.76,
+      "text": "Paga aluguel no Jaguaré e acha que comprar é impossível?"
+    },
+    {
+      "start": 3.669,
+      "end": 5.52,
+      "text": "Olha o caminho, em três passos"
+    },
+    {
+      "start": 5.52,
+      "end": 9.172,
+      "text": "1. A simulação na caixa, pela sua renda"
+    },
+    {
+      "start": 9.992,
+      "end": 13.14,
+      "text": "2. A proposta, com oitocentos reais de entrada"
+    },
+    {
+      "start": 13.14,
+      "end": 16.467,
+      "text": "3. Financiamento de até cem por cento"
+    },
+    {
+      "start": 17.287,
+      "end": 19.8,
+      "text": "Tudo isso perto do Parque Villa-Lobos e da estação"
+    },
+    {
+      "start": 20.692,
+      "end": 23.26,
+      "text": "Me chama no direct, que eu te passo o seu cenário"
+    }
+  ],
+  "prompt": " Jaguaré, Parque Villa-Lobos, Caixa, oitocentos reais",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -21.8
+    ],
+    "noise_db": -55.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 10
+  },
+  "timing": {
+    "audio_s": 0.48,
+    "whisper_s": 71.35,
+    "total_s": 71.83
+  },
+  "voice_seconds": 17.84
+}

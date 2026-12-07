@@ -1,0 +1,833 @@
+{
+ "caps": [
+  {
+   "lines": [
+    [
+     "TÁ",
+     "CANSADO",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 0.0,
+   "last": 0.74,
+   "show": 0,
+   "hide": 0.74
+  },
+  {
+   "lines": [
+    [
+     "PAGAR"
+    ],
+    [
+     "ALUGUEL",
+     "DE"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 0.74,
+   "last": 1.56,
+   "show": 0.74,
+   "hide": 1.56
+  },
+  {
+   "lines": [
+    [
+     "UM",
+     "IMÓVEL",
+     "QUE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 1.56,
+   "last": 2.06,
+   "show": 1.56,
+   "hide": 2.06
+  },
+  {
+   "lines": [
+    [
+     "NÃO",
+     "É",
+     "SEU?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 2.06,
+   "last": 2.58,
+   "show": 2.06,
+   "hide": 2.58
+  },
+  {
+   "lines": [
+    [
+     "EU",
+     "VOU",
+     "TE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 2.66,
+   "last": 2.98,
+   "show": 2.58,
+   "hide": 2.98
+  },
+  {
+   "lines": [
+    [
+     "MOSTRAR"
+    ],
+    [
+     "COMO",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 2.98,
+   "last": 3.84,
+   "show": 2.98,
+   "hide": 3.84
+  },
+  {
+   "lines": [
+    [
+     "CONSEGUE"
+    ],
+    [
+     "COMPRAR",
+     "UM"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 3.84,
+   "last": 5.0,
+   "show": 3.84,
+   "hide": 5.0
+  },
+  {
+   "lines": [
+    [
+     "IMÓVEL",
+     "100%"
+    ],
+    [
+     "FINANCIADO"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 5.0,
+   "last": 7.16,
+   "show": 5.0,
+   "hide": 7.16
+  },
+  {
+   "lines": [
+    [
+     "MATHEUS"
+    ],
+    [
+     "EU",
+     "TENHO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 7.3,
+   "last": 7.82,
+   "show": 7.16,
+   "hide": 7.82
+  },
+  {
+   "lines": [
+    [
+     "UMA",
+     "RENDA",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 7.82,
+   "last": 8.34,
+   "show": 7.82,
+   "hide": 8.34
+  },
+  {
+   "lines": [
+    [
+     "R$ 4.700"
+    ],
+    [
+     "A",
+     "R$ 8.000"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 8.34,
+   "last": 9.66,
+   "show": 8.34,
+   "hide": 9.74
+  },
+  {
+   "lines": [
+    [
+     "CONSIGO"
+    ],
+    [
+     "COMPRAR?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 9.94,
+   "last": 10.52,
+   "show": 9.74,
+   "hide": 10.52
+  },
+  {
+   "lines": [
+    [
+     "CONSEGUE",
+     "SIM"
+    ],
+    [
+     "PARCELINHAS"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 10.68,
+   "last": 12.1,
+   "show": 10.52,
+   "hide": 12.1
+  },
+  {
+   "lines": [
+    [
+     "INICIAIS"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 12.1,
+   "last": 13.04,
+   "show": 12.1,
+   "hide": 13.04
+  },
+  {
+   "lines": [
+    [
+     "R$ 350",
+     "COM",
+     "A"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 13.04,
+   "last": 14.86,
+   "show": 13.04,
+   "hide": 14.86
+  },
+  {
+   "lines": [
+    [
+     "CAIXA"
+    ],
+    [
+     "ECONÔMICA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 14.86,
+   "last": 15.38,
+   "show": 14.86,
+   "hide": 15.38
+  },
+  {
+   "lines": [
+    [
+     "FEDERAL"
+    ],
+    [
+     "ONDE",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 15.38,
+   "last": 16.3,
+   "show": 15.38,
+   "hide": 16.3
+  },
+  {
+   "lines": [
+    [
+     "VAI",
+     "FINANCIAR"
+    ],
+    [
+     "100%"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 16.3,
+   "last": 17.54,
+   "show": 16.3,
+   "hide": 17.54
+  },
+  {
+   "lines": [
+    [
+     "DO",
+     "SEU",
+     "IMÓVEL"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 17.54,
+   "last": 18.36,
+   "show": 17.54,
+   "hide": 18.36
+  },
+  {
+   "lines": [
+    [
+     "PODENDO"
+    ],
+    [
+     "COLOCAR",
+     "AÍ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 18.56,
+   "last": 19.42,
+   "show": 18.36,
+   "hide": 19.42
+  },
+  {
+   "lines": [
+    [
+     "ATÉ",
+     "TRÊS"
+    ],
+    [
+     "PESSOAS"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 19.42,
+   "last": 20.44,
+   "show": 19.42,
+   "hide": 20.44
+  },
+  {
+   "lines": [
+    [
+     "DENTRO"
+    ],
+    [
+     "DO",
+     "MESMO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 20.44,
+   "last": 21.18,
+   "show": 20.44,
+   "hide": 21.18
+  },
+  {
+   "lines": [
+    [
+     "FINANCIAMENTO"
+    ],
+    [
+     "APROVEITA",
+     "ESSA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 21.18,
+   "last": 22.72,
+   "show": 21.18,
+   "hide": 22.72
+  },
+  {
+   "lines": [
+    [
+     "OPORTUNIDADE"
+    ],
+    [
+     "ENTRADINHA",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 22.72,
+   "last": 24.3,
+   "show": 22.72,
+   "hide": 24.3
+  },
+  {
+   "lines": [
+    [
+     "APENAS"
+    ],
+    [
+     "R$ 500",
+     "O"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 24.3,
+   "last": 25.92,
+   "show": 24.3,
+   "hide": 25.92
+  },
+  {
+   "lines": [
+    [
+     "RESTANTE",
+     "A"
+    ],
+    [
+     "CONSTRUTORA"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 25.92,
+   "last": 26.96,
+   "show": 25.92,
+   "hide": 26.96
+  },
+  {
+   "lines": [
+    [
+     "FINANCIA"
+    ],
+    [
+     "PRA",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 26.96,
+   "last": 27.84,
+   "show": 26.96,
+   "hide": 27.84
+  },
+  {
+   "lines": [
+    [
+     "JUNTAMENTE"
+    ],
+    [
+     "COM",
+     "A"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 27.84,
+   "last": 28.66,
+   "show": 27.84,
+   "hide": 28.66
+  },
+  {
+   "lines": [
+    [
+     "CAIXA",
+     "BELEZA?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 28.66,
+   "last": 29.24,
+   "show": 28.66,
+   "hide": 29.24
+  },
+  {
+   "lines": [
+    [
+     "O",
+     "APARTAMENTO"
+    ],
+    [
+     "SÃO"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 29.24,
+   "last": 30.44,
+   "show": 29.24,
+   "hide": 30.44
+  },
+  {
+   "lines": [
+    [
+     "CINCO"
+    ],
+    [
+     "CÔMODOS",
+     "CONTA"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 30.44,
+   "last": 31.7,
+   "show": 30.44,
+   "hide": 31.7
+  },
+  {
+   "lines": [
+    [
+     "COM",
+     "PISCINA"
+    ],
+    [
+     "INFRAESTRUTURA"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 31.7,
+   "last": 33.02,
+   "show": 31.7,
+   "hide": 33.02
+  },
+  {
+   "lines": [
+    [
+     "COMPLETA"
+    ],
+    [
+     "ONDE",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 33.02,
+   "last": 34.32,
+   "show": 33.02,
+   "hide": 34.32
+  },
+  {
+   "lines": [
+    [
+     "VAI",
+     "ESTAR"
+    ],
+    [
+     "LOCALIZADO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 34.32,
+   "last": 35.48,
+   "show": 34.32,
+   "hide": 35.48
+  },
+  {
+   "lines": [
+    [
+     "EM",
+     "UMA",
+     "DAS"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 35.48,
+   "last": 35.92,
+   "show": 35.48,
+   "hide": 35.92
+  },
+  {
+   "lines": [
+    [
+     "MELHORES"
+    ],
+    [
+     "REGIÕES",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 35.92,
+   "last": 36.74,
+   "show": 35.92,
+   "hide": 36.74
+  },
+  {
+   "lines": [
+    [
+     "SÃO",
+     "PAULO"
+    ],
+    [
+     "PRÓXIMO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 36.74,
+   "last": 37.7,
+   "show": 36.74,
+   "hide": 37.7
+  },
+  {
+   "lines": [
+    [
+     "A",
+     "ALLIANZ"
+    ],
+    [
+     "PARQUE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 37.7,
+   "last": 38.62,
+   "show": 37.7,
+   "hide": 38.62
+  },
+  {
+   "lines": [
+    [
+     "PRÓXIMO"
+    ],
+    [
+     "A",
+     "METRÔ"
+    ]
+   ],
+   "key": [
+    1,
+    1
+   ],
+   "first": 38.8,
+   "last": 39.46,
+   "show": 38.62,
+   "hide": 39.46
+  },
+  {
+   "lines": [
+    [
+     "BARRA",
+     "FUNDA",
+     "E"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 39.46,
+   "last": 40.44,
+   "show": 39.46,
+   "hide": 40.44
+  },
+  {
+   "lines": [
+    [
+     "FÁCIL"
+    ],
+    [
+     "ACESSO",
+     "AO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 40.44,
+   "last": 41.3,
+   "show": 40.44,
+   "hide": 41.3
+  },
+  {
+   "lines": [
+    [
+     "MARGINAL"
+    ],
+    [
+     "VAI",
+     "PERDER"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 41.3,
+   "last": 42.0,
+   "show": 41.3,
+   "hide": 42.0
+  },
+  {
+   "lines": [
+    [
+     "TEMPO?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 42.0,
+   "last": 42.3,
+   "show": 42.0,
+   "hide": 42.3
+  },
+  {
+   "lines": [
+    [
+     "NÃO",
+     "VAI",
+     "NÉ?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 42.46,
+   "last": 42.96,
+   "show": 42.3,
+   "hide": 42.96
+  },
+  {
+   "lines": [
+    [
+     "ENTÃO",
+     "ME",
+     "CHAMA"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 43.1,
+   "last": 43.6,
+   "show": 42.96,
+   "hide": 43.78
+  }
+ ],
+ "log": [
+  "Consegui comprar? -> Consigo comprar?",
+  "consultora -> construtora",
+  "Allianz Parques -> Parque"
+ ]
+}

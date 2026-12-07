@@ -1,0 +1,101 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Oswald;src:url(Oswald.ttf);font-weight:200 700}
+@font-face{font-family:'Barlow Condensed';src:url(BarlowCondensed-Bold.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#EFE6D3;overflow:hidden}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;perspective:1700px;perspective-origin:540px 900px;background:#EFE6D3}
+#sheet{position:absolute;left:0;top:0;width:1px;height:1px;transform-origin:0 0;transform-style:preserve-3d}
+#paper{position:absolute;left:-1500px;top:-1500px;width:5600px;height:8200px;background:url(paper.png),radial-gradient(ellipse at 30% 20%,#F4ECDB 0%,#EFE6D3 45%,#E7DCC5 100%);background-color:#EFE6D3}
+#light{position:absolute;left:-1500px;top:-1500px;width:5600px;height:8200px;background:linear-gradient(135deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,0) 45%,rgba(60,40,20,.12) 100%)}
+#map{position:absolute;left:-1500px;top:-1500px}
+#hud{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#dark{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(27,25,24,.22) 0,rgba(27,25,24,0) 14%,rgba(27,25,24,0) 60%,rgba(27,25,24,.5) 68%,rgba(27,25,24,.58) 80%,rgba(27,25,24,.2) 90%,rgba(27,25,24,.1) 100%)}
+#vig{position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 60%,rgba(20,14,8,.2) 100%)}
+#sheen{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(255,255,255,.35) 0,rgba(255,255,255,0) 60%);opacity:0}
+.abs{position:absolute;will-change:transform,opacity}
+#leg{left:120px;width:840px;text-align:center;font:700 96px/1.04 Oswald;text-transform:uppercase;color:#fff;text-shadow:0 8px 18px rgba(0,0,0,.6),0 3px 4px rgba(0,0,0,.85)}
+#leg .kw{color:#FF5233}
+text{font-family:Oswald;font-weight:700}
+.bc{font-family:'Barlow Condensed';font-weight:700}
+#tc{left:120px;top:240px;width:840px;height:400px;border-radius:24px;background:#FFF8E8;border:6px solid #1B1918;box-shadow:10px 12px 0 rgba(27,25,24,.88);overflow:hidden}
+#tc .lab{position:absolute;left:0;top:0;width:100%;height:58px;background:#2A1A13;color:#FFF1DC;font:700 33px/58px 'Barlow Condensed';letter-spacing:.22em;text-align:center;text-transform:uppercase}
+.st{position:absolute;left:0;top:58px;width:100%;height:336px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.st>*{will-change:transform,opacity}
+.os{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1;white-space:nowrap}
+.es{color:#2A1A13}.tm{color:#FF5233}.gr{color:#9C9484}
+.bc2{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#2A1A13}
+.cell{width:100px;height:90px;border:5px solid #2A1A13;border-radius:12px;background:#E9DCC0}
+.cell.on{background:#FF5233}
+</style></head><body>
+<div id="cam"><div id="sheet">
+ <div id="paper"></div>
+ <svg id="map" width="5600" height="8200" viewBox="-1500 -1500 5600 8200" style="overflow:visible">
+  <defs id="defs">
+   <radialGradient id="halo"><stop offset="0" stop-color="#FF5233" stop-opacity=".5"/><stop offset="1" stop-color="#FF5233" stop-opacity="0"/></radialGradient>
+   <radialGradient id="glow"><stop offset="0" stop-color="#FFF8E4" stop-opacity=".95"/><stop offset=".35" stop-color="#FFD98A" stop-opacity=".6"/><stop offset="1" stop-color="#FF5233" stop-opacity="0"/></radialGradient>
+   <filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2A1A13" flood-opacity=".35"/></filter>
+   <filter id="tsl" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".22"/></filter>
+  </defs>
+  <path id="pt" d="M120,1700 H3300" fill="none" stroke="#FF5233" stroke-width="26" stroke-linecap="round"/>
+  <g id="minorsG"></g>
+  <g id="houseG"><g transform="translate(440,0)">
+   <g id="house" transform="translate(0,1560)"><g class="ii"><path d="M-30,0 L130,-120 L290,0 Z" fill="#8A8076" stroke="#1B1918" stroke-width="7" stroke-linejoin="round"/><rect x="0" y="0" width="260" height="140" fill="#E6D8BF" stroke="#1B1918" stroke-width="7"/><rect x="95" y="40" width="70" height="100" fill="#3A261C"/><rect x="25" y="30" width="46" height="46" fill="#BFD0D8" stroke="#1B1918" stroke-width="5"/><rect x="190" y="30" width="46" height="46" fill="#BFD0D8" stroke="#1B1918" stroke-width="5"/></g></g>
+   <g id="plA"><line x1="40" y1="1330" x2="40" y2="1432" stroke="#1B1918" stroke-width="5"/><line x1="220" y1="1330" x2="220" y2="1432" stroke="#1B1918" stroke-width="5"/><rect x="-20" y="1260" width="300" height="90" rx="12" fill="#8A8076" filter="url(#ds)"/><text class="wt" x="130" y="1328" font-size="66" fill="#FFF1DC" text-anchor="middle">ALUGUEL</text></g>
+  </g></g>
+  <g id="dust"></g>
+  <g id="ghosts"></g>
+  <g id="blds"></g>
+  <g id="coinsA"></g><g id="coinsB"></g><g id="coinsC"></g>
+  <!-- F1 hook bubble -->
+  <g id="bub"><g id="bubi"><g filter="url(#ds)"><rect x="-190" y="-70" width="380" height="140" rx="44" fill="#FFFDF6" stroke="#1B1918" stroke-width="7"/><path d="M-130,64 L-196,150 L-60,64 Z" fill="#FFFDF6" stroke="#1B1918" stroke-width="7" stroke-linejoin="round"/><rect x="-136" y="58" width="82" height="14" fill="#FFFDF6"/></g>
+   <text class="wt" y="30" font-size="88" fill="#FF5233" text-anchor="middle">R$ 800?</text></g></g>
+  <!-- F2 question balloons -->
+  <g id="q0"><g id="q0i"><circle r="56" fill="#FFF8E8" stroke="#1B1918" stroke-width="7"/><text y="38" font-size="100" fill="#FF5233" text-anchor="middle">?</text></g></g>
+  <g id="q1"><g id="q1i"><circle r="56" fill="#FFF8E8" stroke="#1B1918" stroke-width="7"/><text y="38" font-size="100" fill="#FF5233" text-anchor="middle">?</text></g></g>
+  <g id="q2"><g id="q2i"><circle r="56" fill="#FFF8E8" stroke="#1B1918" stroke-width="7"/><text y="38" font-size="100" fill="#FF5233" text-anchor="middle">?</text></g></g>
+  <g id="q3"><g id="q3i"><circle r="56" fill="#FFF8E8" stroke="#1B1918" stroke-width="7"/><text y="38" font-size="100" fill="#FF5233" text-anchor="middle">?</text></g></g>
+  <!-- F3 E AGORA? -->
+  <g id="eag"><g id="eagi"><g filter="url(#ds)"><rect x="-200" y="-56" width="400" height="112" rx="56" fill="#FFFDF6" stroke="#1B1918" stroke-width="7"/><path d="M-120,52 L-170,112 L-60,52 Z" fill="#FFFDF6" stroke="#1B1918" stroke-width="7" stroke-linejoin="round"/><rect x="-126" y="46" width="62" height="12" fill="#FFFDF6"/></g>
+   <text class="wt" y="22" font-size="66" fill="#2A1A13" text-anchor="middle">E AGORA<tspan fill="#FF5233">?</tspan></text></g></g>
+  <!-- F4 stamp + pill -->
+  <g id="stC"><g id="stCi"><rect x="-160" y="-85" width="320" height="170" rx="14" fill="#FF5233" filter="url(#ds)"/><text class="wt" y="48" font-size="132" fill="#fff" text-anchor="middle">CABE</text></g></g>
+  <g id="pilD"><g id="pilDi"><rect x="-260" y="-52" width="520" height="104" rx="52" fill="#2A1A13"/><text class="wt" y="22" font-size="64" fill="#FFF1DC" text-anchor="middle">TEM UM <tspan fill="#FF5233">DETALHE</tspan></text></g></g>
+  <!-- F5 R$ 800 tag -->
+  <g id="t800"><g id="t800i"><rect x="-190" y="-55" width="380" height="110" rx="12" fill="#1B1918"/><text class="wt" y="38" font-size="92" fill="#FF5233" text-anchor="middle">R$ 800</text></g></g>
+  <!-- F6 parcel tickets -->
+  <g id="pcls"></g>
+  <g id="tagP"><g id="tagPi"><rect x="-130" y="-38" width="260" height="76" rx="8" fill="#FF5233"/><text class="wt bc" y="18" font-size="54" fill="#FFF1DC" text-anchor="middle" font-family="Barlow Condensed" letter-spacing="4">PARCELA</text></g></g>
+  <!-- F7 key + glow -->
+  <g id="glowG" opacity="0"><circle cx="1090" cy="1560" r="270" fill="url(#glow)"/></g>
+  <g id="keyW"><g id="keyWi"></g></g>
+  <!-- F11 frame -->
+  <g id="fr"><g id="fri"><g transform="matrix(1,.577,0,1,0,0)"><line x1="-34" y1="-60" x2="0" y2="-96" stroke="#1B1918" stroke-width="4"/><line x1="34" y1="-60" x2="0" y2="-96" stroke="#1B1918" stroke-width="4"/><circle cx="0" cy="-98" r="7" fill="#1B1918"/><rect x="-52" y="-62" width="104" height="124" rx="6" fill="#8A6A4A" stroke="#1B1918" stroke-width="6"/><rect x="-38" y="-48" width="76" height="96" fill="#FFF1DC" stroke="#1B1918" stroke-width="3"/><circle cx="12" cy="-20" r="13" fill="#FF5233"/><path d="M-38,48 L-14,6 L6,30 L20,10 L38,48 Z" fill="#E6CDA8" stroke="#1B1918" stroke-width="3" stroke-linejoin="round"/></g></g></g>
+  <!-- F12 stamp + pill -->
+  <g id="stN"><g id="stNi"><rect x="-340" y="-85" width="680" height="170" rx="14" fill="#FF5233" filter="url(#ds)"/><text class="wt" y="42" font-size="124" fill="#fff" text-anchor="middle">ATÉ O NATAL</text></g></g>
+  <g id="pilN"><g id="pilNi"><rect x="-340" y="-50" width="680" height="100" rx="50" fill="#2A1A13"/><text class="wt" y="22" font-size="62" fill="#FFF1DC" text-anchor="middle">CONDIÇÕES <tspan fill="#FF5233">ESPECIAIS</tspan></text></g></g>
+  <g id="ctaG" filter="url(#tsl)"><g id="cl1"><text class="wt" x="1040" y="2010" font-size="140" fill="#2A1A13" text-anchor="middle" font-family="Oswald" font-weight="700">COMENTA</text></g><g id="cl2"><text class="wt" x="1040" y="2200" font-size="220" fill="#FF5233" text-anchor="middle" font-family="Oswald" font-weight="700">ALUGUEL</text></g><g id="cl3"><text class="wt bc" x="1040" y="2320" font-size="88" fill="#2A1A13" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" letter-spacing="3">que eu te chamo</text></g></g>
+  <g id="fw"></g>
+  <g id="stick"></g>
+  <g id="bx"><g id="bxi"><rect x="-52" y="-40" width="104" height="80" rx="4" fill="#D9B27C" stroke="#1B1918" stroke-width="6" stroke-linejoin="round"/><rect x="-10" y="-40" width="20" height="80" fill="#E6CDA8" stroke="#1B1918" stroke-width="3"/><rect x="-52" y="-40" width="104" height="14" fill="#C99A5B" stroke="#1B1918" stroke-width="4"/></g></g>
+ </svg>
+<div id="light"></div>
+</div></div>
+<div id="vig"></div><div id="sheen"></div><div id="dark"></div>
+<div id="hud">
+ <div id="tc" class="abs"><div class="lab">A CONTA QUE NINGUÉM TE MOSTRA</div>
+  <div class="st" id="s1"><div class="os es tx" style="font-size:112px">PAGO ALUGUEL</div><div class="os tm tx" id="k1" style="font-size:92px;margin-top:14px">CABE A PARCELA?</div></div>
+  <div class="st" id="s2"><div class="bc2 tx" style="font-size:62px;margin-bottom:12px">ESSA DÚVIDA TRAVA</div><div class="os tm tx" id="k2" style="font-size:128px">MUITA GENTE</div></div>
+  <div class="st" id="s3"><div class="bc2 tx" style="font-size:56px;margin-bottom:6px">TODO MÊS O ALUGUEL</div><div class="os tm tx" id="k3" style="font-size:150px">JÁ SAI</div><div class="bc2 tx" style="font-size:52px;margin-top:8px">SOBRA PRA MAIS UMA?</div></div>
+  <div class="st" id="s4"><div class="os tm tx" id="k4" style="font-size:212px">CABE.</div><div class="bc2 tx" style="font-size:60px;margin-top:6px">E TEM UM DETALHE</div></div>
+  <div class="st" id="s5"><div class="os es tx" style="font-size:84px;margin-bottom:4px">ENTRADA</div><div class="os tm tx" id="k5" style="font-size:168px">R$ 800</div></div>
+  <div class="st" id="s6"><div class="bc2 tx" style="font-size:50px;margin-bottom:8px">ENQUANTO A OBRA SOBE</div><div id="floors" style="display:flex;gap:10px;align-items:flex-end;height:130px"><div class="cell" style="height:40px"></div><div class="cell" style="height:62px"></div><div class="cell" style="height:86px"></div><div class="cell" style="height:108px"></div><div class="cell" style="height:130px"></div></div><div class="os tm tx" id="k6" style="font-size:84px;margin-top:8px">PARCELADA</div></div>
+  <div class="st" id="s7"><div class="bc2 tx" style="font-size:64px;margin-bottom:12px">OBRA PRONTA</div><div class="os tm tx" id="k7" style="font-size:104px">CHEGA A CHAVE</div></div>
+  <div class="st" id="s8"><div class="os gr tx" style="font-size:122px;position:relative">ALUGUEL<span id="s8x" style="position:absolute;left:-10px;top:50%;height:14px;width:0;background:#FF5233;border-radius:7px;margin-top:-7px"></span></div><div class="os tm tx" id="k8" style="font-size:140px;margin-top:12px">PODE SUMIR</div></div>
+  <div class="st" id="s9"><div class="bc2 tx" style="font-size:58px;margin-bottom:12px">O QUE VOCÊ PAGAVA</div><div class="os tm tx" id="k9" style="font-size:106px">VAI PRO SEU APÊ</div></div>
+  <div class="st" id="s10"><div class="bc2 tx" style="font-size:64px;margin-bottom:12px">E VOCÊ MUDA</div><div class="os tm tx" id="k10" style="font-size:122px">PRO QUE É SEU</div></div>
+  <div class="st" id="s11"><div class="bc2 tx" style="font-size:64px;margin-bottom:12px">COM A SUA CARA</div><div class="os tm tx" id="k11" style="font-size:126px">DO SEU JEITO</div></div>
+  <div class="st" id="s12"><div class="bc2 tx" style="font-size:64px;margin-bottom:12px">E FECHANDO</div><div class="os tm tx" id="k12" style="font-size:138px">ATÉ O NATAL</div></div>
+ </div>
+ <div id="leg" class="abs" style="top:1300px;height:240px;display:flex;align-items:center;justify-content:center"><div id="legin"></div></div>
+</div>

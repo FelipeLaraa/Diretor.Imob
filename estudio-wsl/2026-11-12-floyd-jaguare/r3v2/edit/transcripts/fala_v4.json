@@ -1,0 +1,254 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r3v2/edit/fala.mp4",
+  "source_sig": "15269717:1794518145478738816",
+  "source_sha256": "b4eee6d597f80cb50f0d30f574b35f392e99f1936d665995da36847502f0f3ea",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "fala",
+  "duration": 13.367,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Uma",
+      "start": 0.0,
+      "end": 0.1,
+      "prob": 0.801
+    },
+    {
+      "text": "ótima",
+      "start": 0.1,
+      "end": 0.4,
+      "prob": 0.999
+    },
+    {
+      "text": "opção",
+      "start": 0.4,
+      "end": 0.7,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 0.7,
+      "end": 0.84,
+      "prob": 1.0
+    },
+    {
+      "text": "investimento",
+      "start": 0.84,
+      "end": 1.44,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 1.44,
+      "end": 1.62,
+      "prob": 0.322
+    },
+    {
+      "text": "você",
+      "start": 1.62,
+      "end": 2.02,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 2.02,
+      "end": 2.3,
+      "prob": 0.974
+    },
+    {
+      "text": "procura",
+      "start": 2.3,
+      "end": 2.96,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 2.96,
+      "end": 3.2,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 3.2,
+      "end": 3.36,
+      "prob": 1.0
+    },
+    {
+      "text": "rentabilidade",
+      "start": 3.36,
+      "end": 4.02,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 4.02,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "text": "imóveis.",
+      "start": 4.22,
+      "end": 4.619,
+      "prob": 1.0
+    },
+    {
+      "text": "Próximo",
+      "start": 4.881,
+      "end": 5.32,
+      "prob": 0.998
+    },
+    {
+      "text": "aqui",
+      "start": 5.32,
+      "end": 5.46,
+      "prob": 0.998
+    },
+    {
+      "text": "ao",
+      "start": 5.46,
+      "end": 5.58,
+      "prob": 0.78
+    },
+    {
+      "text": "Parque",
+      "start": 5.58,
+      "end": 5.88,
+      "prob": 0.983
+    },
+    {
+      "text": "Villa-Lobos,",
+      "start": 5.88,
+      "end": 6.5,
+      "prob": 0.038
+    },
+    {
+      "text": "Marginal",
+      "start": 6.6,
+      "end": 7.0,
+      "prob": 0.994
+    },
+    {
+      "text": "Pinheiros,",
+      "start": 7.0,
+      "end": 7.4,
+      "prob": 0.455
+    },
+    {
+      "text": "Estação",
+      "start": 7.56,
+      "end": 7.86,
+      "prob": 0.959
+    },
+    {
+      "text": "Villa-Lobos,",
+      "start": 7.86,
+      "end": 8.54,
+      "prob": 0.988
+    },
+    {
+      "text": "tendo",
+      "start": 8.64,
+      "end": 8.9,
+      "prob": 0.998
+    },
+    {
+      "text": "fácil",
+      "start": 8.9,
+      "end": 9.24,
+      "prob": 0.997
+    },
+    {
+      "text": "acesso",
+      "start": 9.24,
+      "end": 9.64,
+      "prob": 1.0
+    },
+    {
+      "text": "tanto",
+      "start": 9.64,
+      "end": 9.98,
+      "prob": 0.96
+    },
+    {
+      "text": "sentido",
+      "start": 9.98,
+      "end": 10.66,
+      "prob": 0.673
+    },
+    {
+      "text": "norte",
+      "start": 10.66,
+      "end": 11.24,
+      "prob": 0.955
+    },
+    {
+      "text": "quanto",
+      "start": 11.24,
+      "end": 11.54,
+      "prob": 0.961
+    },
+    {
+      "text": "sentido",
+      "start": 11.54,
+      "end": 12.02,
+      "prob": 0.99
+    },
+    {
+      "text": "sul.",
+      "start": 12.02,
+      "end": 12.36,
+      "prob": 0.998
+    },
+    {
+      "text": "Vem",
+      "start": 12.5,
+      "end": 12.66,
+      "prob": 0.999
+    },
+    {
+      "text": "falar",
+      "start": 12.66,
+      "end": 12.9,
+      "prob": 1.0
+    },
+    {
+      "text": "comigo.",
+      "start": 12.9,
+      "end": 13.16,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 13.16,
+      "text": "Uma ótima opção de investimento pra você que procura ter uma rentabilidade com imóveis. Próximo aqui ao Parque Villa-Lobos, Marginal Pinheiros, Estação Villa-Lobos, tendo fácil acesso tanto sentido norte quanto sentido sul. Vem falar comigo."
+    }
+  ],
+  "prompt": " Villa-Lobos, Marginal Pinheiros, Jaguaré, investimento, rentabilidade",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.9,
+      -20.9
+    ],
+    "mix_db": -20.0,
+    "used": "mix",
+    "noise_db": -23.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 2
+  },
+  "timing": {
+    "audio_s": 0.57,
+    "whisper_s": 39.17,
+    "total_s": 39.74
+  },
+  "voice_seconds": 13.09
+}

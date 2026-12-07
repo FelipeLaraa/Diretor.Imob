@@ -1,0 +1,183 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.c{background:radial-gradient(110% 70% at 50% 62%,#1b4166 0%,#0d2238 62%)}
+.stage{position:absolute;inset:0;perspective:2300px;perspective-origin:50% 40%}
+.world{position:absolute;left:-260px;top:-125px;width:1600px;height:1600px;transform-style:preserve-3d;transform-origin:800px 800px}
+.world *{transform-style:preserve-3d}
+.f{position:absolute;left:0;top:0;transform-origin:0 0}
+.bb{position:absolute;left:0;top:0}
+.tree{width:46px;height:58px}
+.tree b{position:absolute;left:0;top:0;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4fa36f,#2f7a4f 55%,#1e5b3a)}
+.tree i{position:absolute;left:21px;top:40px;width:5px;height:18px;background:#5b4a32}
+.mpin{display:flex;flex-direction:column;align-items:center}
+.mpin .lab{background:var(--navy);color:#fff;border-radius:999px;padding:12px 28px 12px 12px;font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:34px;line-height:1;white-space:nowrap;display:flex;align-items:center;gap:12px;box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.mpin .lab i{width:34px;height:34px;border-radius:50%;background:var(--ouro);display:block}
+.mpin .lab.w{background:#fff;color:var(--navy);padding:12px 26px}
+.mpin .lab.g{background:var(--verde);padding:12px 26px}
+.mpin .lab.a{background:var(--azul);padding:12px 26px}
+.mpin .stick{width:6px;background:#fff;border-radius:3px}
+.mpin .ball{width:26px;height:26px;border-radius:50%;margin-top:-6px;background:#fff;box-shadow:0 4px 8px rgba(0,0,0,.4)}
+.mpin.gold .stick{background:var(--ouro)}.mpin.gold .ball{background:var(--ouro)}
+.shadow{border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.55),rgba(0,0,0,0))}
+.arrow{font-family:Oswald;font-weight:700;color:var(--ouro);font-size:64px;line-height:1;text-shadow:0 4px 10px rgba(0,0,0,.4)}
+.ttl{position:absolute;left:60px;right:60px;top:150px}
+.kick{font-size:28px;color:var(--ouro)}
+.big{font-size:104px;line-height:.98;margin-top:12px}
+.dimmed{opacity:.35}
+</style></head><body>
+<div class="c" id="c">
+ <div class="stage"><div class="world" id="w"></div></div>
+ <div id="ov"></div>
+</div>
+<script>
+const W=document.getElementById('w');
+const n=+(location.hash||'#1').slice(1);
+const RX=57,RZ=-36;
+// ---------- ground (SVG) ----------
+const river="M -60 640 C 400 560, 900 760, 1660 620";
+const svg=`<svg width="1600" height="1600" viewBox="0 0 1600 1600" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a3a5c"/><stop offset="1" stop-color="#132f4c"/></linearGradient>
+<clipPath id="cl"><rect width="1600" height="1600"/></clipPath></defs>
+<g clip-path="url(#cl)">
+<rect width="1600" height="1600" fill="url(#gr)"/>
+<!-- quarteirões (ruas finas) -->
+<g stroke="#244b72" stroke-width="10" opacity=".7">
+${Array.from({length:12},(_,i)=>`<line x1="${i*140}" y1="0" x2="${i*140+60}" y2="1600"/>`).join('')}
+${Array.from({length:12},(_,i)=>`<line x1="0" y1="${i*140}" x2="1600" y2="${i*140-40}"/>`).join('')}
+</g>
+<!-- parque -->
+<path d="M 520 150 Q 540 110 600 112 L 1080 128 Q 1140 132 1140 190 L 1130 440 Q 1126 492 1070 494 L 590 486 Q 532 484 528 430 Z" fill="#1e5b3a"/>
+<path d="M 600 300 C 700 220, 820 380, 960 250 S 1100 330, 1110 300" stroke="#3b8a5b" stroke-width="14" fill="none" stroke-linecap="round"/>
+<ellipse cx="760" cy="410" rx="70" ry="32" fill="#2f6fa8"/>
+<!-- marginais -->
+<g transform="translate(0,-100)"><path d="${river}" stroke="#d9e2ec" stroke-width="46" fill="none"/><path d="${river}" stroke="#0d2238" stroke-width="3" stroke-dasharray="22 18" fill="none"/></g>
+<g transform="translate(0,104)"><path d="${river}" stroke="#d9e2ec" stroke-width="46" fill="none"/><path d="${river}" stroke="#0d2238" stroke-width="3" stroke-dasharray="22 18" fill="none"/></g>
+<!-- trilho linha 9 -->
+<g transform="translate(0,-62)"><path d="${river}" stroke="#eef3f8" stroke-width="18" stroke-dasharray="3 9" fill="none" opacity=".8"/><path d="${river}" stroke="#eef3f8" stroke-width="4" fill="none"/></g>
+<!-- rio -->
+<path d="${river}" stroke="#2f6fa8" stroke-width="96" fill="none"/>
+<path d="${river}" stroke="#4a8bc4" stroke-width="3" fill="none" stroke-dasharray="40 60" transform="translate(0,-18)" opacity=".8"/>
+<path d="${river}" stroke="#4a8bc4" stroke-width="3" fill="none" stroke-dasharray="30 70" transform="translate(30,16)" opacity=".7"/>
+<!-- ponte -->
+<rect x="356" y="500" width="40" height="270" fill="#d9e2ec"/>
+<line x1="376" y1="500" x2="376" y2="770" stroke="#0d2238" stroke-width="3" stroke-dasharray="16 14"/>
+</g></svg>`;
+function el(cls,html,tf,css){const d=document.createElement('div');d.className=cls;if(html)d.innerHTML=html;d.style.transform=tf;if(css)Object.assign(d.style,css);W.appendChild(d);return d}
+// slab + borda de maquete
+el('f',svg,'translate3d(0,0,0)');
+const T=46;
+el('f','','translate3d(0,1600px,0) rotateX(-90deg)',{width:'1600px',height:T+'px',background:'#0a1a2c'});
+el('f','','translate3d(1600px,0,0) rotateZ(90deg) rotateX(-90deg)',{width:'1600px',height:T+'px',background:'#081624'});
+el('f','','translate3d(0,0,0) rotateX(-90deg)',{width:'1600px',height:T+'px',background:'#081624'});
+el('f','','translate3d(0,0,0) rotateZ(90deg) rotateX(-90deg)',{width:'1600px',height:T+'px',background:'#0a1a2c'});
+el('f','','translate3d(-60px,-40px,-'+(T+2)+'px)',{width:'1760px',height:'1760px',background:'rgba(0,0,0,.55)',filter:'blur(40px)'});
+// ---------- caixas ----------
+function box(x,y,w,d,h,top,side,side2){
+ el('f','',`translate3d(${x+10}px,${y+14}px,1px)`,{width:w+'px',height:d+'px',background:'rgba(0,0,0,.28)',filter:'blur(8px)'});
+ el('f','',`translate3d(${x}px,${y+d}px,${h}px) rotateX(-90deg)`,{width:w+'px',height:h+'px',background:side});
+ el('f','',`translate3d(${x+w}px,${y}px,${h}px) rotateZ(90deg) rotateX(-90deg)`,{width:d+'px',height:h+'px',background:side2});
+ el('f','',`translate3d(${x}px,${y}px,${h}px) rotateX(-90deg)`,{width:w+'px',height:h+'px',background:side2});
+ el('f','',`translate3d(${x}px,${y}px,${h}px) rotateZ(90deg) rotateX(-90deg)`,{width:d+'px',height:h+'px',background:side});
+ el('f','',`translate3d(${x}px,${y}px,${h}px)`,{width:w+'px',height:d+'px',background:top});
+}
+let s=7;const R=()=>{s=(s*9301+49297)%233280;return s/233280};
+function riverY(x){return 640-0.000045*(x-650)*(x-650)*0+ (x<650? -10-(650-x)*0.02 : 10+(x-650)*0.0)}
+const tops=['#2a5580','#24507a','#2d5d8a','#1f4568'];
+function city(x0,x1,y0,y1,avoid){
+ for(let x=x0;x<x1;x+=140)for(let y=y0;y<y1;y+=140){
+  const bx=x+18+R()*10,by=y+16+R()*8,bw=70+R()*30,bd=60+R()*34;
+  if(avoid&&avoid(bx+bw/2,by+bd/2))continue;
+  if(R()<.22)continue;
+  const h=18+R()*R()*110;const t=tops[Math.floor(R()*4)];
+  box(bx,by,bw,bd,h,t,'#1a3b5e','#132e4b');
+ }
+}
+// lado de cá (Jaguaré) e lado de lá
+city(0,1600,860,1600,(cx,cy)=>Math.hypot(cx-930,cy-1060)<170);
+city(0,1600,0,420,(cx,cy)=>(cx>480&&cx<1180&&cy<520));
+city(1180,1600,380,500);
+// prédio genérico: 2 torres claras
+[[880,990],[970,1000]].forEach(([x,y],i)=>box(x,y,66,58,i==1?150:130,'#f2f5f9','#c9d4e0','#9fb0c2'));
+// estação (plataforma + cobertura)
+box(250,548,150,30,22,'#eef3f8','#c9d4e0','#9fb0c2');
+// árvores do parque
+for(let i=0;i<34;i++){const x=560+R()*540,y=150+R()*320;if(Math.hypot(x-760,y-410)<85)continue;
+ el('bb tree','<b></b><i></i>',`translate3d(${x-23}px,${y-58}px,0) rotateZ(${-RZ}deg) rotateX(${-RX}deg)`,{transformOrigin:'23px 58px'});}
+// pinos
+// pinos e rótulos: âncora 3D, desenho 2D (sem briga de profundidade)
+function mark(x,y,z){return el('f','',`translate3d(${x}px,${y}px,${z}px)`,{width:'2px',height:'2px'})}
+const PINS=[
+ {k:'park',x:820,y:300,h:150,lab:'<div class="lab g">Parque Villa-Lobos</div>'},
+ {k:'est',x:325,y:560,h:190,lab:'<div class="lab w">Estação Villa-Lobos–Jaguaré</div>'},
+ {k:'marg',x:600,y:752,h:150,lab:'<div class="lab a">Marginal Pinheiros</div>'},
+ {k:'casa',x:940,y:1030,h:250,lab:'<div class="lab"><i></i>Jaguaré</div>',gold:1}
+];
+PINS.forEach(p=>{el('f shadow','',`translate3d(${p.x-40}px,${p.y-16}px,2px)`,{width:'80px',height:'32px'});p.m0=mark(p.x,p.y,0);p.m1=mark(p.x,p.y,p.h);});
+const ARR=[{x:150,y:712,t:'sentido norte'},{x:1420,y:722,t:'sentido sul'}];
+ARR.forEach(a=>{a.m=mark(a.x,a.y,4)});
+const arrows=[
+ el('f arrow','‹‹‹',`translate3d(110px,700px,3px) rotateZ(-4deg)`,{}),
+ el('f arrow','›››',`translate3d(1330px,708px,3px) rotateZ(-2deg)`,{})
+];
+// ---------- câmeras ----------
+const cams={
+ 1:{p:[800,780],s:.6,ty:190},
+ 2:{p:[880,620],s:.88,ty:250},
+ 3:{p:[780,720],s:.95,ty:220},
+ 4:{p:[600,760],s:.9,ty:240},
+ 5:{p:[800,780],s:.6,ty:190}
+};
+const cm=cams[n];
+W.style.transform=`translate3d(0,${cm.ty}px,0) scale(${cm.s}) rotateX(${RX}deg) rotateZ(${RZ}deg) translate3d(${800-cm.p[0]}px,${800-cm.p[1]}px,0)`;
+const focus={2:'park',3:'marg',4:'est'}[n];
+const C=document.getElementById('c').getBoundingClientRect();
+const ctr=e=>{const r=e.getBoundingClientRect();return [r.left+r.width/2-C.left,r.top+r.height/2-C.top]};
+const PL=document.createElement('div');PL.style.cssText='position:absolute;inset:0';document.getElementById('c').appendChild(PL);
+// ---- desenho 2D dos pinos (âncora vem do 3D) ----
+const OV={ // comprimento da haste (px de tela) e alinhamento do rótulo, por slide
+ 1:{park:[230,'c'],est:[0,'b'],marg:[120,'c'],casa:[190,'l']},
+ 5:{park:[230,'c'],est:[0,'b'],marg:[120,'c'],casa:[190,'l']},
+ 2:{park:[200,'c'],casa:[170,'c']},
+ 3:{marg:[190,'c'],casa:[230,'c']},
+ 4:{est:[200,'l'],casa:[170,'c']}
+};
+PINS.forEach(p=>{
+ const [x0,y0]=ctr(p.m0);const o=(OV[n]||{})[p.k];
+ const big=(p.k===focus)?1.3:1;
+ const ball=document.createElement('div');ball.style.cssText=`position:absolute;left:${x0-13*big}px;top:${y0-13*big}px;width:${26*big}px;height:${26*big}px;border-radius:50%;background:${p.gold?'var(--ouro)':'#fff'};box-shadow:0 4px 8px rgba(0,0,0,.45)`;
+ if(!o){ball.style.opacity=.45;PL.appendChild(ball);return;}
+ const len=o[0]*big;
+ const st=document.createElement('div');st.style.cssText=`position:absolute;left:${x0-3*big}px;top:${y0-len}px;width:${6*big}px;height:${len}px;border-radius:3px;background:${p.gold?'var(--ouro)':'#fff'}`;
+ PL.appendChild(st);PL.appendChild(ball);
+ const L=document.createElement('div');L.className='mpin';L.innerHTML=p.lab;L.style.cssText='position:absolute;left:0;top:0';
+ PL.appendChild(L);const lab=L.firstElementChild;
+ if(big>1){lab.style.fontSize='46px';lab.style.padding=p.gold?'14px 34px 14px 14px':'16px 36px';}
+ if(p.gold&&(n===1||n===5)){lab.style.fontSize='42px';}
+ const wv=L.offsetWidth,hv=L.offsetHeight;
+ let lx=o[1]==='b'?x0-60:o[1]==='l'?x0-34:o[1]==='r'?x0-wv+34:x0-wv/2;lx=Math.min(1080-24-wv,Math.max(24,lx));
+ L.style.left=lx+'px';L.style.top=(o[1]==='b'?y0+26:(y0-len-hv+8))+'px';
+});
+ARR.forEach(a=>{const [x,y]=ctr(a.m);const d=document.createElement('div');d.className='tag o ns';d.textContent=a.t;PL.appendChild(d);
+ const wv=d.offsetWidth;d.style.left=Math.min(1080-wv-30,Math.max(30,x-wv/2))+'px';d.style.top=(y-110)+'px';a.d=d;});
+if(n===2||n===4)arrows.forEach(a=>a.style.opacity=0);
+if(n!==3)ARR.forEach(a=>a.d.style.display='none');
+// véu em cima e embaixo pra leitura do texto
+const veil=document.createElement('div');veil.style.cssText='position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(13,34,56,.96) 0,rgba(13,34,56,.85) 22%,rgba(13,34,56,0) 36%,rgba(13,34,56,0) 74%,rgba(13,34,56,'+(n===5?'.95':'.55')+') 100%)';
+document.getElementById('c').insertBefore(veil,document.getElementById('ov'));
+// ---------- textos ----------
+const ov=document.getElementById('ov');
+const T1={
+ 1:`<div class="ttl"><div class="bc kick">Mapa da região</div><div class="os big">Onde fica o<br>seu <em>2 dorms</em></div></div><div class="swipe" style="left:64px;bottom:64px">arrasta <b></b></div>`,
+ 2:`<div class="ttl"><div class="bc kick">Perto do</div><div class="os big">Parque <em>Villa-Lobos</em></div></div>`,
+ 3:`<div class="ttl"><div class="bc kick">Fácil acesso</div><div class="os big">Marginal <em>Pinheiros</em></div><div class="bc" style="font-size:30px;margin-top:16px">sentido norte e sentido sul</div></div>`,
+ 4:`<div class="ttl"><div class="bc kick">Perto da estação</div><div class="os big" style="font-size:96px">Villa-Lobos–<em>Jaguaré</em></div><div class="tag" style="position:relative;display:inline-block;margin-top:20px;background:var(--azul)">Linha 9-Esmeralda</div></div>`,
+ 5:`<div class="ttl" style="top:110px"><div class="bc kick">Tudo isso, com</div></div>
+   <div class="stamp" style="left:60px;top:170px"><div class="t" style="font-size:120px">R$ 800</div><div class="s" style="font-size:32px">de entrada</div></div>
+   <div class="os sh" style="position:absolute;left:0;right:0;bottom:200px;text-align:center;font-size:84px">Me chama</div>
+   <div class="os" style="position:absolute;left:50%;bottom:80px;transform:translateX(-50%) rotate(-2deg);background:var(--azul);color:#fff;border-radius:22px;padding:14px 50px;font-size:100px;line-height:1;white-space:nowrap;box-shadow:0 14px 34px rgba(0,0,0,.6)">no direct</div>`
+};
+ov.innerHTML=T1[n];
+if(n!==1&&n!==5)ov.innerHTML+=`<div class="pin" style="left:60px;top:56px;font-size:28px;padding:10px 26px 10px 12px"><i style="width:30px;height:30px"></i>Jaguaré</div>`;
+if(n===1)ov.innerHTML+=`<div class="pin" style="left:60px;top:56px;font-size:28px;padding:10px 26px 10px 12px"><i style="width:30px;height:30px"></i>Jaguaré</div>`;
+</script>
+</body></html>

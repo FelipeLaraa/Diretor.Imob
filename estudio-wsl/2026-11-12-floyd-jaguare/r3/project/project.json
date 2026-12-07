@@ -1,0 +1,110 @@
+{
+  "title": "fr3",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 0.35,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 2.4,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 3.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 6.41,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 6.95,
+      "db": -26
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 9.99,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/coin.wav",
+      "at": 12.3,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 14.06,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 15.5,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 16.47,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 17.25,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 18.55,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 19.45,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 21.5,
+      "db": -20
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/fr3.html",
+      "start": 0,
+      "end": 25.1
+    }
+  ]
+}

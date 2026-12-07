@@ -1,0 +1,70 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/transcricao/IMG_9398/audio.wav",
+  "source_sig": "509348:1794509886092148446",
+  "stem": "audio",
+  "duration": 15.915,
+  "noise_db": -27.0,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.407,
+      4.769
+    ],
+    [
+      5.16,
+      9.915
+    ],
+    [
+      10.241,
+      12.476
+    ],
+    [
+      13.03,
+      13.768
+    ],
+    [
+      14.12,
+      15.492
+    ]
+  ],
+  "silences": [
+    [
+      0.0,
+      0.407
+    ],
+    [
+      4.769,
+      5.16
+    ],
+    [
+      9.915,
+      10.241
+    ],
+    [
+      12.476,
+      13.03
+    ],
+    [
+      13.768,
+      14.12
+    ],
+    [
+      15.492,
+      15.915
+    ]
+  ],
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -21.2
+    ]
+  },
+  "noise_estimate": {
+    "floor_db": -42.0,
+    "noise_peak_db": -28.4,
+    "speech_db": -21.0,
+    "threshold_db": -27.0
+  }
+}

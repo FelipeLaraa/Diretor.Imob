@@ -1,0 +1,110 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r2/cta/probe.mp4",
+  "source_sig": "3750534:1794523289674140143",
+  "source_sha256": "15708c4c0d27f9a5216cca7286499264577a2c13567c1bc1937c0f7be00e6d0c",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "probe",
+  "duration": 3.914,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Me",
+      "start": 1.03,
+      "end": 1.08,
+      "prob": 0.024
+    },
+    {
+      "text": "chame",
+      "start": 1.08,
+      "end": 1.38,
+      "prob": 0.834
+    },
+    {
+      "text": "aqui",
+      "start": 1.38,
+      "end": 1.68,
+      "prob": 0.991
+    },
+    {
+      "text": "que",
+      "start": 1.68,
+      "end": 1.769,
+      "prob": 0.829
+    },
+    {
+      "text": "eu",
+      "start": 2.14,
+      "end": 2.22,
+      "prob": 0.975
+    },
+    {
+      "text": "vou",
+      "start": 2.22,
+      "end": 2.32,
+      "prob": 0.998
+    },
+    {
+      "text": "te",
+      "start": 2.32,
+      "end": 2.42,
+      "prob": 0.944
+    },
+    {
+      "text": "passar",
+      "start": 2.42,
+      "end": 2.66,
+      "prob": 0.987
+    },
+    {
+      "text": "o",
+      "start": 2.66,
+      "end": 2.82,
+      "prob": 0.99
+    },
+    {
+      "text": "seu",
+      "start": 2.82,
+      "end": 2.96,
+      "prob": 0.998
+    },
+    {
+      "text": "cenário",
+      "start": 2.96,
+      "end": 3.46,
+      "prob": 0.999
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.03,
+      "end": 3.46,
+      "text": "Me chame aqui que eu vou te passar o seu cenário"
+    }
+  ],
+  "prompt": " Me chame aqui que eu vou te passar o seu cenário",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -19.5,
+      -21.7
+    ],
+    "mix_db": -20.8,
+    "used": "mix",
+    "noise_db": -27.4,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 2
+  },
+  "timing": {
+    "audio_s": 1.01,
+    "whisper_s": 27.34,
+    "total_s": 28.35
+  },
+  "voice_seconds": 2.64
+}

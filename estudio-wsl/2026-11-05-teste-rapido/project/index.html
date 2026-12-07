@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<title>Teste imovel na planta (compose)</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:Caveat;src:url("assets/fonts/Caveat.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:Mono;src:url("assets/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 800;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:100%;height:100%;overflow:hidden;font-family:Montserrat;background:#000;color:#14314e}
+#stage{position:absolute;inset:0}
+#bg{position:absolute;inset:0;opacity:0;background-color:#fffdf9;background-image:linear-gradient(#f0e2d6 2px,transparent 2px),linear-gradient(90deg,#f0e2d6 2px,transparent 2px);background-size:60px 60px}
+#border{position:absolute;left:520px;top:980px;width:400px;height:540px;border-radius:40px;opacity:0;box-shadow:0 0 0 6px #ffd0ab, 0 16px 0 2px #e85d1a, 0 30px 50px rgba(20,49,78,.30)}
+#frame{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#inner,#innerp{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#cam,.person-behind,.last{position:absolute;left:0px;top:0px;width:1080px;height:1920px;object-fit:cover}
+#behind,#pieces,#backgrounds{position:absolute;inset:0}
+.parallax-background{position:absolute;inset:0;transform-origin:50% 50%}
+.track{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:40px;right:40px;text-align:center;white-space:nowrap;font-family:Anton;font-weight:900;color:#ffffff;
+  opacity:0;letter-spacing:.5px;-webkit-text-stroke:10px #12243a;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);z-index:50}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="23.6" data-width="1080" data-height="1920" data-fps="30">
+<div id="stage" data-track-index="60" data-timeline-label="Camera and scenes">
+<div id="bg" data-track-index="63" data-timeline-label="Background paper"></div>
+<div id="border" data-track-index="64" data-timeline-label="Frame border"></div>
+<div id="frame" data-track-index="62" data-timeline-label="Frame crop"><div id="inner" class="camera" data-track-index="61" data-timeline-label="Camera: zoom and position">
+  <video id="cam" src="assets/cut.mp4" muted playsinline data-start="0" data-duration="23.6" data-media-start="0.0" data-track-index="0" data-timeline-label="Cut video"></video>
+</div></div>
+<div id="pieces" data-track-index="67" data-timeline-label="Animation layer">
+<div id="track-c1" class="track" data-composition-id="piece-c1" data-composition-src="compositions/c1.html" data-start="0.1" data-duration="1.35" data-track-index="10" data-timeline-label="Label · Imóvel na planta" data-width="1080" data-height="1920"></div>
+<div id="track-c2" class="track" data-composition-id="piece-c2" data-composition-src="compositions/c2.html" data-start="1.5" data-duration="1.37" data-track-index="11" data-timeline-label="Counter · 300000" data-width="1080" data-height="1920"></div>
+<div id="track-c3" class="track" data-composition-id="piece-c3" data-composition-src="compositions/c3.html" data-start="2.7" data-duration="2.45" data-track-index="12" data-timeline-label="Label · Entrada: R$ 10 mil" data-width="1080" data-height="1920"></div>
+<div id="track-c4" class="track" data-composition-id="piece-c4" data-composition-src="compositions/c4.html" data-start="5.3" data-duration="9.35" data-track-index="13" data-timeline-label="List · Em 3 anos até a entrega" data-width="1080" data-height="1920"></div>
+<div id="track-c5" class="track" data-composition-id="piece-c5" data-composition-src="compositions/c5.html" data-start="18.6" data-duration="2.45" data-track-index="14" data-timeline-label="Counter · 500000" data-width="1080" data-height="1920"></div>
+<div id="track-c6" class="track" data-composition-id="piece-c6" data-composition-src="compositions/c6.html" data-start="21.2" data-duration="2.4" data-track-index="15" data-timeline-label="Label · Ou financia e quita" data-width="1080" data-height="1920"></div>
+<div class="cap caption-cue clip" id="cap0" data-start="0.03" data-duration="0.79" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PROCURANDO IMÓVEL" style="top:1202px;font-size:60px">PROCURANDO IMÓVEL</div>
+<div class="cap caption-cue clip" id="cap1" data-start="0.82" data-duration="0.54" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NA PLANTA" style="top:1202px;font-size:60px">NA PLANTA</div>
+<div class="cap caption-cue clip" id="cap2" data-start="1.36" data-duration="0.26" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · UM IMÓVEL" style="top:1202px;font-size:60px">UM IMÓVEL</div>
+<div class="cap caption-cue clip" id="cap3" data-start="1.62" data-duration="1.14" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DE 300 PAU" style="top:1202px;font-size:60px">DE 300 PAU</div>
+<div class="cap caption-cue clip" id="cap4" data-start="2.76" data-duration="1.16" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PAGA 10 CONTO" style="top:1202px;font-size:60px">PAGA 10 CONTO</div>
+<div class="cap caption-cue clip" id="cap5" data-start="3.92" data-duration="0.39" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PRA GARANTIR" style="top:1202px;font-size:60px">PRA GARANTIR</div>
+<div class="cap caption-cue clip" id="cap6" data-start="4.31" data-duration="0.51" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O IMÓVEL" style="top:1202px;font-size:60px">O IMÓVEL</div>
+<div class="cap caption-cue clip" id="cap7" data-start="4.82" data-duration="1.1" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E NOS PRÓXIMOS" style="top:1202px;font-size:60px">E NOS PRÓXIMOS</div>
+<div class="cap caption-cue clip" id="cap8" data-start="5.92" data-duration="0.59" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 3 ANOS" style="top:1202px;font-size:60px">3 ANOS</div>
+<div class="cap caption-cue clip" id="cap9" data-start="6.51" data-duration="0.17" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VOCÊ TEM" style="top:1202px;font-size:60px">VOCÊ TEM</div>
+<div class="cap caption-cue clip" id="cap10" data-start="6.68" data-duration="0.57" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE PAGAR SÓ" style="top:1202px;font-size:60px">QUE PAGAR SÓ</div>
+<div class="cap caption-cue clip" id="cap11" data-start="7.27" data-duration="0.96" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 30% DO IMÓVEL" style="top:1202px;font-size:60px">30% DO IMÓVEL</div>
+<div class="cap caption-cue clip" id="cap12" data-start="8.23" data-duration="0.44" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ENTÃO VOCÊ TEM" style="top:1202px;font-size:60px">ENTÃO VOCÊ TEM</div>
+<div class="cap caption-cue clip" id="cap13" data-start="8.67" data-duration="0.46" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 3 ANOS PRA" style="top:1202px;font-size:60px">3 ANOS PRA</div>
+<div class="cap caption-cue clip" id="cap14" data-start="9.13" data-duration="0.81" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PAGAR 100 MIL" style="top:1202px;font-size:60px">PAGAR 100 MIL</div>
+<div class="cap caption-cue clip" id="cap15" data-start="10.0" data-duration="0.15" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ENTÃO VOCÊ" style="top:1202px;font-size:60px">ENTÃO VOCÊ</div>
+<div class="cap caption-cue clip" id="cap16" data-start="10.15" data-duration="0.35" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VAI PAGANDO" style="top:1202px;font-size:60px">VAI PAGANDO</div>
+<div class="cap caption-cue clip" id="cap17" data-start="10.5" data-duration="0.56" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ALI PARCELINHA" style="top:1202px;font-size:60px">ALI PARCELINHA</div>
+<div class="cap caption-cue clip" id="cap18" data-start="11.06" data-duration="0.62" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MENSAL DE" style="top:1202px;font-size:60px">MENSAL DE</div>
+<div class="cap caption-cue clip" id="cap19" data-start="11.939" data-duration="1.481" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 1.250 REAIS" style="top:1202px;font-size:60px">1.250 REAIS</div>
+<div class="cap caption-cue clip" id="cap20" data-start="13.98" data-duration="0.86" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E VAI FAZENDO" style="top:1202px;font-size:60px">E VAI FAZENDO</div>
+<div class="cap caption-cue clip" id="cap21" data-start="14.84" data-duration="0.41" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DAQUI A" style="top:1202px;font-size:60px">DAQUI A</div>
+<div class="cap caption-cue clip" id="cap22" data-start="15.25" data-duration="0.38" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 3 ANOS" style="top:1202px;font-size:60px">3 ANOS</div>
+<div class="cap caption-cue clip" id="cap23" data-start="15.63" data-duration="0.25" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUANDO ELE" style="top:1202px;font-size:60px">QUANDO ELE</div>
+<div class="cap caption-cue clip" id="cap24" data-start="15.88" data-duration="0.36" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · FICAR PRONTO" style="top:1202px;font-size:60px">FICAR PRONTO</div>
+<div class="cap caption-cue clip" id="cap25" data-start="16.24" data-duration="0.73" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · OU VOCÊ VENDE" style="top:1202px;font-size:60px">OU VOCÊ VENDE</div>
+<div class="cap caption-cue clip" id="cap26" data-start="16.97" data-duration="0.09" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · QUE ELE" style="top:1202px;font-size:60px">QUE ELE</div>
+<div class="cap caption-cue clip" id="cap27" data-start="17.06" data-duration="0.4" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · JÁ NÃO VALE" style="top:1202px;font-size:60px">JÁ NÃO VALE</div>
+<div class="cap caption-cue clip" id="cap28" data-start="17.46" data-duration="0.58" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · MAIS 300" style="top:1202px;font-size:60px">MAIS 300</div>
+<div class="cap caption-cue clip" id="cap29" data-start="18.06" data-duration="0.36" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 350" style="top:1202px;font-size:60px">350</div>
+<div class="cap caption-cue clip" id="cap30" data-start="18.52" data-duration="0.2" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ELE VALE" style="top:1202px;font-size:60px">ELE VALE</div>
+<div class="cap caption-cue clip" id="cap31" data-start="18.72" data-duration="0.56" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · UNS 400" style="top:1202px;font-size:60px">UNS 400</div>
+<div class="cap caption-cue clip" id="cap32" data-start="19.53" data-duration="0.6" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 500, DEPENDE" style="top:1202px;font-size:60px">500, DEPENDE</div>
+<div class="cap caption-cue clip" id="cap33" data-start="20.13" data-duration="0.43" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO LUGAR" style="top:1202px;font-size:60px">DO LUGAR</div>
+<div class="cap caption-cue clip" id="cap34" data-start="20.56" data-duration="0.66" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 500, TAL" style="top:1202px;font-size:60px">500, TAL</div>
+<div class="cap caption-cue clip" id="cap35" data-start="21.22" data-duration="0.6" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · OU VOCÊ" style="top:1202px;font-size:60px">OU VOCÊ</div>
+<div class="cap caption-cue clip" id="cap36" data-start="22.05" data-duration="0.27" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PEGA UM" style="top:1202px;font-size:60px">PEGA UM</div>
+<div class="cap caption-cue clip" id="cap37" data-start="22.32" data-duration="0.6" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · FINANCIAMENTO" style="top:1202px;font-size:60px">FINANCIAMENTO</div>
+<div class="cap caption-cue clip" id="cap38" data-start="22.95" data-duration="0.59" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PAGA ELE" style="top:1202px;font-size:60px">PAGA ELE</div>
+</div>
+</div>
+<audio id="voice" src="assets/cut.mp4" data-start="0" data-duration="23.6" data-media-start="0.0" data-track-index="80" data-timeline-label="Voice"></audio>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#frame",{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1},{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1,"duration":0.04,"ease":"none"},0);
+tl.fromTo(".camera",{"x":0.0,"y":0.0,"scale":1.0},{"x":0.0,"y":0.0,"scale":1.0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#border",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},1.35);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},2.7);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},3.9);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},4.8);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},6.5);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},9.9);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},14.8);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},16.2);
+tl.set(".camera",{"x":0.0,"y":0.0,"scale":1.0},21.2);
+tl.fromTo("#cap0",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.03);
+tl.set("#cap0",{"opacity":0},0.82);
+tl.fromTo("#cap1",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.82);
+tl.set("#cap1",{"opacity":0},1.36);
+tl.fromTo("#cap2",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},1.36);
+tl.set("#cap2",{"opacity":0},1.62);
+tl.fromTo("#cap3",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},1.62);
+tl.set("#cap3",{"opacity":0},2.76);
+tl.fromTo("#cap4",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},2.76);
+tl.set("#cap4",{"opacity":0},3.92);
+tl.fromTo("#cap5",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},3.92);
+tl.set("#cap5",{"opacity":0},4.31);
+tl.fromTo("#cap6",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},4.31);
+tl.set("#cap6",{"opacity":0},4.82);
+tl.fromTo("#cap7",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},4.82);
+tl.set("#cap7",{"opacity":0},5.92);
+tl.fromTo("#cap8",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},5.92);
+tl.set("#cap8",{"opacity":0},6.51);
+tl.fromTo("#cap9",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},6.51);
+tl.set("#cap9",{"opacity":0},6.68);
+tl.fromTo("#cap10",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},6.68);
+tl.set("#cap10",{"opacity":0},7.25);
+tl.fromTo("#cap11",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},7.27);
+tl.set("#cap11",{"opacity":0},8.23);
+tl.fromTo("#cap12",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.23);
+tl.set("#cap12",{"opacity":0},8.67);
+tl.fromTo("#cap13",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.67);
+tl.set("#cap13",{"opacity":0},9.13);
+tl.fromTo("#cap14",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},9.13);
+tl.set("#cap14",{"opacity":0},9.94);
+tl.fromTo("#cap15",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.0);
+tl.set("#cap15",{"opacity":0},10.15);
+tl.fromTo("#cap16",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.15);
+tl.set("#cap16",{"opacity":0},10.5);
+tl.fromTo("#cap17",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.5);
+tl.set("#cap17",{"opacity":0},11.06);
+tl.fromTo("#cap18",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},11.06);
+tl.set("#cap18",{"opacity":0},11.68);
+tl.fromTo("#cap19",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},11.939);
+tl.set("#cap19",{"opacity":0},13.42);
+tl.fromTo("#cap20",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},13.98);
+tl.set("#cap20",{"opacity":0},14.84);
+tl.fromTo("#cap21",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},14.84);
+tl.set("#cap21",{"opacity":0},15.25);
+tl.fromTo("#cap22",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},15.25);
+tl.set("#cap22",{"opacity":0},15.63);
+tl.fromTo("#cap23",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},15.63);
+tl.set("#cap23",{"opacity":0},15.88);
+tl.fromTo("#cap24",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},15.88);
+tl.set("#cap24",{"opacity":0},16.24);
+tl.fromTo("#cap25",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},16.24);
+tl.set("#cap25",{"opacity":0},16.97);
+tl.fromTo("#cap26",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},16.97);
+tl.set("#cap26",{"opacity":0},17.06);
+tl.fromTo("#cap27",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},17.06);
+tl.set("#cap27",{"opacity":0},17.46);
+tl.fromTo("#cap28",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},17.46);
+tl.set("#cap28",{"opacity":0},18.04);
+tl.fromTo("#cap29",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},18.06);
+tl.set("#cap29",{"opacity":0},18.42);
+tl.fromTo("#cap30",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},18.52);
+tl.set("#cap30",{"opacity":0},18.72);
+tl.fromTo("#cap31",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},18.72);
+tl.set("#cap31",{"opacity":0},19.28);
+tl.fromTo("#cap32",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},19.53);
+tl.set("#cap32",{"opacity":0},20.13);
+tl.fromTo("#cap33",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},20.13);
+tl.set("#cap33",{"opacity":0},20.56);
+tl.fromTo("#cap34",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},20.56);
+tl.set("#cap34",{"opacity":0},21.22);
+tl.fromTo("#cap35",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},21.22);
+tl.set("#cap35",{"opacity":0},21.82);
+tl.fromTo("#cap36",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},22.05);
+tl.set("#cap36",{"opacity":0},22.32);
+tl.fromTo("#cap37",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},22.32);
+tl.set("#cap37",{"opacity":0},22.92);
+tl.fromTo("#cap38",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},22.95);
+tl.set("#cap38",{"opacity":0},23.54);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

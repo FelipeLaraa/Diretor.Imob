@@ -1,0 +1,1021 @@
+{
+  "source": "cut.mp4",
+  "style": "paper",
+  "max_words": 3,
+  "canvas": [
+    1080,
+    1920
+  ],
+  "words_from": "cut",
+  "timeline_key": "47da9da5334434c9",
+  "duration": 56.0,
+  "cut_boundaries": [],
+  "replacements": [],
+  "differences": [],
+  "warnings": [],
+  "existing_captions": [],
+  "created_at": "2026-11-09T13:18:48-03:00",
+  "cues": [
+    {
+      "start": 0.0,
+      "end": 0.9,
+      "text": "Banco cobra",
+      "words": [
+        {
+          "text": "Banco",
+          "start": 0.0,
+          "end": 0.56
+        },
+        {
+          "text": "cobra",
+          "start": 0.56,
+          "end": 0.9
+        }
+      ]
+    },
+    {
+      "start": 0.9,
+      "end": 1.84,
+      "text": "até 12%",
+      "words": [
+        {
+          "text": "até",
+          "start": 0.9,
+          "end": 1.1
+        },
+        {
+          "text": "12%",
+          "start": 1.1,
+          "end": 1.84
+        }
+      ]
+    },
+    {
+      "start": 1.84,
+      "end": 2.56,
+      "text": "de juros",
+      "words": [
+        {
+          "text": "de",
+          "start": 1.84,
+          "end": 2.18
+        },
+        {
+          "text": "juros",
+          "start": 2.18,
+          "end": 2.56
+        }
+      ]
+    },
+    {
+      "start": 2.56,
+      "end": 3.54,
+      "text": "no financiamento",
+      "words": [
+        {
+          "text": "no",
+          "start": 2.56,
+          "end": 2.74
+        },
+        {
+          "text": "financiamento.",
+          "start": 2.74,
+          "end": 3.54
+        }
+      ]
+    },
+    {
+      "start": 4.571,
+      "end": 5.32,
+      "text": "Esse APÊ aqui",
+      "words": [
+        {
+          "text": "Esse",
+          "start": 4.571,
+          "end": 4.8
+        },
+        {
+          "text": "APÊ",
+          "start": 4.8,
+          "end": 5.04
+        },
+        {
+          "text": "aqui",
+          "start": 5.04,
+          "end": 5.32
+        }
+      ]
+    },
+    {
+      "start": 5.32,
+      "end": 5.98,
+      "text": "pode sair",
+      "words": [
+        {
+          "text": "pode",
+          "start": 5.32,
+          "end": 5.58
+        },
+        {
+          "text": "sair",
+          "start": 5.58,
+          "end": 5.98
+        }
+      ]
+    },
+    {
+      "start": 5.98,
+      "end": 6.62,
+      "text": "por 4",
+      "words": [
+        {
+          "text": "por",
+          "start": 5.98,
+          "end": 6.26
+        },
+        {
+          "text": "4.",
+          "start": 6.26,
+          "end": 6.62
+        }
+      ]
+    },
+    {
+      "start": 7.689,
+      "end": 8.38,
+      "text": "Eu explico",
+      "words": [
+        {
+          "text": "Eu",
+          "start": 7.689,
+          "end": 7.84
+        },
+        {
+          "text": "explico.",
+          "start": 7.84,
+          "end": 8.38
+        }
+      ]
+    },
+    {
+      "start": 9.383,
+      "end": 10.32,
+      "text": "No financiamento",
+      "words": [
+        {
+          "text": "No",
+          "start": 9.383,
+          "end": 9.54
+        },
+        {
+          "text": "financiamento",
+          "start": 9.54,
+          "end": 10.32
+        }
+      ]
+    },
+    {
+      "start": 10.32,
+      "end": 10.72,
+      "text": "comum",
+      "words": [
+        {
+          "text": "comum,",
+          "start": 10.32,
+          "end": 10.72
+        }
+      ]
+    },
+    {
+      "start": 11.0,
+      "end": 11.8,
+      "text": "a taxa chega",
+      "words": [
+        {
+          "text": "a",
+          "start": 11.0,
+          "end": 11.24
+        },
+        {
+          "text": "taxa",
+          "start": 11.24,
+          "end": 11.54
+        },
+        {
+          "text": "chega",
+          "start": 11.54,
+          "end": 11.8
+        }
+      ]
+    },
+    {
+      "start": 11.8,
+      "end": 13.1,
+      "text": "perto de 12%",
+      "words": [
+        {
+          "text": "perto",
+          "start": 11.8,
+          "end": 12.18
+        },
+        {
+          "text": "de",
+          "start": 12.18,
+          "end": 12.38
+        },
+        {
+          "text": "12%",
+          "start": 12.38,
+          "end": 13.1
+        }
+      ]
+    },
+    {
+      "start": 13.1,
+      "end": 13.68,
+      "text": "ao ano",
+      "words": [
+        {
+          "text": "ao",
+          "start": 13.1,
+          "end": 13.42
+        },
+        {
+          "text": "ano.",
+          "start": 13.42,
+          "end": 13.68
+        }
+      ]
+    },
+    {
+      "start": 14.716,
+      "end": 15.5,
+      "text": "Nos programas",
+      "words": [
+        {
+          "text": "Nos",
+          "start": 14.716,
+          "end": 14.9
+        },
+        {
+          "text": "programas",
+          "start": 14.9,
+          "end": 15.5
+        }
+      ]
+    },
+    {
+      "start": 15.5,
+      "end": 16.08,
+      "text": "de habitação",
+      "words": [
+        {
+          "text": "de",
+          "start": 15.5,
+          "end": 15.58
+        },
+        {
+          "text": "habitação",
+          "start": 15.58,
+          "end": 16.08
+        }
+      ]
+    },
+    {
+      "start": 16.08,
+      "end": 16.68,
+      "text": "da Caixa",
+      "words": [
+        {
+          "text": "da",
+          "start": 16.08,
+          "end": 16.24
+        },
+        {
+          "text": "Caixa,",
+          "start": 16.24,
+          "end": 16.68
+        }
+      ]
+    },
+    {
+      "start": 16.88,
+      "end": 17.58,
+      "text": "ela começa",
+      "words": [
+        {
+          "text": "ela",
+          "start": 16.88,
+          "end": 17.14
+        },
+        {
+          "text": "começa",
+          "start": 17.14,
+          "end": 17.58
+        }
+      ]
+    },
+    {
+      "start": 17.58,
+      "end": 18.02,
+      "text": "em torno",
+      "words": [
+        {
+          "text": "em",
+          "start": 17.58,
+          "end": 17.76
+        },
+        {
+          "text": "torno",
+          "start": 17.76,
+          "end": 18.02
+        }
+      ]
+    },
+    {
+      "start": 18.02,
+      "end": 18.54,
+      "text": "de 4",
+      "words": [
+        {
+          "text": "de",
+          "start": 18.02,
+          "end": 18.16
+        },
+        {
+          "text": "4,",
+          "start": 18.16,
+          "end": 18.54
+        }
+      ]
+    },
+    {
+      "start": 18.78,
+      "end": 19.34,
+      "text": "para quem",
+      "words": [
+        {
+          "text": "para",
+          "start": 18.78,
+          "end": 19.12
+        },
+        {
+          "text": "quem",
+          "start": 19.12,
+          "end": 19.34
+        }
+      ]
+    },
+    {
+      "start": 19.34,
+      "end": 19.88,
+      "text": "ganha até",
+      "words": [
+        {
+          "text": "ganha",
+          "start": 19.34,
+          "end": 19.68
+        },
+        {
+          "text": "até",
+          "start": 19.68,
+          "end": 19.88
+        }
+      ]
+    },
+    {
+      "start": 19.88,
+      "end": 20.78,
+      "text": "6 salários",
+      "words": [
+        {
+          "text": "6",
+          "start": 19.88,
+          "end": 20.22
+        },
+        {
+          "text": "salários.",
+          "start": 20.22,
+          "end": 20.78
+        }
+      ]
+    },
+    {
+      "start": 21.809,
+      "end": 22.56,
+      "text": "É um terço",
+      "words": [
+        {
+          "text": "É",
+          "start": 21.809,
+          "end": 21.94
+        },
+        {
+          "text": "um",
+          "start": 21.94,
+          "end": 22.1
+        },
+        {
+          "text": "terço",
+          "start": 22.1,
+          "end": 22.56
+        }
+      ]
+    },
+    {
+      "start": 22.56,
+      "end": 23.14,
+      "text": "do juro",
+      "words": [
+        {
+          "text": "do",
+          "start": 22.56,
+          "end": 22.74
+        },
+        {
+          "text": "juro.",
+          "start": 22.74,
+          "end": 23.14
+        }
+      ]
+    },
+    {
+      "start": 24.091,
+      "end": 24.5,
+      "text": "E isso",
+      "words": [
+        {
+          "text": "E",
+          "start": 24.091,
+          "end": 24.2
+        },
+        {
+          "text": "isso",
+          "start": 24.2,
+          "end": 24.5
+        }
+      ]
+    },
+    {
+      "start": 24.5,
+      "end": 25.24,
+      "text": "muda tudo",
+      "words": [
+        {
+          "text": "muda",
+          "start": 24.5,
+          "end": 24.92
+        },
+        {
+          "text": "tudo",
+          "start": 24.92,
+          "end": 25.24
+        }
+      ]
+    },
+    {
+      "start": 25.24,
+      "end": 26.0,
+      "text": "na parcela",
+      "words": [
+        {
+          "text": "na",
+          "start": 25.24,
+          "end": 25.42
+        },
+        {
+          "text": "parcela.",
+          "start": 25.42,
+          "end": 26.0
+        }
+      ]
+    },
+    {
+      "start": 27.042,
+      "end": 27.405,
+      "text": "E olha",
+      "words": [
+        {
+          "text": "E",
+          "start": 27.042,
+          "end": 27.145
+        },
+        {
+          "text": "olha",
+          "start": 27.145,
+          "end": 27.405
+        }
+      ]
+    },
+    {
+      "start": 27.405,
+      "end": 27.865,
+      "text": "o apê",
+      "words": [
+        {
+          "text": "o",
+          "start": 27.405,
+          "end": 27.505
+        },
+        {
+          "text": "apê,",
+          "start": 27.505,
+          "end": 27.865
+        }
+      ]
+    },
+    {
+      "start": 28.24,
+      "end": 28.845,
+      "text": "a cozinha",
+      "words": [
+        {
+          "text": "a",
+          "start": 28.24,
+          "end": 28.365
+        },
+        {
+          "text": "cozinha,",
+          "start": 28.365,
+          "end": 28.845
+        }
+      ]
+    },
+    {
+      "start": 29.005,
+      "end": 29.565,
+      "text": "a varanda",
+      "words": [
+        {
+          "text": "a",
+          "start": 29.005,
+          "end": 29.185
+        },
+        {
+          "text": "varanda",
+          "start": 29.185,
+          "end": 29.565
+        }
+      ]
+    },
+    {
+      "start": 29.565,
+      "end": 30.065,
+      "text": "de frente",
+      "words": [
+        {
+          "text": "de",
+          "start": 29.565,
+          "end": 29.745
+        },
+        {
+          "text": "frente",
+          "start": 29.745,
+          "end": 30.065
+        }
+      ]
+    },
+    {
+      "start": 30.065,
+      "end": 30.665,
+      "text": "pro verde",
+      "words": [
+        {
+          "text": "pro",
+          "start": 30.065,
+          "end": 30.285
+        },
+        {
+          "text": "verde,",
+          "start": 30.285,
+          "end": 30.665
+        }
+      ]
+    },
+    {
+      "start": 30.925,
+      "end": 31.505,
+      "text": "o quarto",
+      "words": [
+        {
+          "text": "o",
+          "start": 30.925,
+          "end": 31.125
+        },
+        {
+          "text": "quarto",
+          "start": 31.125,
+          "end": 31.505
+        }
+      ]
+    },
+    {
+      "start": 31.505,
+      "end": 32.145,
+      "text": "das crianças",
+      "words": [
+        {
+          "text": "das",
+          "start": 31.505,
+          "end": 31.705
+        },
+        {
+          "text": "crianças",
+          "start": 31.705,
+          "end": 32.145
+        }
+      ]
+    },
+    {
+      "start": 32.145,
+      "end": 32.845,
+      "text": "com beliche",
+      "words": [
+        {
+          "text": "com",
+          "start": 32.145,
+          "end": 32.425
+        },
+        {
+          "text": "beliche.",
+          "start": 32.425,
+          "end": 32.845
+        }
+      ]
+    },
+    {
+      "start": 33.91,
+      "end": 34.405,
+      "text": "Piscina",
+      "words": [
+        {
+          "text": "Piscina,",
+          "start": 33.91,
+          "end": 34.405
+        }
+      ]
+    },
+    {
+      "start": 34.705,
+      "end": 35.525,
+      "text": "academia e",
+      "words": [
+        {
+          "text": "academia",
+          "start": 34.705,
+          "end": 35.185
+        },
+        {
+          "text": "e",
+          "start": 35.185,
+          "end": 35.525
+        }
+      ]
+    },
+    {
+      "start": 35.525,
+      "end": 36.205,
+      "text": "pet place",
+      "words": [
+        {
+          "text": "pet",
+          "start": 35.525,
+          "end": 35.725
+        },
+        {
+          "text": "place.",
+          "start": 35.725,
+          "end": 36.205
+        }
+      ]
+    },
+    {
+      "start": 37.285,
+      "end": 37.785,
+      "text": "A cinco",
+      "words": [
+        {
+          "text": "A",
+          "start": 37.285,
+          "end": 37.505
+        },
+        {
+          "text": "cinco",
+          "start": 37.505,
+          "end": 37.785
+        }
+      ]
+    },
+    {
+      "start": 37.785,
+      "end": 38.285,
+      "text": "minutos",
+      "words": [
+        {
+          "text": "minutos",
+          "start": 37.785,
+          "end": 38.285
+        }
+      ]
+    },
+    {
+      "start": 38.285,
+      "end": 38.905,
+      "text": "da USP",
+      "words": [
+        {
+          "text": "da",
+          "start": 38.285,
+          "end": 38.505
+        },
+        {
+          "text": "USP.",
+          "start": 38.505,
+          "end": 38.905
+        }
+      ]
+    },
+    {
+      "start": 39.934,
+      "end": 40.545,
+      "text": "As vendas",
+      "words": [
+        {
+          "text": "As",
+          "start": 39.934,
+          "end": 40.145
+        },
+        {
+          "text": "vendas",
+          "start": 40.145,
+          "end": 40.545
+        }
+      ]
+    },
+    {
+      "start": 40.545,
+      "end": 41.305,
+      "text": "abriram agora",
+      "words": [
+        {
+          "text": "abriram",
+          "start": 40.545,
+          "end": 41.025
+        },
+        {
+          "text": "agora",
+          "start": 41.025,
+          "end": 41.305
+        }
+      ]
+    },
+    {
+      "start": 41.305,
+      "end": 42.045,
+      "text": "em novembro",
+      "words": [
+        {
+          "text": "em",
+          "start": 41.305,
+          "end": 41.485
+        },
+        {
+          "text": "novembro.",
+          "start": 41.485,
+          "end": 42.045
+        }
+      ]
+    },
+    {
+      "start": 43.002,
+      "end": 43.745,
+      "text": "Passa o Natal",
+      "words": [
+        {
+          "text": "Passa",
+          "start": 43.002,
+          "end": 43.365
+        },
+        {
+          "text": "o",
+          "start": 43.365,
+          "end": 43.405
+        },
+        {
+          "text": "Natal",
+          "start": 43.405,
+          "end": 43.745
+        }
+      ]
+    },
+    {
+      "start": 43.745,
+      "end": 44.465,
+      "text": "com a planta",
+      "words": [
+        {
+          "text": "com",
+          "start": 43.745,
+          "end": 43.905
+        },
+        {
+          "text": "a",
+          "start": 43.905,
+          "end": 44.105
+        },
+        {
+          "text": "planta",
+          "start": 44.105,
+          "end": 44.465
+        }
+      ]
+    },
+    {
+      "start": 44.465,
+      "end": 44.805,
+      "text": "na mão",
+      "words": [
+        {
+          "text": "na",
+          "start": 44.465,
+          "end": 44.565
+        },
+        {
+          "text": "mão",
+          "start": 44.565,
+          "end": 44.805
+        }
+      ]
+    },
+    {
+      "start": 44.805,
+      "end": 46.645,
+      "text": "e começa 2027",
+      "words": [
+        {
+          "text": "e",
+          "start": 44.805,
+          "end": 45.265
+        },
+        {
+          "text": "começa",
+          "start": 45.265,
+          "end": 45.705
+        },
+        {
+          "text": "2027",
+          "start": 45.705,
+          "end": 46.645
+        }
+      ]
+    },
+    {
+      "start": 46.645,
+      "end": 47.545,
+      "text": "com a chave",
+      "words": [
+        {
+          "text": "com",
+          "start": 46.645,
+          "end": 47.045
+        },
+        {
+          "text": "a",
+          "start": 47.045,
+          "end": 47.225
+        },
+        {
+          "text": "chave",
+          "start": 47.225,
+          "end": 47.545
+        }
+      ]
+    },
+    {
+      "start": 47.545,
+      "end": 48.285,
+      "text": "no horizonte",
+      "words": [
+        {
+          "text": "no",
+          "start": 47.545,
+          "end": 47.685
+        },
+        {
+          "text": "horizonte.",
+          "start": 47.685,
+          "end": 48.285
+        }
+      ]
+    },
+    {
+      "start": 49.319,
+      "end": 49.825,
+      "text": "Comenta",
+      "words": [
+        {
+          "text": "Comenta",
+          "start": 49.319,
+          "end": 49.825
+        }
+      ]
+    },
+    {
+      "start": 49.825,
+      "end": 50.465,
+      "text": "ATMOSFERA",
+      "words": [
+        {
+          "text": "ATMOSFERA",
+          "start": 49.825,
+          "end": 50.465
+        }
+      ]
+    },
+    {
+      "start": 50.465,
+      "end": 51.325,
+      "text": "e garante",
+      "words": [
+        {
+          "text": "e",
+          "start": 50.465,
+          "end": 50.562
+        },
+        {
+          "text": "garante",
+          "start": 50.905,
+          "end": 51.325
+        }
+      ]
+    },
+    {
+      "start": 51.325,
+      "end": 51.625,
+      "text": "a sua",
+      "words": [
+        {
+          "text": "a",
+          "start": 51.325,
+          "end": 51.465
+        },
+        {
+          "text": "sua",
+          "start": 51.465,
+          "end": 51.625
+        }
+      ]
+    },
+    {
+      "start": 51.625,
+      "end": 52.305,
+      "text": "simulação",
+      "words": [
+        {
+          "text": "simulação",
+          "start": 51.625,
+          "end": 52.305
+        }
+      ]
+    },
+    {
+      "start": 52.305,
+      "end": 53.205,
+      "text": "antes da virada",
+      "words": [
+        {
+          "text": "antes",
+          "start": 52.305,
+          "end": 52.605
+        },
+        {
+          "text": "da",
+          "start": 52.605,
+          "end": 52.785
+        },
+        {
+          "text": "virada",
+          "start": 52.785,
+          "end": 53.205
+        }
+      ]
+    },
+    {
+      "start": 53.205,
+      "end": 53.625,
+      "text": "do ano",
+      "words": [
+        {
+          "text": "do",
+          "start": 53.205,
+          "end": 53.365
+        },
+        {
+          "text": "ano.",
+          "start": 53.365,
+          "end": 53.625
+        }
+      ]
+    }
+  ]
+}

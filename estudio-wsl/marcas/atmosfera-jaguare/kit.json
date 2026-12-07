@@ -1,0 +1,98 @@
+{
+ "pdf": "atmosfera.pdf",
+ "pages": 28,
+ "fonts": [
+  {
+   "name": "ArialMT",
+   "chars": 5973,
+   "sizes": [
+    4,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "name": "Clother-Regular",
+   "chars": 5778,
+   "sizes": [
+    9,
+    10
+   ]
+  },
+  {
+   "name": "BrandonGrotesque-Regular",
+   "chars": 2156,
+   "sizes": [
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "name": "SpaceGrotesk-Light",
+   "chars": 1721,
+   "sizes": [
+    11,
+    13,
+    14,
+    17
+   ]
+  },
+  {
+   "name": "Figtree-Regular",
+   "chars": 1360,
+   "sizes": [
+    7,
+    8,
+    13
+   ]
+  },
+  {
+   "name": "Graphie-Book",
+   "chars": 1242,
+   "sizes": [
+    8,
+    11
+   ]
+  },
+  {
+   "name": "Saira-Regular",
+   "chars": 1101,
+   "sizes": [
+    17,
+    26,
+    33,
+    37,
+    54
+   ]
+  },
+  {
+   "name": "BrandonGrotesque-Bold",
+   "chars": 464,
+   "sizes": [
+    12,
+    13,
+    14,
+    18,
+    69
+   ]
+  }
+ ],
+ "colors": [
+  "#002030",
+  "#2060a0",
+  "#0080a0",
+  "#007090",
+  "#0090b0",
+  "#006080",
+  "#006070",
+  "#202050",
+  "#907060",
+  "#005060"
+ ],
+ "logo_candidates": [],
+ "images": 120
+}

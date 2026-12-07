@@ -1,0 +1,62 @@
+{
+  "sources": [
+    {
+      "id": "source-001",
+      "path": "/home/felipe/editonny-jobs/cury-tenor/IMG_1494_sdr.mp4",
+      "sha256": "afad4182078341bc407d7429d261cbc944ca76eabc3c985a3730a92d898f6aaf",
+      "size": 130958613,
+      "facts": {
+        "path": "/home/felipe/editonny-jobs/cury-tenor/IMG_1494_sdr.mp4",
+        "duration": 77.916667,
+        "has_video": true,
+        "has_audio": true,
+        "audio_tracks": 1,
+        "audio_channels": 2,
+        "sample_rate": 48000,
+        "audio_start_time": 0.0,
+        "audio_duration": 77.886,
+        "width": 1080,
+        "height": 1920,
+        "display_width": 1080,
+        "display_height": 1920,
+        "rotation": 0,
+        "fps": 24.0,
+        "fps_str": "24/1",
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "bit_depth": 8,
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "color_space": "bt709",
+        "color_range": "tv",
+        "chroma_location": "left",
+        "sample_aspect_ratio": "",
+        "time_base": "1/12288",
+        "nominal_fps_str": "24/1",
+        "is_vfr": false,
+        "side_data": [
+          {
+            "side_data_type": "Ambient viewing environment",
+            "ambient_illuminance": "3140000/10000",
+            "ambient_light_x": "15635/50000",
+            "ambient_light_y": "16450/50000"
+          }
+        ],
+        "profile": "High",
+        "is_hdr": false,
+        "cadence": {
+          "timing": "cfr",
+          "observedPackets": 1870,
+          "method": "presentation timestamps"
+        }
+      },
+      "streams": [
+        0
+      ],
+      "language": {
+        "status": "unknown",
+        "reason": "No confident bounded local speech sample; keep source-language detection automatic"
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "title": "floyd teste 3d",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": false,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 0.35,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 2.2,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 2.5,
+      "db": -16
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 3.2,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 3.75,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 3.84,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 3.93,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 4.02,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 4.4,
+      "db": -22
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/f3d.html",
+      "start": 0,
+      "end": 5.6
+    }
+  ]
+}

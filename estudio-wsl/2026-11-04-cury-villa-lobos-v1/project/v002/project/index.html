@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<title>Cury Villa Lobos v1 (sample)</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:Caveat;src:url("assets/fonts/Caveat.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:Mono;src:url("assets/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 800;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:100%;height:100%;overflow:hidden;font-family:Montserrat;background:#000;color:#14314e}
+#stage{position:absolute;inset:0}
+#bg{position:absolute;inset:0;opacity:0;background-color:#fffdf9;background-image:linear-gradient(#f0e2d6 2px,transparent 2px),linear-gradient(90deg,#f0e2d6 2px,transparent 2px);background-size:60px 60px}
+#border{position:absolute;left:520px;top:980px;width:400px;height:540px;border-radius:40px;opacity:0;box-shadow:0 0 0 6px #ffd0ab, 0 16px 0 2px #e85d1a, 0 30px 50px rgba(20,49,78,.30)}
+#frame{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#inner,#innerp{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#cam,.person-behind,.last{position:absolute;left:0px;top:0px;width:1080px;height:1920px;object-fit:cover}
+#behind,#pieces,#backgrounds{position:absolute;inset:0}
+.parallax-background{position:absolute;inset:0;transform-origin:50% 50%}
+.track{position:absolute;inset:0;pointer-events:none}
+.media{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.media.blurred{filter:blur(30px) brightness(.55)}
+.media.contained{object-fit:contain}
+.pvw{position:absolute;inset:0;transform-origin:0 0}
+.pw{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.pw2{position:absolute;inset:0;opacity:0}
+.pw2 video{position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover}
+.cap{position:absolute;left:40px;right:40px;text-align:center;white-space:nowrap;font-family:Anton;font-weight:900;color:#ffffff;
+  opacity:0;letter-spacing:.5px;-webkit-text-stroke:10px #12243a;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);z-index:50}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.0" data-width="1080" data-height="1920" data-fps="24">
+<div id="stage" data-track-index="60" data-timeline-label="Camera and scenes">
+<div id="bg" data-track-index="63" data-timeline-label="Background paper"></div>
+<div id="border" data-track-index="64" data-timeline-label="Frame border"></div>
+<div id="frame" data-track-index="62" data-timeline-label="Frame crop"><div id="inner" class="camera" data-track-index="61" data-timeline-label="Camera: zoom and position">
+  <video id="cam" src="assets/cut.mp4" muted playsinline data-start="0" data-duration="15.0" data-media-start="18.0" data-track-index="0" data-timeline-label="Cut video"></video>
+</div></div>
+<div id="pieces" data-track-index="67" data-timeline-label="Animation layer">
+<img id="tv1" class="clip media" src="assets/fachada.jpg" alt="" data-start="2.0" data-duration="5.5" data-track-index="41" data-timeline-label="Green-screen background · fachada.jpg"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw1" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person1" src="assets/person.webm" muted playsinline data-start="2.0" data-duration="5.5" data-media-start="0.0" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<img id="tv2" class="clip media" src="assets/planta.png" alt="" data-start="7.5" data-duration="2.0" data-track-index="41" data-timeline-label="Green-screen background · planta.png"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw2" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person2" src="assets/person.webm" muted playsinline data-start="7.5" data-duration="2.0" data-media-start="5.5" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<img id="tv3" class="clip media" src="assets/jardim.jpg" alt="" data-start="9.5" data-duration="0.958" data-track-index="41" data-timeline-label="Green-screen background · jardim.jpg"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw3" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person3" src="assets/person.webm" muted playsinline data-start="9.5" data-duration="0.958" data-media-start="7.5" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<img id="tv4" class="clip media" src="assets/academia.jpg" alt="" data-start="10.458" data-duration="0.792" data-track-index="41" data-timeline-label="Green-screen background · academia.jpg"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw4" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person4" src="assets/person.webm" muted playsinline data-start="10.458" data-duration="0.792" data-media-start="8.458" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<img id="tv5" class="clip media" src="assets/pet.jpg" alt="" data-start="11.25" data-duration="1.35" data-track-index="41" data-timeline-label="Green-screen background · pet.jpg"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw5" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person5" src="assets/person.webm" muted playsinline data-start="11.25" data-duration="1.35" data-media-start="9.25" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<img id="tv6" class="clip media" src="assets/jardim.jpg" alt="" data-start="12.6" data-duration="1.65" data-track-index="41" data-timeline-label="Green-screen background · jardim.jpg"/>
+<div class="pw" style="transform:translate(108.0px,384.0px) scale(0.8)"><div class="pw2" id="pw6" style="filter:drop-shadow(6.2px 0.0px 0 #ffffff) drop-shadow(-6.2px 0.0px 0 #ffffff) drop-shadow(0.0px 6.2px 0 #ffffff) drop-shadow(0.0px -6.2px 0 #ffffff) drop-shadow(4.4px 4.4px 0 #ffffff) drop-shadow(-4.4px 4.4px 0 #ffffff) drop-shadow(4.4px -4.4px 0 #ffffff) drop-shadow(-4.4px -4.4px 0 #ffffff) drop-shadow(0 18px 22px rgba(0,0,0,.45))"><video id="person6" src="assets/person.webm" muted playsinline data-start="12.6" data-duration="1.65" data-media-start="10.6" data-track-index="40" data-timeline-label="Person cutout · green screen"></video></div></div>
+<div id="track-a_preco" class="track" data-composition-id="piece-a_preco" data-composition-src="compositions/a_preco.html" data-start="14.0" data-duration="1.0" data-track-index="10" data-timeline-label="Counter · 255000" data-width="1080" data-height="1920"></div>
+<div class="cap caption-cue clip" id="cap0" data-start="0.0" data-duration="0.54" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · BRASIL" style="top:1274px;font-size:60px">BRASIL</div>
+<div class="cap caption-cue clip" id="cap1" data-start="0.7" data-duration="0.14" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E EU" style="top:1274px;font-size:60px">E EU</div>
+<div class="cap caption-cue clip" id="cap2" data-start="0.84" data-duration="0.77" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · NÃO TÔ FALANDO" style="top:1274px;font-size:60px">NÃO TÔ FALANDO</div>
+<div class="cap caption-cue clip" id="cap3" data-start="1.61" data-duration="0.39" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DE QUALQUER" style="top:1274px;font-size:60px">DE QUALQUER</div>
+<div class="cap caption-cue clip" id="cap4" data-start="2.43" data-duration="0.51" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · APARTAMENTO É" style="top:1400px;font-size:60px">APARTAMENTO É</div>
+<div class="cap caption-cue clip" id="cap5" data-start="2.94" data-duration="0.76" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · O CIDADE" style="top:1400px;font-size:60px">O CIDADE</div>
+<div class="cap caption-cue clip" id="cap6" data-start="3.7" data-duration="0.52" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VILLA-LOBOS" style="top:1400px;font-size:60px">VILLA-LOBOS</div>
+<div class="cap caption-cue clip" id="cap7" data-start="4.22" data-duration="0.68" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO LADO" style="top:1400px;font-size:60px">DO LADO</div>
+<div class="cap caption-cue clip" id="cap8" data-start="4.91" data-duration="0.51" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO PARQUE" style="top:1400px;font-size:60px">DO PARQUE</div>
+<div class="cap caption-cue clip" id="cap9" data-start="5.42" data-duration="0.85" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VILLA-LOBOS E" style="top:1400px;font-size:60px">VILLA-LOBOS E</div>
+<div class="cap caption-cue clip" id="cap10" data-start="6.27" data-duration="0.77" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DO METRÔ LINHA" style="top:1400px;font-size:60px">DO METRÔ LINHA</div>
+<div class="cap caption-cue clip" id="cap11" data-start="7.04" data-duration="0.46" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · 9 OBRIGADO" style="top:1400px;font-size:60px">9 OBRIGADO</div>
+<div class="cap caption-cue clip" id="cap12" data-start="7.78" data-duration="0.475" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ESTÚDIO" style="top:1400px;font-size:60px">ESTÚDIO</div>
+<div class="cap caption-cue clip" id="cap13" data-start="8.43" data-duration="0.3" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DOIS" style="top:1400px;font-size:60px">DOIS</div>
+<div class="cap caption-cue clip" id="cap14" data-start="8.73" data-duration="0.77" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · DORMITÓRIOS" style="top:1400px;font-size:60px">DORMITÓRIOS</div>
+<div class="cap caption-cue clip" id="cap15" data-start="9.56" data-duration="0.875" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · COM PISCINA" style="top:1400px;font-size:60px">COM PISCINA</div>
+<div class="cap caption-cue clip" id="cap16" data-start="10.51" data-duration="0.645" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · ACADEMIA" style="top:1400px;font-size:60px">ACADEMIA</div>
+<div class="cap caption-cue clip" id="cap17" data-start="11.31" data-duration="1.005" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · PET CARE E" style="top:1400px;font-size:60px">PET CARE E</div>
+<div class="cap caption-cue clip" id="cap18" data-start="12.43" data-duration="0.17" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · CHURRASQUEIRA" style="top:1400px;font-size:60px">CHURRASQUEIRA</div>
+<div class="cap caption-cue clip" id="cap19" data-start="13.72" data-duration="0.36" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · E VOCÊ NÃO" style="top:1400px;font-size:60px">E VOCÊ NÃO</div>
+<div class="cap caption-cue clip" id="cap20" data-start="14.08" data-duration="0.17" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · VAI ACREDITAR" style="top:1400px;font-size:60px">VAI ACREDITAR</div>
+<div class="cap caption-cue clip" id="cap21" data-start="14.81" data-duration="0.19" data-track-index="1" data-track-kind="captions" data-timeline-label="Captions · A" style="top:1274px;font-size:60px">A</div>
+</div>
+</div>
+<audio id="voice" src="assets/cut.mp4" data-start="0" data-duration="15.0" data-media-start="18.0" data-track-index="80" data-timeline-label="Voice"></audio>
+
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#frame",{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1},{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1,"duration":0.04,"ease":"none"},0);
+tl.fromTo(".camera",{"x":-43.2,"y":0.0,"scale":1.08},{"x":-43.2,"y":0.0,"scale":1.08,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#border",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},2.0);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},2.0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},7.5);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},7.5);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},9.5);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},9.5);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},10.458);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},10.458);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},11.25);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},11.25);
+tl.fromTo("#bg",{"opacity":0},{"opacity":1,"duration":0.3,"immediateRender":false},12.6);
+tl.to("#frame",{"opacity":0,"duration":0.25,"immediateRender":false},12.6);
+tl.set("#frame",{"clipPath":"inset(0px 0px 0px 0px round 0px)"},14.25);
+tl.set(".camera",{"x":-43.2,"y":0.0,"scale":1.08},14.25);
+tl.fromTo("#frame",{"opacity":0},{"opacity":1,"duration":0.2,"immediateRender":false},14.25);
+tl.to("#bg",{"opacity":0,"duration":0.3,"immediateRender":false},14.45);
+tl.set(".camera",{"x":-43.2,"y":0.0,"scale":1.08},0.667);
+tl.set(".camera",{"x":0,"y":0,"scale":1},2.833);
+tl.set(".camera",{"x":0,"y":0,"scale":1},4.167);
+tl.set(".camera",{"x":0,"y":0,"scale":1},8.292);
+tl.set(".camera",{"x":0,"y":0,"scale":1},11.958);
+tl.set(".camera",{"x":0,"y":0,"scale":1},13.667);
+tl.set(".camera",{"x":-43.2,"y":0.0,"scale":1.08},14.75);
+tl.fromTo("#pw1",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},2.0);
+tl.fromTo("#pw2",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},7.5);
+tl.fromTo("#pw3",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},9.5);
+tl.fromTo("#pw4",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},10.458);
+tl.fromTo("#pw5",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},11.25);
+tl.fromTo("#pw6",{"opacity":0,"y":40},{"opacity":1,"y":0,"duration":0.3,"ease":"power3.out","immediateRender":false},12.6);
+tl.fromTo("#cap0",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.0);
+tl.set("#cap0",{"opacity":0},0.54);
+tl.fromTo("#cap1",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.7);
+tl.set("#cap1",{"opacity":0},0.84);
+tl.fromTo("#cap2",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},0.84);
+tl.set("#cap2",{"opacity":0},1.61);
+tl.fromTo("#cap3",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},1.61);
+tl.set("#cap3",{"opacity":0},2.0);
+tl.fromTo("#cap4",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},2.43);
+tl.set("#cap4",{"opacity":0},2.94);
+tl.fromTo("#cap5",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},2.94);
+tl.set("#cap5",{"opacity":0},3.7);
+tl.fromTo("#cap6",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},3.7);
+tl.set("#cap6",{"opacity":0},4.22);
+tl.fromTo("#cap7",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},4.22);
+tl.set("#cap7",{"opacity":0},4.9);
+tl.fromTo("#cap8",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},4.91);
+tl.set("#cap8",{"opacity":0},5.42);
+tl.fromTo("#cap9",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},5.42);
+tl.set("#cap9",{"opacity":0},6.27);
+tl.fromTo("#cap10",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},6.27);
+tl.set("#cap10",{"opacity":0},7.04);
+tl.fromTo("#cap11",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},7.04);
+tl.set("#cap11",{"opacity":0},7.5);
+tl.fromTo("#cap12",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},7.78);
+tl.set("#cap12",{"opacity":0},8.255);
+tl.fromTo("#cap13",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.43);
+tl.set("#cap13",{"opacity":0},8.73);
+tl.fromTo("#cap14",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},8.73);
+tl.set("#cap14",{"opacity":0},9.5);
+tl.fromTo("#cap15",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},9.56);
+tl.set("#cap15",{"opacity":0},10.435);
+tl.fromTo("#cap16",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},10.51);
+tl.set("#cap16",{"opacity":0},11.155);
+tl.fromTo("#cap17",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},11.31);
+tl.set("#cap17",{"opacity":0},12.315);
+tl.fromTo("#cap18",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},12.43);
+tl.set("#cap18",{"opacity":0},12.6);
+tl.fromTo("#cap19",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},13.72);
+tl.set("#cap19",{"opacity":0},14.08);
+tl.fromTo("#cap20",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},14.08);
+tl.set("#cap20",{"opacity":0},14.25);
+tl.fromTo("#cap21",{"opacity":0,"y":14},{"opacity":1,"y":0,"duration":0.12,"immediateRender":false},14.81);
+tl.set("#cap21",{"opacity":0},15.0);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

@@ -1,0 +1,963 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/v2/audio.wav",
+  "source_sig": "1521774:1794867670542866735",
+  "source_sha256": "5f248aae85ea2571df88aec3e091e64349f95db408956858fba6cbdd09409e4c",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 47.553,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Matheus,",
+      "start": 0.409,
+      "end": 0.56,
+      "prob": 0.666
+    },
+    {
+      "text": "eu",
+      "start": 0.68,
+      "end": 0.68,
+      "prob": 1.0
+    },
+    {
+      "text": "ganho",
+      "start": 0.68,
+      "end": 0.92,
+      "prob": 0.991
+    },
+    {
+      "text": "R$4.700,",
+      "start": 0.92,
+      "end": 1.92,
+      "prob": 0.758
+    },
+    {
+      "text": "eu",
+      "start": 1.94,
+      "end": 2.46,
+      "prob": 0.311
+    },
+    {
+      "text": "consigo",
+      "start": 2.46,
+      "end": 2.8,
+      "prob": 0.999
+    },
+    {
+      "text": "comprar",
+      "start": 2.8,
+      "end": 3.12,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 3.12,
+      "end": 3.2,
+      "prob": 0.875
+    },
+    {
+      "text": "apartamento",
+      "start": 3.2,
+      "end": 3.7,
+      "prob": 1.0
+    },
+    {
+      "text": "sem",
+      "start": 3.7,
+      "end": 3.96,
+      "prob": 0.581
+    },
+    {
+      "text": "do",
+      "start": 3.96,
+      "end": 4.04,
+      "prob": 0.739
+    },
+    {
+      "text": "CLT?",
+      "start": 4.04,
+      "end": 4.48,
+      "prob": 0.999
+    },
+    {
+      "text": "Consegue",
+      "start": 4.914,
+      "end": 5.42,
+      "prob": 0.997
+    },
+    {
+      "text": "sim,",
+      "start": 5.42,
+      "end": 5.68,
+      "prob": 0.999
+    },
+    {
+      "text": "meu",
+      "start": 5.68,
+      "end": 5.84,
+      "prob": 1.0
+    },
+    {
+      "text": "amigo.",
+      "start": 5.84,
+      "end": 6.14,
+      "prob": 1.0
+    },
+    {
+      "text": "vamos",
+      "start": 6.6,
+      "end": 6.7,
+      "prob": 0.194
+    },
+    {
+      "text": "lá,",
+      "start": 6.7,
+      "end": 6.88,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 7.2,
+      "end": 7.44,
+      "prob": 1.0
+    },
+    {
+      "text": "só",
+      "start": 7.44,
+      "end": 7.6,
+      "prob": 1.0
+    },
+    {
+      "text": "precisa",
+      "start": 7.6,
+      "end": 8.04,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 8.04,
+      "end": 8.38,
+      "prob": 0.999
+    },
+    {
+      "text": "coragem",
+      "start": 8.38,
+      "end": 9.22,
+      "prob": 0.999
+    },
+    {
+      "text": "então,",
+      "start": 9.22,
+      "end": 9.66,
+      "prob": 0.154
+    },
+    {
+      "text": "R$15,00",
+      "start": 10.08,
+      "end": 10.5,
+      "prob": 0.376
+    },
+    {
+      "text": "de",
+      "start": 10.5,
+      "end": 10.58,
+      "prob": 0.99
+    },
+    {
+      "text": "entrada",
+      "start": 10.58,
+      "end": 10.78,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 10.78,
+      "end": 11.02,
+      "prob": 0.909
+    },
+    {
+      "text": "consegue",
+      "start": 11.02,
+      "end": 11.34,
+      "prob": 1.0
+    },
+    {
+      "text": "tirar",
+      "start": 11.34,
+      "end": 11.56,
+      "prob": 0.997
+    },
+    {
+      "text": "o",
+      "start": 11.56,
+      "end": 11.64,
+      "prob": 0.993
+    },
+    {
+      "text": "seu",
+      "start": 11.64,
+      "end": 11.72,
+      "prob": 0.999
+    },
+    {
+      "text": "apartamento",
+      "start": 11.72,
+      "end": 12.311,
+      "prob": 1.0
+    },
+    {
+      "text": "beleza?",
+      "start": 12.677,
+      "end": 12.82,
+      "prob": 0.779
+    },
+    {
+      "text": "o",
+      "start": 13.1,
+      "end": 13.28,
+      "prob": 0.839
+    },
+    {
+      "text": "restante,",
+      "start": 13.28,
+      "end": 13.68,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 13.7,
+      "end": 13.86,
+      "prob": 1.0
+    },
+    {
+      "text": "consultora",
+      "start": 13.86,
+      "end": 14.3,
+      "prob": 0.863
+    },
+    {
+      "text": "vai",
+      "start": 14.3,
+      "end": 14.5,
+      "prob": 1.0
+    },
+    {
+      "text": "Parcelar",
+      "start": 14.983,
+      "end": 15.425,
+      "prob": 0.829
+    },
+    {
+      "text": "pra",
+      "start": 15.425,
+      "end": 15.525,
+      "prob": 0.591
+    },
+    {
+      "text": "você",
+      "start": 15.525,
+      "end": 15.825,
+      "prob": 1.0
+    },
+    {
+      "text": "aí",
+      "start": 15.825,
+      "end": 15.965,
+      "prob": 0.97
+    },
+    {
+      "text": "período",
+      "start": 15.965,
+      "end": 16.285,
+      "prob": 0.76
+    },
+    {
+      "text": "obra,",
+      "start": 16.285,
+      "end": 16.605,
+      "prob": 0.93
+    },
+    {
+      "text": "parcelas",
+      "start": 16.925,
+      "end": 17.365,
+      "prob": 0.999
+    },
+    {
+      "text": "iniciais",
+      "start": 17.365,
+      "end": 17.905,
+      "prob": 1.0
+    },
+    {
+      "text": "aí",
+      "start": 17.905,
+      "end": 18.045,
+      "prob": 0.959
+    },
+    {
+      "text": "de",
+      "start": 18.045,
+      "end": 18.165,
+      "prob": 0.999
+    },
+    {
+      "text": "300",
+      "start": 18.165,
+      "end": 18.505,
+      "prob": 0.724
+    },
+    {
+      "text": "reais",
+      "start": 18.505,
+      "end": 18.765,
+      "prob": 0.999
+    },
+    {
+      "text": "por",
+      "start": 18.765,
+      "end": 19.005,
+      "prob": 1.0
+    },
+    {
+      "text": "mês",
+      "start": 19.005,
+      "end": 19.265,
+      "prob": 1.0
+    },
+    {
+      "text": "tá?",
+      "start": 19.265,
+      "end": 19.465,
+      "prob": 0.027
+    },
+    {
+      "text": "E",
+      "start": 19.685,
+      "end": 19.885,
+      "prob": 0.997
+    },
+    {
+      "text": "parcela",
+      "start": 19.885,
+      "end": 20.285,
+      "prob": 0.982
+    },
+    {
+      "text": "morando",
+      "start": 20.285,
+      "end": 20.845,
+      "prob": 0.545
+    },
+    {
+      "text": "de",
+      "start": 20.845,
+      "end": 21.045,
+      "prob": 0.996
+    },
+    {
+      "text": "apenas",
+      "start": 21.045,
+      "end": 21.485,
+      "prob": 1.0
+    },
+    {
+      "text": "1.200",
+      "start": 21.485,
+      "end": 22.525,
+      "prob": 0.887
+    },
+    {
+      "text": "reais.",
+      "start": 22.525,
+      "end": 23.065,
+      "prob": 1.0
+    },
+    {
+      "text": "É",
+      "start": 23.456,
+      "end": 23.505,
+      "prob": 0.999
+    },
+    {
+      "text": "isso",
+      "start": 23.505,
+      "end": 23.705,
+      "prob": 1.0
+    },
+    {
+      "text": "mesmo",
+      "start": 23.705,
+      "end": 24.085,
+      "prob": 1.0
+    },
+    {
+      "text": "tá?",
+      "start": 24.085,
+      "end": 24.13,
+      "prob": 0.655
+    },
+    {
+      "text": "Matheus",
+      "start": 24.645,
+      "end": 25.005,
+      "prob": 0.942
+    },
+    {
+      "text": "eu",
+      "start": 25.005,
+      "end": 25.105,
+      "prob": 0.9
+    },
+    {
+      "text": "posso",
+      "start": 25.105,
+      "end": 25.305,
+      "prob": 1.0
+    },
+    {
+      "text": "colocar",
+      "start": 25.305,
+      "end": 25.605,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 25.605,
+      "end": 25.725,
+      "prob": 0.997
+    },
+    {
+      "text": "meu",
+      "start": 25.725,
+      "end": 25.805,
+      "prob": 1.0
+    },
+    {
+      "text": "filho",
+      "start": 25.805,
+      "end": 26.165,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 26.165,
+      "end": 26.665,
+      "prob": 0.996
+    },
+    {
+      "text": "complemento",
+      "start": 26.665,
+      "end": 27.225,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 27.225,
+      "end": 27.345,
+      "prob": 1.0
+    },
+    {
+      "text": "renda?",
+      "start": 27.345,
+      "end": 27.725,
+      "prob": 1.0
+    },
+    {
+      "text": "A",
+      "start": 27.725,
+      "end": 28.025,
+      "prob": 0.704
+    },
+    {
+      "text": "minha",
+      "start": 28.025,
+      "end": 28.145,
+      "prob": 0.999
+    },
+    {
+      "text": "avó,",
+      "start": 28.145,
+      "end": 28.485,
+      "prob": 0.984
+    },
+    {
+      "text": "o",
+      "start": 28.565,
+      "end": 28.645,
+      "prob": 0.999
+    },
+    {
+      "text": "meu",
+      "start": 28.645,
+      "end": 28.745,
+      "prob": 1.0
+    },
+    {
+      "text": "cachorro,",
+      "start": 28.745,
+      "end": 29.265,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 29.345,
+      "end": 29.405,
+      "prob": 0.998
+    },
+    {
+      "text": "meu",
+      "start": 29.405,
+      "end": 29.525,
+      "prob": 1.0
+    },
+    {
+      "text": "gato",
+      "start": 29.525,
+      "end": 29.905,
+      "prob": 0.999
+    },
+    {
+      "text": "Também",
+      "start": 29.905,
+      "end": 30.265,
+      "prob": 0.724
+    },
+    {
+      "text": "consegue,",
+      "start": 30.265,
+      "end": 30.845,
+      "prob": 0.965
+    },
+    {
+      "text": "tá",
+      "start": 31.145,
+      "end": 31.205,
+      "prob": 0.997
+    },
+    {
+      "text": "bom?",
+      "start": 31.205,
+      "end": 31.365,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 31.585,
+      "end": 31.745,
+      "prob": 0.999
+    },
+    {
+      "text": "você",
+      "start": 31.745,
+      "end": 31.965,
+      "prob": 0.986
+    },
+    {
+      "text": "consegue",
+      "start": 31.965,
+      "end": 32.265,
+      "prob": 1.0
+    },
+    {
+      "text": "colocar",
+      "start": 32.265,
+      "end": 32.425,
+      "prob": 0.908
+    },
+    {
+      "text": "até",
+      "start": 32.425,
+      "end": 32.585,
+      "prob": 0.999
+    },
+    {
+      "text": "3",
+      "start": 32.585,
+      "end": 32.845,
+      "prob": 0.668
+    },
+    {
+      "text": "pessoas,",
+      "start": 32.845,
+      "end": 33.365,
+      "prob": 0.999
+    },
+    {
+      "text": "tá?",
+      "start": 33.445,
+      "end": 33.585,
+      "prob": 1.0
+    },
+    {
+      "text": "Pra",
+      "start": 33.945,
+      "end": 34.005,
+      "prob": 0.862
+    },
+    {
+      "text": "conseguir",
+      "start": 34.005,
+      "end": 34.405,
+      "prob": 1.0
+    },
+    {
+      "text": "compor",
+      "start": 34.405,
+      "end": 34.785,
+      "prob": 0.996
+    },
+    {
+      "text": "renda",
+      "start": 34.785,
+      "end": 35.045,
+      "prob": 0.998
+    },
+    {
+      "text": "com",
+      "start": 35.045,
+      "end": 35.185,
+      "prob": 0.998
+    },
+    {
+      "text": "você",
+      "start": 35.185,
+      "end": 35.505,
+      "prob": 1.0
+    },
+    {
+      "text": "Se",
+      "start": 35.505,
+      "end": 35.905,
+      "prob": 0.996
+    },
+    {
+      "text": "você",
+      "start": 35.905,
+      "end": 36.085,
+      "prob": 1.0
+    },
+    {
+      "text": "ganhar",
+      "start": 36.085,
+      "end": 36.325,
+      "prob": 0.949
+    },
+    {
+      "text": "2,",
+      "start": 36.325,
+      "end": 36.545,
+      "prob": 0.977
+    },
+    {
+      "text": "junta",
+      "start": 36.805,
+      "end": 36.945,
+      "prob": 0.991
+    },
+    {
+      "text": "com",
+      "start": 36.945,
+      "end": 37.085,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 37.085,
+      "end": 37.265,
+      "prob": 1.0
+    },
+    {
+      "text": "2",
+      "start": 37.265,
+      "end": 37.465,
+      "prob": 0.999
+    },
+    {
+      "text": "Consegue",
+      "start": 37.876,
+      "end": 38.165,
+      "prob": 0.995
+    },
+    {
+      "text": "um",
+      "start": 38.165,
+      "end": 38.245,
+      "prob": 1.0
+    },
+    {
+      "text": "apartamento",
+      "start": 38.245,
+      "end": 38.745,
+      "prob": 1.0
+    },
+    {
+      "text": "aí",
+      "start": 38.745,
+      "end": 38.885,
+      "prob": 0.903
+    },
+    {
+      "text": "top",
+      "start": 38.885,
+      "end": 39.225,
+      "prob": 0.946
+    },
+    {
+      "text": "de",
+      "start": 39.225,
+      "end": 39.465,
+      "prob": 0.533
+    },
+    {
+      "text": "5",
+      "start": 39.465,
+      "end": 39.705,
+      "prob": 0.999
+    },
+    {
+      "text": "cômodos",
+      "start": 39.705,
+      "end": 40.252,
+      "prob": 0.996
+    },
+    {
+      "text": "Com",
+      "start": 40.555,
+      "end": 40.605,
+      "prob": 0.997
+    },
+    {
+      "text": "vaga",
+      "start": 40.605,
+      "end": 40.985,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 40.985,
+      "end": 41.145,
+      "prob": 1.0
+    },
+    {
+      "text": "garagem",
+      "start": 41.145,
+      "end": 41.645,
+      "prob": 1.0
+    },
+    {
+      "text": "também",
+      "start": 41.645,
+      "end": 41.965,
+      "prob": 0.978
+    },
+    {
+      "text": "Duas",
+      "start": 42.53,
+      "end": 42.815,
+      "prob": 0.863
+    },
+    {
+      "text": "piscinas",
+      "start": 42.815,
+      "end": 43.355,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 43.355,
+      "end": 43.555,
+      "prob": 0.953
+    },
+    {
+      "text": "ainda",
+      "start": 43.555,
+      "end": 43.795,
+      "prob": 0.999
+    },
+    {
+      "text": "quadras",
+      "start": 43.795,
+      "end": 44.135,
+      "prob": 0.847
+    },
+    {
+      "text": "de",
+      "start": 44.135,
+      "end": 44.255,
+      "prob": 0.997
+    },
+    {
+      "text": "beach",
+      "start": 44.255,
+      "end": 44.435,
+      "prob": 0.561
+    },
+    {
+      "text": "tênis.",
+      "start": 44.435,
+      "end": 44.815,
+      "prob": 0.748
+    },
+    {
+      "text": "Vai",
+      "start": 45.383,
+      "end": 45.455,
+      "prob": 0.677
+    },
+    {
+      "text": "perder",
+      "start": 45.455,
+      "end": 45.715,
+      "prob": 1.0
+    },
+    {
+      "text": "tempo?",
+      "start": 45.715,
+      "end": 46.015,
+      "prob": 1.0
+    },
+    {
+      "text": "Não",
+      "start": 46.155,
+      "end": 46.315,
+      "prob": 0.995
+    },
+    {
+      "text": "vai,",
+      "start": 46.315,
+      "end": 46.555,
+      "prob": 1.0
+    },
+    {
+      "text": "né?",
+      "start": 46.595,
+      "end": 46.675,
+      "prob": 0.99
+    },
+    {
+      "text": "Então",
+      "start": 46.935,
+      "end": 47.055,
+      "prob": 0.999
+    },
+    {
+      "text": "me",
+      "start": 47.055,
+      "end": 47.215,
+      "prob": 0.99
+    },
+    {
+      "text": "chama",
+      "start": 47.215,
+      "end": 47.435,
+      "prob": 0.998
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.409,
+      "end": 6.14,
+      "text": "Matheus, eu ganho R$4.700, eu consigo comprar um apartamento sem do CLT? Consegue sim, meu amigo."
+    },
+    {
+      "start": 6.6,
+      "end": 9.22,
+      "text": "vamos lá, você só precisa ter coragem"
+    },
+    {
+      "start": 9.22,
+      "end": 10.78,
+      "text": "então, R$15,00 de entrada"
+    },
+    {
+      "start": 10.78,
+      "end": 12.311,
+      "text": "você consegue tirar o seu apartamento"
+    },
+    {
+      "start": 12.677,
+      "end": 14.5,
+      "text": "beleza? o restante, a consultora vai"
+    },
+    {
+      "start": 14.983,
+      "end": 27.725,
+      "text": "Parcelar pra você aí período obra, parcelas iniciais aí de 300 reais por mês tá? E parcela morando de apenas 1.200 reais. É isso mesmo tá? Matheus eu posso colocar o meu filho como complemento de renda?"
+    },
+    {
+      "start": 27.725,
+      "end": 29.905,
+      "text": "A minha avó, o meu cachorro, o meu gato"
+    },
+    {
+      "start": 29.905,
+      "end": 31.365,
+      "text": "Também consegue, tá bom?"
+    },
+    {
+      "start": 31.585,
+      "end": 33.585,
+      "text": "Então você consegue colocar até 3 pessoas, tá?"
+    },
+    {
+      "start": 33.945,
+      "end": 35.505,
+      "text": "Pra conseguir compor renda com você"
+    },
+    {
+      "start": 35.505,
+      "end": 37.465,
+      "text": "Se você ganhar 2, junta com mais 2"
+    },
+    {
+      "start": 37.876,
+      "end": 40.252,
+      "text": "Consegue um apartamento aí top de 5 cômodos"
+    },
+    {
+      "start": 40.555,
+      "end": 41.965,
+      "text": "Com vaga de garagem também"
+    },
+    {
+      "start": 42.53,
+      "end": 44.815,
+      "text": "Duas piscinas e ainda quadras de beach tênis."
+    },
+    {
+      "start": 45.383,
+      "end": 46.675,
+      "text": "Vai perder tempo? Não vai, né?"
+    },
+    {
+      "start": 46.935,
+      "end": 47.435,
+      "text": "Então me chama"
+    }
+  ],
+  "prompt": "",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -17.3
+    ],
+    "noise_db": -22.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 16
+  },
+  "timing": {
+    "audio_s": 0.45,
+    "whisper_s": 187.43,
+    "total_s": 187.89
+  },
+  "voice_seconds": 42.7
+}

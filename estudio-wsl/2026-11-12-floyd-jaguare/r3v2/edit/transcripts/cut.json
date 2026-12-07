@@ -1,0 +1,352 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r3v2/edit/fala.mp4",
+  "source_sig": "19681399:1794523093842507578",
+  "source_sha256": "515f37f5f74972cd486c1abe2692d6a0c7e491759f88f25d4130b729c95876e8",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "fala",
+  "duration": 17.633,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Uma",
+      "start": 0.0,
+      "end": 0.1,
+      "prob": 0.781
+    },
+    {
+      "text": "ótima",
+      "start": 0.1,
+      "end": 0.4,
+      "prob": 0.999
+    },
+    {
+      "text": "opção",
+      "start": 0.4,
+      "end": 0.7,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 0.7,
+      "end": 0.84,
+      "prob": 1.0
+    },
+    {
+      "text": "investimento",
+      "start": 0.84,
+      "end": 1.44,
+      "prob": 1.0
+    },
+    {
+      "text": "pra",
+      "start": 1.44,
+      "end": 1.62,
+      "prob": 0.3
+    },
+    {
+      "text": "você",
+      "start": 1.62,
+      "end": 2.02,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 2.02,
+      "end": 2.3,
+      "prob": 0.96
+    },
+    {
+      "text": "procura",
+      "start": 2.3,
+      "end": 2.96,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 2.96,
+      "end": 3.2,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 3.2,
+      "end": 3.36,
+      "prob": 1.0
+    },
+    {
+      "text": "rentabilidade",
+      "start": 3.36,
+      "end": 4.02,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 4.02,
+      "end": 4.22,
+      "prob": 1.0
+    },
+    {
+      "text": "imóveis",
+      "start": 4.22,
+      "end": 4.619,
+      "prob": 1.0
+    },
+    {
+      "text": "Próximo",
+      "start": 4.881,
+      "end": 5.34,
+      "prob": 0.75
+    },
+    {
+      "text": "aqui",
+      "start": 5.34,
+      "end": 5.46,
+      "prob": 0.987
+    },
+    {
+      "text": "ao",
+      "start": 5.46,
+      "end": 5.6,
+      "prob": 0.762
+    },
+    {
+      "text": "Parque",
+      "start": 5.6,
+      "end": 5.88,
+      "prob": 0.954
+    },
+    {
+      "text": "Villa-Lobos,",
+      "start": 5.88,
+      "end": 6.5,
+      "prob": 0.047
+    },
+    {
+      "text": "Marginal",
+      "start": 6.58,
+      "end": 7.0,
+      "prob": 0.994
+    },
+    {
+      "text": "Pinheiros,",
+      "start": 7.0,
+      "end": 7.42,
+      "prob": 0.454
+    },
+    {
+      "text": "Estação",
+      "start": 7.56,
+      "end": 7.86,
+      "prob": 0.966
+    },
+    {
+      "text": "Villa-Lobos",
+      "start": 7.86,
+      "end": 8.54,
+      "prob": 0.963
+    },
+    {
+      "text": "Tendo",
+      "start": 8.54,
+      "end": 8.82,
+      "prob": 0.95
+    },
+    {
+      "text": "fácil",
+      "start": 8.82,
+      "end": 9.24,
+      "prob": 0.996
+    },
+    {
+      "text": "acesso",
+      "start": 9.24,
+      "end": 9.64,
+      "prob": 1.0
+    },
+    {
+      "text": "tanto",
+      "start": 9.64,
+      "end": 9.96,
+      "prob": 0.947
+    },
+    {
+      "text": "sentido",
+      "start": 9.96,
+      "end": 10.66,
+      "prob": 0.67
+    },
+    {
+      "text": "norte",
+      "start": 10.66,
+      "end": 11.24,
+      "prob": 0.961
+    },
+    {
+      "text": "quanto",
+      "start": 11.24,
+      "end": 11.54,
+      "prob": 0.959
+    },
+    {
+      "text": "sentido",
+      "start": 11.54,
+      "end": 12.04,
+      "prob": 0.981
+    },
+    {
+      "text": "sul",
+      "start": 12.04,
+      "end": 12.38,
+      "prob": 0.998
+    },
+    {
+      "text": "São",
+      "start": 12.38,
+      "end": 12.72,
+      "prob": 0.996
+    },
+    {
+      "text": "apartamentos",
+      "start": 12.72,
+      "end": 13.4,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 13.4,
+      "end": 13.56,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 13.56,
+      "end": 13.64,
+      "prob": 1.0
+    },
+    {
+      "text": "consigo",
+      "start": 13.64,
+      "end": 13.96,
+      "prob": 1.0
+    },
+    {
+      "text": "formalizar",
+      "start": 13.96,
+      "end": 14.5,
+      "prob": 0.982
+    },
+    {
+      "text": "uma",
+      "start": 14.5,
+      "end": 14.64,
+      "prob": 0.998
+    },
+    {
+      "text": "proposta",
+      "start": 14.64,
+      "end": 15.14,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 15.14,
+      "end": 15.3,
+      "prob": 0.988
+    },
+    {
+      "text": "R$",
+      "start": 15.3,
+      "end": 15.52,
+      "prob": 0.772
+    },
+    {
+      "text": "800",
+      "start": 15.52,
+      "end": 15.86,
+      "prob": 0.664
+    },
+    {
+      "text": "de",
+      "start": 15.86,
+      "end": 16.32,
+      "prob": 0.789
+    },
+    {
+      "text": "entrada",
+      "start": 16.32,
+      "end": 16.7,
+      "prob": 0.999
+    },
+    {
+      "text": "Vem",
+      "start": 16.7,
+      "end": 16.94,
+      "prob": 0.991
+    },
+    {
+      "text": "falar",
+      "start": 16.94,
+      "end": 17.18,
+      "prob": 0.997
+    },
+    {
+      "text": "comigo",
+      "start": 17.18,
+      "end": 17.42,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.619,
+      "text": "Uma ótima opção de investimento pra você que procura ter uma rentabilidade com imóveis"
+    },
+    {
+      "start": 4.881,
+      "end": 8.54,
+      "text": "Próximo aqui ao Parque Villa-Lobos, Marginal Pinheiros, Estação Villa-Lobos"
+    },
+    {
+      "start": 8.54,
+      "end": 12.38,
+      "text": "Tendo fácil acesso tanto sentido norte quanto sentido sul"
+    },
+    {
+      "start": 12.38,
+      "end": 16.7,
+      "text": "São apartamentos que eu consigo formalizar uma proposta com R$ 800 de entrada"
+    },
+    {
+      "start": 16.7,
+      "end": 17.42,
+      "text": "Vem falar comigo"
+    }
+  ],
+  "prompt": " Villa-Lobos, Marginal Pinheiros, Jaguaré, R$ 800, formalizar, investimento, rentabilidade",
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.8,
+      -20.9
+    ],
+    "mix_db": -20.0,
+    "used": "mix",
+    "noise_db": -23.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 2
+  },
+  "timing": {
+    "audio_s": 0.59,
+    "whisper_s": 47.81,
+    "total_s": 48.4
+  },
+  "voice_seconds": 17.36
+}

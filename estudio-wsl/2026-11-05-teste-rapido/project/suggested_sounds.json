@@ -1,0 +1,74 @@
+{
+ "window": [
+  0.0,
+  23.6
+ ],
+ "sounds": [
+  {
+   "type": "pop",
+   "at": 0.15,
+   "db": -18,
+   "piece": "c1"
+  },
+  {
+   "type": "tick",
+   "at": 1.7,
+   "db": -18,
+   "piece": "c2"
+  },
+  {
+   "type": "impact",
+   "at": 2.5,
+   "db": -12,
+   "piece": "c2"
+  },
+  {
+   "type": "pop",
+   "at": 2.75,
+   "db": -18,
+   "piece": "c3"
+  },
+  {
+   "type": "pop",
+   "at": 5.35,
+   "db": -18,
+   "piece": "c4"
+  },
+  {
+   "type": "tick",
+   "at": 7.53,
+   "db": -18,
+   "piece": "c4-0"
+  },
+  {
+   "type": "tick",
+   "at": 9.73,
+   "db": -18,
+   "piece": "c4-1"
+  },
+  {
+   "type": "tick",
+   "at": 12.33,
+   "db": -18,
+   "piece": "c4-2"
+  },
+  {
+   "type": "tick",
+   "at": 18.8,
+   "db": -18,
+   "piece": "c5"
+  },
+  {
+   "type": "impact",
+   "at": 19.8,
+   "db": -12,
+   "piece": "c5"
+  },
+  {
+   "type": "pop",
+   "at": 21.25,
+   "db": -18,
+   "piece": "c6"
+  }
+ ]
+}

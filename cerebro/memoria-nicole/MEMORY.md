@@ -1,0 +1,26 @@
+# Memória — Nicole (editora de vídeo)
+
+- **Ofício → skill `editonny-oficio`** (`.claude/skills/`): trilho sem falha, carregar antes de editar.
+- [Borra-rosto (DESLIGADO)](face-blur-pipeline.md) — sem blur desde 05/11; pipeline guardado só se o Felipe religar
+- [Rodar no WSL](wsl-rodar-scripts.md) — sempre via arquivo .sh (inline embaralha)
+- [Posicionamento social media dos corretores](posicionamento-social-media-corretores.md) — vender edição p/ corretor, ataque privado "refiz seu vídeo", voz do corretor, sem avisos na tela
+- [Vocabulário do Felipe](vocabulario-felipe.md) — "card" = qualquer animação; glossário card/letreiro/carimbo/etiqueta
+- [SFX no padrão](sfx-proximo-upgrade.md) — whoosh/pop/tique/ding/moeda já são padrão (quadro de decisões), 1 por efeito
+- [FX nível V2 é padrão](fx-nivel-v2-padrao.md) — sempre cena custom HyperFrames, nunca só cards nativos
+- [Pedido de gravação ao corretor v1](pedido-gravacao-corretor.md) — folha A4 + animação, 3 etapas fixas; só executar e sugerir, nunca mudar sem ok
+- [Story do corretor (fechado)](bolha-story-teste.md) — formato D fechado 11/11; fonte única modelos/modelo-video-corretor.md
+- [Nunca voz IA com rosto parado](nunca-voz-ia-com-rosto-parado.md) — Reel 3 Floyd reprovado; G3 simula o público antes do checklist; "ouvir" = Whisper + silencedetect
+- [Reciclar material à vontade](reciclar-material-a-vontade.md) — repetir gancho/CTA/cortes/fotos entre peças é ok; decorado (o produto) em todo anúncio
+- [Kit Lançamento tem dono](kit-lancamento-dono.md) — PDF de venda ao corretor; skill `kit-lancamento`, só a dona altera
+- [Fala do corretor manda](fala-do-corretor-manda.md) — fato só da fala dele; sem empreendimento citado = pulverizável
+- [Sem decorado: fundo da selfie](sem-decorado-usa-fundo-da-selfie.md) — meio nunca em cor lisa; checar placa/logo
+- [Entrega sempre no Drive](entrega-sempre-no-drive.md) — toda entrega final copiada pra G:\Meu Drive\IA DE EDIÇÃO\<cliente>\ (WSL não vê o G:)
+- [Modelo de estáticos v2](modelo-estaticos-v2.md) — mapa 3D + decorado + título enorme; nunca card plano
+- [Não poluir Downloads](nao-poluir-downloads.md) — opções/prévias no temp + chat; só final no Downloads/Drive
+- [Logo no fundo ok](logo-no-fundo-ok.md) — placa de construtora na parede não é problema; não apontar
+- [Manter fps do bruto](manter-fps-do-bruto.md) — nunca 60→30; crf17; regra fechada 19/11
+- [Letreiro fluido sem tremor](letreiro-fluido-sem-tremor.md) — letra sobe do desfoque; sem chacoalho; borda do recorte suavizada
+- [Série educativa "A conta que ninguém te mostra"](serie-educativa-conta-que-ninguem-mostra.md) — 26/11: 8 templates-produto, case Matheus, regras de honestidade (troca só na chave, R$800 = 1ª parcela)
+- [Felipe lê roteiro antes](felipe-le-roteiro-antes.md) — sem ok no texto, sem render; peça comercial, ressalva fica pra venda
+- [Voz IA 1,25x, peça 30–40 s](voz-ia-125x-30-40s.md) — 30/11: roteiro longo, medir TTS +25% antes do render
+- [Blender 3D no WSL](blender-3d.md) — 04/12: Blender 4.5 LTS + Cycles CUDA (GTX 1650) pra cenas 3D realistas

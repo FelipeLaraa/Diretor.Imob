@@ -1,0 +1,785 @@
+{
+ "caps": [
+  {
+   "lines": [
+    [
+     "MATHEUS"
+    ],
+    [
+     "EU",
+     "GANHO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.0,
+   "last": 0.58,
+   "show": 0,
+   "hide": 0.58
+  },
+  {
+   "lines": [
+    [
+     "R$ 4.700"
+    ],
+    [
+     "EU",
+     "CONSIGO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.58,
+   "last": 2.42,
+   "show": 0.58,
+   "hide": 2.42
+  },
+  {
+   "lines": [
+    [
+     "COMPRAR",
+     "UM"
+    ],
+    [
+     "APARTAMENTO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 2.42,
+   "last": 3.34,
+   "show": 2.42,
+   "hide": 3.34
+  },
+  {
+   "lines": [
+    [
+     "SEM",
+     "SER",
+     "CLT?"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 3.34,
+   "last": 4.1,
+   "show": 3.34,
+   "hide": 4.16
+  },
+  {
+   "lines": [
+    [
+     "CONSEGUE"
+    ],
+    [
+     "SIM",
+     "MEU"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 4.36,
+   "last": 5.28,
+   "show": 4.16,
+   "hide": 5.28
+  },
+  {
+   "lines": [
+    [
+     "AMIGO",
+     "VOCÊ",
+     "SÓ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 5.28,
+   "last": 6.06,
+   "show": 5.28,
+   "hide": 6.06
+  },
+  {
+   "lines": [
+    [
+     "PRECISA"
+    ],
+    [
+     "TER",
+     "CORAGEM"
+    ]
+   ],
+   "key": [
+    1,
+    1
+   ],
+   "first": 6.06,
+   "last": 7.52,
+   "show": 6.06,
+   "hide": 7.52
+  },
+  {
+   "lines": [
+    [
+     "APROVEITA",
+     "ESSA"
+    ],
+    [
+     "OPORTUNIDADE"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 7.68,
+   "last": 8.92,
+   "show": 7.52,
+   "hide": 8.92
+  },
+  {
+   "lines": [
+    [
+     "ENTRADINHA"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 9.04,
+   "last": 10.1,
+   "show": 8.92,
+   "hide": 10.1
+  },
+  {
+   "lines": [
+    [
+     "R$ 500",
+     "O"
+    ],
+    [
+     "RESTANTE"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 10.1,
+   "last": 11.8,
+   "show": 10.1,
+   "hide": 11.8
+  },
+  {
+   "lines": [
+    [
+     "A",
+     "CONSTRUTORA"
+    ],
+    [
+     "VAI"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 11.8,
+   "last": 12.6,
+   "show": 11.8,
+   "hide": 12.6
+  },
+  {
+   "lines": [
+    [
+     "PARCELAR"
+    ],
+    [
+     "PRA",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 12.6,
+   "last": 13.64,
+   "show": 12.6,
+   "hide": 13.64
+  },
+  {
+   "lines": [
+    [
+     "AÍ",
+     "PERÍODO"
+    ],
+    [
+     "OBRA"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 13.64,
+   "last": 14.38,
+   "show": 13.64,
+   "hide": 14.42
+  },
+  {
+   "lines": [
+    [
+     "PARCELAS"
+    ],
+    [
+     "INICIAIS",
+     "AÍ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 14.62,
+   "last": 15.7,
+   "show": 14.42,
+   "hide": 15.7
+  },
+  {
+   "lines": [
+    [
+     "DE",
+     "R$ 300",
+     "POR"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 15.7,
+   "last": 16.66,
+   "show": 15.7,
+   "hide": 16.66
+  },
+  {
+   "lines": [
+    [
+     "MÊS",
+     "TÁ?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 16.66,
+   "last": 17.14,
+   "show": 16.66,
+   "hide": 17.14
+  },
+  {
+   "lines": [
+    [
+     "E",
+     "PARCELA"
+    ],
+    [
+     "MORANDO"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 17.26,
+   "last": 18.38,
+   "show": 17.14,
+   "hide": 18.38
+  },
+  {
+   "lines": [
+    [
+     "DE",
+     "APENAS"
+    ],
+    [
+     "R$ 1.200"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 18.38,
+   "last": 20.32,
+   "show": 18.38,
+   "hide": 20.5
+  },
+  {
+   "lines": [
+    [
+     "MATHEUS"
+    ],
+    [
+     "EU",
+     "POSSO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 20.74,
+   "last": 21.4,
+   "show": 20.54,
+   "hide": 21.4
+  },
+  {
+   "lines": [
+    [
+     "COLOCAR",
+     "O",
+     "MEU"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 21.4,
+   "last": 21.92,
+   "show": 21.4,
+   "hide": 21.92
+  },
+  {
+   "lines": [
+    [
+     "FILHO",
+     "COMO"
+    ],
+    [
+     "COMPLEMENTO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 21.92,
+   "last": 23.18,
+   "show": 21.92,
+   "hide": 23.18
+  },
+  {
+   "lines": [
+    [
+     "DE",
+     "RENDA?"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 23.18,
+   "last": 23.68,
+   "show": 23.18,
+   "hide": 23.68
+  },
+  {
+   "lines": [
+    [
+     "A",
+     "MINHA",
+     "AVÓ"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 23.76,
+   "last": 24.44,
+   "show": 23.68,
+   "hide": 24.44
+  },
+  {
+   "lines": [
+    [
+     "O",
+     "MEU",
+     "CACHORRO"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 24.52,
+   "last": 25.22,
+   "show": 24.44,
+   "hide": 25.22
+  },
+  {
+   "lines": [
+    [
+     "O",
+     "MEU",
+     "GATO"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 25.28,
+   "last": 25.86,
+   "show": 25.22,
+   "hide": 25.86
+  },
+  {
+   "lines": [
+    [
+     "TAMBÉM"
+    ],
+    [
+     "CONSEGUE",
+     "ENTÃO"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 25.86,
+   "last": 26.98,
+   "show": 25.86,
+   "hide": 26.98
+  },
+  {
+   "lines": [
+    [
+     "VOCÊ",
+     "CONSEGUE"
+    ],
+    [
+     "COLOCAR"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 26.98,
+   "last": 27.66,
+   "show": 26.98,
+   "hide": 27.66
+  },
+  {
+   "lines": [
+    [
+     "ATÉ",
+     "3",
+     "PESSOAS"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 27.66,
+   "last": 28.52,
+   "show": 27.66,
+   "hide": 28.52
+  },
+  {
+   "lines": [
+    [
+     "PRA",
+     "CONSEGUIR"
+    ],
+    [
+     "COMPOR"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 28.52,
+   "last": 29.48,
+   "show": 28.52,
+   "hide": 29.48
+  },
+  {
+   "lines": [
+    [
+     "RENDA",
+     "COM",
+     "VOCÊ"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 29.48,
+   "last": 30.22,
+   "show": 29.48,
+   "hide": 30.22
+  },
+  {
+   "lines": [
+    [
+     "SE",
+     "VOCÊ",
+     "GANHAR"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 30.22,
+   "last": 31.04,
+   "show": 30.22,
+   "hide": 31.04
+  },
+  {
+   "lines": [
+    [
+     "2",
+     "JUNTA",
+     "COM"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 31.04,
+   "last": 31.78,
+   "show": 31.04,
+   "hide": 31.78
+  },
+  {
+   "lines": [
+    [
+     "MAIS",
+     "2"
+    ],
+    [
+     "CONSEGUE"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 31.78,
+   "last": 32.7,
+   "show": 31.78,
+   "hide": 32.7
+  },
+  {
+   "lines": [
+    [
+     "UM"
+    ],
+    [
+     "APARTAMENTO",
+     "AÍ"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 32.7,
+   "last": 33.42,
+   "show": 32.7,
+   "hide": 33.42
+  },
+  {
+   "lines": [
+    [
+     "TOP",
+     "DE",
+     "5"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 33.42,
+   "last": 34.24,
+   "show": 33.42,
+   "hide": 34.24
+  },
+  {
+   "lines": [
+    [
+     "CÔMODOS"
+    ],
+    [
+     "COM",
+     "VAGA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 34.24,
+   "last": 35.34,
+   "show": 34.24,
+   "hide": 35.34
+  },
+  {
+   "lines": [
+    [
+     "DE",
+     "GARAGEM",
+     "2"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 35.34,
+   "last": 36.22,
+   "show": 35.34,
+   "hide": 36.22
+  },
+  {
+   "lines": [
+    [
+     "PISCINAS"
+    ],
+    [
+     "E",
+     "AINDA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 36.22,
+   "last": 37.32,
+   "show": 36.22,
+   "hide": 37.32
+  },
+  {
+   "lines": [
+    [
+     "QUADRA"
+    ],
+    [
+     "DE",
+     "BEACH"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 37.32,
+   "last": 37.96,
+   "show": 37.32,
+   "hide": 37.96
+  },
+  {
+   "lines": [
+    [
+     "TENNIS"
+    ],
+    [
+     "VAI",
+     "PERDER"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 37.96,
+   "last": 38.78,
+   "show": 37.96,
+   "hide": 38.78
+  },
+  {
+   "lines": [
+    [
+     "TEMPO?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 38.78,
+   "last": 39.08,
+   "show": 38.78,
+   "hide": 39.08
+  },
+  {
+   "lines": [
+    [
+     "NÃO",
+     "VAI",
+     "NÉ?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 39.22,
+   "last": 39.74,
+   "show": 39.08,
+   "hide": 39.74
+  },
+  {
+   "lines": [
+    [
+     "ENTÃO",
+     "ME",
+     "CHAMA"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 39.86,
+   "last": 40.4,
+   "show": 39.74,
+   "hide": 40.58
+  }
+ ],
+ "log": [
+  "sendo CLT -> sem ser CLT",
+  "morano -> morando"
+ ]
+}

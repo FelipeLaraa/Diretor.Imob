@@ -1,0 +1,1555 @@
+{
+  "video": "/home/felipe/Downloads/editonny/2026-11-09-erros/edit/cut.mp4",
+  "transcript": "/home/felipe/Downloads/editonny/2026-11-09-erros/edit/transcripts/cut.json",
+  "thresholdDb": -38.2,
+  "words": [
+    {
+      "i": 0,
+      "text": "Se",
+      "whisper": 0.67,
+      "start": 0.7,
+      "end": 0.76,
+      "dif": 0.03,
+      "method": "pause"
+    },
+    {
+      "i": 1,
+      "text": "você",
+      "whisper": 0.76,
+      "start": 0.83,
+      "end": 1.08,
+      "dif": 0.07,
+      "method": "vale"
+    },
+    {
+      "i": 2,
+      "text": "comete",
+      "whisper": 1.08,
+      "start": 1.22,
+      "end": 1.62,
+      "dif": 0.14,
+      "method": "vale"
+    },
+    {
+      "i": 3,
+      "text": "esses",
+      "whisper": 1.62,
+      "start": 1.82,
+      "end": 1.9,
+      "dif": 0.2,
+      "method": "vale"
+    },
+    {
+      "i": 4,
+      "text": "três",
+      "whisper": 1.9,
+      "start": 2.03,
+      "end": 2.16,
+      "dif": 0.13,
+      "method": "pause"
+    },
+    {
+      "i": 5,
+      "text": "erros,",
+      "whisper": 2.16,
+      "start": 2.33,
+      "end": 2.66,
+      "dif": 0.17,
+      "method": "vale"
+    },
+    {
+      "i": 6,
+      "text": "vai",
+      "whisper": 3.02,
+      "start": 3.01,
+      "end": 3.12,
+      "dif": -0.01,
+      "method": "vale"
+    },
+    {
+      "i": 7,
+      "text": "pagar",
+      "whisper": 3.12,
+      "start": 3.23,
+      "end": 3.46,
+      "dif": 0.11,
+      "method": "pause"
+    },
+    {
+      "i": 8,
+      "text": "aluguel",
+      "whisper": 3.46,
+      "start": 3.42,
+      "end": 3.98,
+      "dif": -0.04,
+      "method": "vale"
+    },
+    {
+      "i": 9,
+      "text": "pra",
+      "whisper": 3.98,
+      "start": 4.24,
+      "end": 4.36,
+      "dif": 0.26,
+      "method": "pause"
+    },
+    {
+      "i": 10,
+      "text": "sempre.",
+      "whisper": 4.36,
+      "start": 4.66,
+      "end": 5.0,
+      "dif": 0.3,
+      "method": "pause"
+    },
+    {
+      "i": 11,
+      "text": "E",
+      "whisper": 5.28,
+      "start": 5.26,
+      "end": 5.34,
+      "dif": -0.02,
+      "method": "pause"
+    },
+    {
+      "i": 12,
+      "text": "presta",
+      "whisper": 5.34,
+      "start": 5.43,
+      "end": 5.66,
+      "dif": 0.09,
+      "method": "vale"
+    },
+    {
+      "i": 13,
+      "text": "atenção",
+      "whisper": 5.66,
+      "start": 5.76,
+      "end": 5.98,
+      "dif": 0.1,
+      "method": "vale"
+    },
+    {
+      "i": 14,
+      "text": "no",
+      "whisper": 5.98,
+      "start": 5.96,
+      "end": 6.2,
+      "dif": -0.02,
+      "method": "vale"
+    },
+    {
+      "i": 15,
+      "text": "segundo",
+      "whisper": 6.2,
+      "start": 6.3,
+      "end": 6.62,
+      "dif": 0.1,
+      "method": "vale"
+    },
+    {
+      "i": 16,
+      "text": "porque",
+      "whisper": 6.62,
+      "start": 6.81,
+      "end": 6.9,
+      "dif": 0.19,
+      "method": "vale"
+    },
+    {
+      "i": 17,
+      "text": "é",
+      "whisper": 6.9,
+      "start": 6.95,
+      "end": 7.02,
+      "dif": 0.05,
+      "method": "vale"
+    },
+    {
+      "i": 18,
+      "text": "o",
+      "whisper": 7.02,
+      "start": 7.02,
+      "end": 7.08,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 19,
+      "text": "mais",
+      "whisper": 7.08,
+      "start": 7.08,
+      "end": 7.26,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 20,
+      "text": "importante.",
+      "whisper": 7.26,
+      "start": 7.44,
+      "end": 7.78,
+      "dif": 0.18,
+      "method": "vale"
+    },
+    {
+      "i": 21,
+      "text": "Erro",
+      "whisper": 8.02,
+      "start": 8.08,
+      "end": 8.28,
+      "dif": 0.06,
+      "method": "pause"
+    },
+    {
+      "i": 22,
+      "text": "número",
+      "whisper": 8.28,
+      "start": 8.28,
+      "end": 8.44,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 23,
+      "text": "1.",
+      "whisper": 8.44,
+      "start": 8.44,
+      "end": 8.72,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 24,
+      "text": "Esperar",
+      "whisper": 9.0,
+      "start": 8.98,
+      "end": 9.56,
+      "dif": -0.02,
+      "method": "pause"
+    },
+    {
+      "i": 25,
+      "text": "juntar",
+      "whisper": 9.56,
+      "start": 9.83,
+      "end": 10.26,
+      "dif": 0.27,
+      "method": "pause"
+    },
+    {
+      "i": 26,
+      "text": "a",
+      "whisper": 10.26,
+      "start": 10.37,
+      "end": 10.5,
+      "dif": 0.11,
+      "method": "pause"
+    },
+    {
+      "i": 27,
+      "text": "entrada",
+      "whisper": 10.5,
+      "start": 10.68,
+      "end": 10.9,
+      "dif": 0.18,
+      "method": "vale"
+    },
+    {
+      "i": 28,
+      "text": "inteira",
+      "whisper": 10.9,
+      "start": 11.0,
+      "end": 11.46,
+      "dif": 0.1,
+      "method": "vale"
+    },
+    {
+      "i": 29,
+      "text": "pra",
+      "whisper": 11.46,
+      "start": 11.46,
+      "end": 11.552,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 30,
+      "text": "comprar",
+      "whisper": 11.94,
+      "start": 12.03,
+      "end": 12.26,
+      "dif": 0.09,
+      "method": "pause"
+    },
+    {
+      "i": 31,
+      "text": "o",
+      "whisper": 12.26,
+      "start": 12.2,
+      "end": 12.4,
+      "dif": -0.06,
+      "method": "pause"
+    },
+    {
+      "i": 32,
+      "text": "primeiro",
+      "whisper": 12.4,
+      "start": 12.45,
+      "end": 12.64,
+      "dif": 0.05,
+      "method": "vale"
+    },
+    {
+      "i": 33,
+      "text": "imóvel.",
+      "whisper": 12.64,
+      "start": 12.65,
+      "end": 12.997,
+      "dif": 0.01,
+      "method": "vale"
+    },
+    {
+      "i": 34,
+      "text": "Sendo",
+      "whisper": 13.306,
+      "start": 13.32,
+      "end": 13.46,
+      "dif": 0.014,
+      "method": "pause"
+    },
+    {
+      "i": 35,
+      "text": "que",
+      "whisper": 13.46,
+      "start": 13.58,
+      "end": 13.6,
+      "dif": 0.12,
+      "method": "vale"
+    },
+    {
+      "i": 36,
+      "text": "na",
+      "whisper": 13.6,
+      "start": 13.6,
+      "end": 13.7,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 37,
+      "text": "planta,",
+      "whisper": 13.7,
+      "start": 13.8,
+      "end": 14.2,
+      "dif": 0.1,
+      "method": "pause"
+    },
+    {
+      "i": 38,
+      "text": "você",
+      "whisper": 14.503,
+      "start": 14.5,
+      "end": 14.66,
+      "dif": -0.003,
+      "method": "pause"
+    },
+    {
+      "i": 39,
+      "text": "consegue",
+      "whisper": 14.66,
+      "start": 14.75,
+      "end": 15.06,
+      "dif": 0.09,
+      "method": "vale"
+    },
+    {
+      "i": 40,
+      "text": "parcelar",
+      "whisper": 15.06,
+      "start": 15.31,
+      "end": 15.84,
+      "dif": 0.25,
+      "method": "pause"
+    },
+    {
+      "i": 41,
+      "text": "essa",
+      "whisper": 15.84,
+      "start": 15.84,
+      "end": 16.04,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 42,
+      "text": "entrada",
+      "whisper": 16.04,
+      "start": 16.04,
+      "end": 16.48,
+      "dif": 0.0,
+      "method": "vale"
+    },
+    {
+      "i": 43,
+      "text": "e",
+      "whisper": 16.48,
+      "start": 16.77,
+      "end": 16.84,
+      "dif": 0.29,
+      "method": "pause"
+    },
+    {
+      "i": 44,
+      "text": "ainda",
+      "whisper": 16.84,
+      "start": 17.03,
+      "end": 17.06,
+      "dif": 0.19,
+      "method": "vale"
+    },
+    {
+      "i": 45,
+      "text": "diluir",
+      "whisper": 17.06,
+      "start": 17.17,
+      "end": 17.56,
+      "dif": 0.11,
+      "method": "vale"
+    },
+    {
+      "i": 46,
+      "text": "ela",
+      "whisper": 17.56,
+      "start": 17.56,
+      "end": 17.74,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 47,
+      "text": "antes",
+      "whisper": 17.74,
+      "start": 17.74,
+      "end": 17.96,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 48,
+      "text": "de",
+      "whisper": 17.96,
+      "start": 18.04,
+      "end": 18.12,
+      "dif": 0.08,
+      "method": "pause"
+    },
+    {
+      "i": 49,
+      "text": "pegar",
+      "whisper": 18.12,
+      "start": 18.2,
+      "end": 18.38,
+      "dif": 0.08,
+      "method": "pause"
+    },
+    {
+      "i": 50,
+      "text": "a",
+      "whisper": 18.38,
+      "start": 18.38,
+      "end": 18.54,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 51,
+      "text": "chave.",
+      "whisper": 18.54,
+      "start": 18.6,
+      "end": 18.84,
+      "dif": 0.06,
+      "method": "vale"
+    },
+    {
+      "i": 52,
+      "text": "Erro",
+      "whisper": 19.124,
+      "start": 19.12,
+      "end": 19.375,
+      "dif": -0.004,
+      "method": "pause"
+    },
+    {
+      "i": 53,
+      "text": "número",
+      "whisper": 19.375,
+      "start": 19.51,
+      "end": 19.555,
+      "dif": 0.135,
+      "method": "vale"
+    },
+    {
+      "i": 54,
+      "text": "2,",
+      "whisper": 19.555,
+      "start": 19.82,
+      "end": 20.015,
+      "dif": 0.265,
+      "method": "vale"
+    },
+    {
+      "i": 55,
+      "text": "achar",
+      "whisper": 20.235,
+      "start": 20.33,
+      "end": 20.595,
+      "dif": 0.095,
+      "method": "pause"
+    },
+    {
+      "i": 56,
+      "text": "que",
+      "whisper": 20.595,
+      "start": 20.68,
+      "end": 20.695,
+      "dif": 0.085,
+      "method": "vale"
+    },
+    {
+      "i": 57,
+      "text": "não",
+      "whisper": 20.695,
+      "start": 20.695,
+      "end": 20.815,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 58,
+      "text": "cabe",
+      "whisper": 20.815,
+      "start": 20.95,
+      "end": 21.195,
+      "dif": 0.135,
+      "method": "pause"
+    },
+    {
+      "i": 59,
+      "text": "na",
+      "whisper": 21.195,
+      "start": 21.19,
+      "end": 21.315,
+      "dif": -0.005,
+      "method": "vale"
+    },
+    {
+      "i": 60,
+      "text": "sua",
+      "whisper": 21.315,
+      "start": 21.42,
+      "end": 21.475,
+      "dif": 0.105,
+      "method": "vale"
+    },
+    {
+      "i": 61,
+      "text": "renda",
+      "whisper": 21.475,
+      "start": 21.475,
+      "end": 21.775,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 62,
+      "text": "justamente",
+      "whisper": 21.775,
+      "start": 21.98,
+      "end": 22.075,
+      "dif": 0.205,
+      "method": "pause"
+    },
+    {
+      "i": 63,
+      "text": "pelo",
+      "whisper": 22.075,
+      "start": 22.3,
+      "end": 22.415,
+      "dif": 0.225,
+      "method": "pause"
+    },
+    {
+      "i": 64,
+      "text": "erro",
+      "whisper": 22.415,
+      "start": 22.41,
+      "end": 22.595,
+      "dif": -0.005,
+      "method": "vale"
+    },
+    {
+      "i": 65,
+      "text": "número",
+      "whisper": 22.595,
+      "start": 22.595,
+      "end": 22.795,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 66,
+      "text": "1.",
+      "whisper": 22.795,
+      "start": 22.795,
+      "end": 23.015,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 67,
+      "text": "Mas",
+      "whisper": 23.155,
+      "start": 23.32,
+      "end": 23.415,
+      "dif": 0.165,
+      "method": "pause"
+    },
+    {
+      "i": 68,
+      "text": "olha",
+      "whisper": 23.415,
+      "start": 23.43,
+      "end": 23.535,
+      "dif": 0.015,
+      "method": "vale"
+    },
+    {
+      "i": 69,
+      "text": "só,",
+      "whisper": 23.535,
+      "start": 23.68,
+      "end": 23.755,
+      "dif": 0.145,
+      "method": "pause"
+    },
+    {
+      "i": 70,
+      "text": "no",
+      "whisper": 24.192,
+      "start": 24.19,
+      "end": 24.255,
+      "dif": -0.002,
+      "method": "pause"
+    },
+    {
+      "i": 71,
+      "text": "financiamento,",
+      "whisper": 24.255,
+      "start": 24.33,
+      "end": 24.975,
+      "dif": 0.075,
+      "method": "pause"
+    },
+    {
+      "i": 72,
+      "text": "a",
+      "whisper": 25.135,
+      "start": 25.27,
+      "end": 25.335,
+      "dif": 0.135,
+      "method": "pause"
+    },
+    {
+      "i": 73,
+      "text": "parcela",
+      "whisper": 25.335,
+      "start": 25.52,
+      "end": 25.595,
+      "dif": 0.185,
+      "method": "vale"
+    },
+    {
+      "i": 74,
+      "text": "não",
+      "whisper": 25.595,
+      "start": 25.595,
+      "end": 25.735,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 75,
+      "text": "pode",
+      "whisper": 25.735,
+      "start": 25.735,
+      "end": 25.915,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 76,
+      "text": "nem",
+      "whisper": 25.915,
+      "start": 25.92,
+      "end": 26.055,
+      "dif": 0.005,
+      "method": "vale"
+    },
+    {
+      "i": 77,
+      "text": "passar",
+      "whisper": 26.055,
+      "start": 26.48,
+      "end": 26.535,
+      "dif": 0.425,
+      "method": "pause"
+    },
+    {
+      "i": 78,
+      "text": "dos",
+      "whisper": 26.535,
+      "start": 26.535,
+      "end": 26.755,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 79,
+      "text": "30%",
+      "whisper": 26.755,
+      "start": 26.84,
+      "end": 27.415,
+      "dif": 0.085,
+      "method": "pause"
+    },
+    {
+      "i": 80,
+      "text": "da",
+      "whisper": 27.415,
+      "start": 27.51,
+      "end": 27.615,
+      "dif": 0.095,
+      "method": "pause"
+    },
+    {
+      "i": 81,
+      "text": "sua",
+      "whisper": 27.615,
+      "start": 27.73,
+      "end": 28.095,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 82,
+      "text": "renda.",
+      "whisper": 28.095,
+      "start": 28.03,
+      "end": 28.435,
+      "dif": -0.065,
+      "method": "pause"
+    },
+    {
+      "i": 83,
+      "text": "Então",
+      "whisper": 28.535,
+      "start": 28.7,
+      "end": 28.815,
+      "dif": 0.165,
+      "method": "pause"
+    },
+    {
+      "i": 84,
+      "text": "a",
+      "whisper": 28.815,
+      "start": 28.8,
+      "end": 28.955,
+      "dif": -0.015,
+      "method": "pause"
+    },
+    {
+      "i": 85,
+      "text": "própria",
+      "whisper": 28.955,
+      "start": 29.0,
+      "end": 29.195,
+      "dif": 0.045,
+      "method": "vale"
+    },
+    {
+      "i": 86,
+      "text": "regra",
+      "whisper": 29.195,
+      "start": 29.16,
+      "end": 29.555,
+      "dif": -0.035,
+      "method": "vale"
+    },
+    {
+      "i": 87,
+      "text": "já",
+      "whisper": 29.555,
+      "start": 29.69,
+      "end": 29.735,
+      "dif": 0.135,
+      "method": "vale"
+    },
+    {
+      "i": 88,
+      "text": "te",
+      "whisper": 29.735,
+      "start": 29.82,
+      "end": 29.895,
+      "dif": 0.085,
+      "method": "vale"
+    },
+    {
+      "i": 89,
+      "text": "protege.",
+      "whisper": 29.895,
+      "start": 29.96,
+      "end": 30.395,
+      "dif": 0.065,
+      "method": "vale"
+    },
+    {
+      "i": 90,
+      "text": "E",
+      "whisper": 30.575,
+      "start": 30.69,
+      "end": 30.755,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 91,
+      "text": "o",
+      "whisper": 30.755,
+      "start": 30.755,
+      "end": 30.815,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 92,
+      "text": "erro",
+      "whisper": 30.815,
+      "start": 30.815,
+      "end": 30.935,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 93,
+      "text": "número",
+      "whisper": 30.935,
+      "start": 31.02,
+      "end": 31.135,
+      "dif": 0.085,
+      "method": "vale"
+    },
+    {
+      "i": 94,
+      "text": "3,",
+      "whisper": 31.135,
+      "start": 31.28,
+      "end": 31.435,
+      "dif": 0.145,
+      "method": "vale"
+    },
+    {
+      "i": 95,
+      "text": "comprar",
+      "whisper": 31.655,
+      "start": 31.71,
+      "end": 31.995,
+      "dif": 0.055,
+      "method": "pause"
+    },
+    {
+      "i": 96,
+      "text": "longe",
+      "whisper": 31.995,
+      "start": 32.14,
+      "end": 32.275,
+      "dif": 0.145,
+      "method": "vale"
+    },
+    {
+      "i": 97,
+      "text": "de",
+      "whisper": 32.275,
+      "start": 32.4,
+      "end": 32.455,
+      "dif": 0.125,
+      "method": "vale"
+    },
+    {
+      "i": 98,
+      "text": "tudo.",
+      "whisper": 32.455,
+      "start": 32.6,
+      "end": 32.795,
+      "dif": 0.145,
+      "method": "pause"
+    },
+    {
+      "i": 99,
+      "text": "Aqui,",
+      "whisper": 32.975,
+      "start": 33.07,
+      "end": 33.415,
+      "dif": 0.095,
+      "method": "pause"
+    },
+    {
+      "i": 100,
+      "text": "pelo",
+      "whisper": 33.635,
+      "start": 33.74,
+      "end": 33.855,
+      "dif": 0.105,
+      "method": "pause"
+    },
+    {
+      "i": 101,
+      "text": "contrário,",
+      "whisper": 33.855,
+      "start": 33.99,
+      "end": 34.455,
+      "dif": 0.135,
+      "method": "vale"
+    },
+    {
+      "i": 102,
+      "text": "a",
+      "whisper": 34.715,
+      "start": 34.76,
+      "end": 34.855,
+      "dif": 0.045,
+      "method": "pause"
+    },
+    {
+      "i": 103,
+      "text": "Unip",
+      "whisper": 34.855,
+      "start": 34.855,
+      "end": 35.215,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 104,
+      "text": "fica",
+      "whisper": 35.215,
+      "start": 35.37,
+      "end": 35.535,
+      "dif": 0.155,
+      "method": "pause"
+    },
+    {
+      "i": 105,
+      "text": "a",
+      "whisper": 35.535,
+      "start": 35.535,
+      "end": 35.735,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 106,
+      "text": "3",
+      "whisper": 35.735,
+      "start": 35.76,
+      "end": 35.935,
+      "dif": 0.025,
+      "method": "pause"
+    },
+    {
+      "i": 107,
+      "text": "minutos.",
+      "whisper": 35.935,
+      "start": 36.05,
+      "end": 36.275,
+      "dif": 0.115,
+      "method": "vale"
+    },
+    {
+      "i": 108,
+      "text": "A",
+      "whisper": 36.624,
+      "start": 36.62,
+      "end": 36.735,
+      "dif": -0.004,
+      "method": "pause"
+    },
+    {
+      "i": 109,
+      "text": "USP,",
+      "whisper": 36.735,
+      "start": 37.13,
+      "end": 37.195,
+      "dif": 0.395,
+      "method": "pause"
+    },
+    {
+      "i": 110,
+      "text": "há",
+      "whisper": 37.435,
+      "start": 37.39,
+      "end": 37.535,
+      "dif": -0.045,
+      "method": "pause"
+    },
+    {
+      "i": 111,
+      "text": "5",
+      "whisper": 37.535,
+      "start": 37.76,
+      "end": 38.015,
+      "dif": 0.225,
+      "method": "pause"
+    },
+    {
+      "i": 112,
+      "text": "minutos.",
+      "whisper": 38.015,
+      "start": 38.04,
+      "end": 38.375,
+      "dif": 0.025,
+      "method": "vale"
+    },
+    {
+      "i": 113,
+      "text": "E",
+      "whisper": 38.655,
+      "start": 38.73,
+      "end": 38.795,
+      "dif": 0.075,
+      "method": "pause"
+    },
+    {
+      "i": 114,
+      "text": "o",
+      "whisper": 38.795,
+      "start": 38.795,
+      "end": 38.935,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 115,
+      "text": "Parque",
+      "whisper": 38.935,
+      "start": 38.97,
+      "end": 39.235,
+      "dif": 0.035,
+      "method": "vale"
+    },
+    {
+      "i": 116,
+      "text": "Vila-Lobos,",
+      "whisper": 39.235,
+      "start": 39.28,
+      "end": 39.855,
+      "dif": 0.045,
+      "method": "vale"
+    },
+    {
+      "i": 117,
+      "text": "há",
+      "whisper": 39.975,
+      "start": 40.09,
+      "end": 40.255,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 118,
+      "text": "9",
+      "whisper": 40.255,
+      "start": 40.41,
+      "end": 40.675,
+      "dif": 0.155,
+      "method": "vale"
+    },
+    {
+      "i": 119,
+      "text": "minutos",
+      "whisper": 40.675,
+      "start": 40.675,
+      "end": 41.095,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 120,
+      "text": "desse",
+      "whisper": 41.095,
+      "start": 41.16,
+      "end": 41.295,
+      "dif": 0.065,
+      "method": "vale"
+    },
+    {
+      "i": 121,
+      "text": "empreendimento.",
+      "whisper": 41.295,
+      "start": 41.47,
+      "end": 42.015,
+      "dif": 0.175,
+      "method": "vale"
+    },
+    {
+      "i": 122,
+      "text": "E",
+      "whisper": 42.155,
+      "start": 42.28,
+      "end": 42.335,
+      "dif": 0.125,
+      "method": "pause"
+    },
+    {
+      "i": 123,
+      "text": "o",
+      "whisper": 42.335,
+      "start": 42.36,
+      "end": 42.435,
+      "dif": 0.025,
+      "method": "vale"
+    },
+    {
+      "i": 124,
+      "text": "AP,",
+      "whisper": 42.435,
+      "start": 42.62,
+      "end": 42.675,
+      "dif": 0.185,
+      "method": "pause"
+    },
+    {
+      "i": 125,
+      "text": "varanda",
+      "whisper": 42.915,
+      "start": 42.99,
+      "end": 43.415,
+      "dif": 0.075,
+      "method": "pause"
+    },
+    {
+      "i": 126,
+      "text": "para",
+      "whisper": 43.415,
+      "start": 43.53,
+      "end": 43.595,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 127,
+      "text": "o",
+      "whisper": 43.595,
+      "start": 43.595,
+      "end": 43.695,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 128,
+      "text": "verde.",
+      "whisper": 43.695,
+      "start": 43.71,
+      "end": 43.995,
+      "dif": 0.015,
+      "method": "vale"
+    },
+    {
+      "i": 129,
+      "text": "Quarto",
+      "whisper": 44.195,
+      "start": 44.25,
+      "end": 44.515,
+      "dif": 0.055,
+      "method": "pause"
+    },
+    {
+      "i": 130,
+      "text": "das",
+      "whisper": 44.515,
+      "start": 44.52,
+      "end": 44.695,
+      "dif": 0.005,
+      "method": "vale"
+    },
+    {
+      "i": 131,
+      "text": "crianças,",
+      "whisper": 44.695,
+      "start": 44.78,
+      "end": 45.175,
+      "dif": 0.085,
+      "method": "pause"
+    },
+    {
+      "i": 132,
+      "text": "que",
+      "whisper": 45.355,
+      "start": 45.36,
+      "end": 45.395,
+      "dif": 0.005,
+      "method": "vale"
+    },
+    {
+      "i": 133,
+      "text": "cabe",
+      "whisper": 45.395,
+      "start": 45.46,
+      "end": 45.695,
+      "dif": 0.065,
+      "method": "pause"
+    },
+    {
+      "i": 134,
+      "text": "beliche",
+      "whisper": 45.695,
+      "start": 45.68,
+      "end": 46.295,
+      "dif": -0.015,
+      "method": "vale"
+    },
+    {
+      "i": 135,
+      "text": "e",
+      "whisper": 46.295,
+      "start": 46.47,
+      "end": 46.555,
+      "dif": 0.175,
+      "method": "pause"
+    },
+    {
+      "i": 136,
+      "text": "lazeiro",
+      "whisper": 46.555,
+      "start": 46.79,
+      "end": 46.915,
+      "dif": 0.235,
+      "method": "vale"
+    },
+    {
+      "i": 137,
+      "text": "completo",
+      "whisper": 46.915,
+      "start": 47.03,
+      "end": 47.495,
+      "dif": 0.115,
+      "method": "vale"
+    },
+    {
+      "i": 138,
+      "text": "para",
+      "whisper": 47.495,
+      "start": 47.495,
+      "end": 47.576,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 139,
+      "text": "todo",
+      "whisper": 48.055,
+      "start": 48.23,
+      "end": 48.375,
+      "dif": 0.175,
+      "method": "pause"
+    },
+    {
+      "i": 140,
+      "text": "mundo.",
+      "whisper": 48.375,
+      "start": 48.38,
+      "end": 48.635,
+      "dif": 0.005,
+      "method": "vale"
+    },
+    {
+      "i": 141,
+      "text": "Tudo",
+      "whisper": 48.855,
+      "start": 48.96,
+      "end": 49.075,
+      "dif": 0.105,
+      "method": "pause"
+    },
+    {
+      "i": 142,
+      "text": "isso",
+      "whisper": 49.075,
+      "start": 49.075,
+      "end": 49.315,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 143,
+      "text": "feito",
+      "whisper": 49.315,
+      "start": 49.43,
+      "end": 49.575,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 144,
+      "text": "pela",
+      "whisper": 49.575,
+      "start": 49.68,
+      "end": 49.815,
+      "dif": 0.105,
+      "method": "vale"
+    },
+    {
+      "i": 145,
+      "text": "Cury,",
+      "whisper": 49.815,
+      "start": 49.95,
+      "end": 50.115,
+      "dif": 0.135,
+      "method": "vale"
+    },
+    {
+      "i": 146,
+      "text": "uma",
+      "whisper": 50.565,
+      "start": 50.56,
+      "end": 50.975,
+      "dif": -0.005,
+      "method": "pause"
+    },
+    {
+      "i": 147,
+      "text": "das",
+      "whisper": 50.975,
+      "start": 50.975,
+      "end": 51.135,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 148,
+      "text": "construtoras",
+      "whisper": 51.135,
+      "start": 51.19,
+      "end": 51.735,
+      "dif": 0.055,
+      "method": "vale"
+    },
+    {
+      "i": 149,
+      "text": "mais",
+      "whisper": 51.735,
+      "start": 51.85,
+      "end": 52.235,
+      "dif": 0.115,
+      "method": "pause"
+    },
+    {
+      "i": 150,
+      "text": "premiadas",
+      "whisper": 52.235,
+      "start": 52.5,
+      "end": 52.975,
+      "dif": 0.265,
+      "method": "pause"
+    },
+    {
+      "i": 151,
+      "text": "do",
+      "whisper": 52.975,
+      "start": 53.08,
+      "end": 53.115,
+      "dif": 0.105,
+      "method": "vale"
+    },
+    {
+      "i": 152,
+      "text": "país.",
+      "whisper": 53.115,
+      "start": 53.19,
+      "end": 53.375,
+      "dif": 0.075,
+      "method": "vale"
+    },
+    {
+      "i": 153,
+      "text": "Agora",
+      "whisper": 53.635,
+      "start": 53.68,
+      "end": 53.875,
+      "dif": 0.045,
+      "method": "pause"
+    },
+    {
+      "i": 154,
+      "text": "me",
+      "whisper": 53.875,
+      "start": 53.875,
+      "end": 54.055,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 155,
+      "text": "diz,",
+      "whisper": 54.055,
+      "start": 54.1,
+      "end": 54.275,
+      "dif": 0.045,
+      "method": "vale"
+    },
+    {
+      "i": 156,
+      "text": "qual",
+      "whisper": 54.455,
+      "start": 54.55,
+      "end": 54.675,
+      "dif": 0.095,
+      "method": "pause"
+    },
+    {
+      "i": 157,
+      "text": "erro",
+      "whisper": 54.675,
+      "start": 54.675,
+      "end": 54.795,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 158,
+      "text": "que",
+      "whisper": 54.795,
+      "start": 54.9,
+      "end": 54.915,
+      "dif": 0.105,
+      "method": "vale"
+    },
+    {
+      "i": 159,
+      "text": "você",
+      "whisper": 54.915,
+      "start": 55.07,
+      "end": 55.075,
+      "dif": 0.155,
+      "method": "vale"
+    },
+    {
+      "i": 160,
+      "text": "está",
+      "whisper": 55.075,
+      "start": 55.15,
+      "end": 55.195,
+      "dif": 0.075,
+      "method": "vale"
+    },
+    {
+      "i": 161,
+      "text": "cometendo?",
+      "whisper": 55.195,
+      "start": 55.29,
+      "end": 55.735,
+      "dif": 0.095,
+      "method": "vale"
+    },
+    {
+      "i": 162,
+      "text": "Comenta",
+      "whisper": 55.935,
+      "start": 56.01,
+      "end": 56.355,
+      "dif": 0.075,
+      "method": "vale"
+    },
+    {
+      "i": 163,
+      "text": "a",
+      "whisper": 56.355,
+      "start": 56.355,
+      "end": 56.475,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 164,
+      "text": "atmosfera",
+      "whisper": 56.475,
+      "start": 56.55,
+      "end": 57.095,
+      "dif": 0.075,
+      "method": "vale"
+    },
+    {
+      "i": 165,
+      "text": "que",
+      "whisper": 57.095,
+      "start": 57.095,
+      "end": 57.204,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 166,
+      "text": "eu",
+      "whisper": 57.595,
+      "start": 57.59,
+      "end": 57.715,
+      "dif": -0.005,
+      "method": "pause"
+    },
+    {
+      "i": 167,
+      "text": "vejo",
+      "whisper": 57.715,
+      "start": 57.8,
+      "end": 57.955,
+      "dif": 0.085,
+      "method": "vale"
+    },
+    {
+      "i": 168,
+      "text": "se",
+      "whisper": 57.955,
+      "start": 57.955,
+      "end": 58.155,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 169,
+      "text": "cabe",
+      "whisper": 58.155,
+      "start": 58.22,
+      "end": 58.375,
+      "dif": 0.065,
+      "method": "vale"
+    },
+    {
+      "i": 170,
+      "text": "para",
+      "whisper": 58.375,
+      "start": 58.5,
+      "end": 58.535,
+      "dif": 0.125,
+      "method": "vale"
+    },
+    {
+      "i": 171,
+      "text": "você.",
+      "whisper": 58.535,
+      "start": 58.78,
+      "end": 58.815,
+      "dif": 0.245,
+      "method": "vale"
+    }
+  ]
+}

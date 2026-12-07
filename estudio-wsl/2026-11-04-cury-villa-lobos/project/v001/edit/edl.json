@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "sources": {
+    "IMG_1494": "/mnt/c/Users/Felipe/Downloads/IMG_1494.MOV"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "217300/7787"
+  },
+  "grade": "",
+  "jcut": {
+    "lead_frames": 4,
+    "tail_trim_frames": 2
+  },
+  "ranges": [
+    {
+      "id": "r01",
+      "source": "IMG_1494",
+      "start": 0.87,
+      "end": 2.35,
+      "beat": "",
+      "quote": "800 reais.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r02",
+      "source": "IMG_1494",
+      "start": 3.34,
+      "end": 7.4,
+      "beat": "",
+      "quote": "É só o que você precisa para dar entrada no seu primeiro AP em São Paulo.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r03",
+      "source": "IMG_1494",
+      "start": 8.37,
+      "end": 10.33,
+      "beat": "",
+      "quote": "Eu sei o que você está pensando.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r04",
+      "source": "IMG_1494",
+      "start": 10.67,
+      "end": 13.82,
+      "beat": "",
+      "quote": "Comprar na planta dá um frio na barriga, dá medo.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r05",
+      "source": "IMG_1494",
+      "start": 14.4,
+      "end": 16.37,
+      "beat": "",
+      "quote": "Mas por isso que importa quem constrói.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r06",
+      "source": "IMG_1494",
+      "start": 16.72,
+      "end": 21.53,
+      "beat": "",
+      "quote": "É a Cury. Uma empresa que já entregou mais de 30 lançamentos em 2026.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r07",
+      "source": "IMG_1494",
+      "start": 21.81,
+      "end": 24.35,
+      "beat": "",
+      "quote": "das que mais entrega no Brasil.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r08",
+      "source": "IMG_1494",
+      "start": 25.03,
+      "end": 27.28,
+      "beat": "",
+      "quote": "E eu não estou falando de qualquer apartamento.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r09",
+      "source": "IMG_1494",
+      "start": 27.89,
+      "end": 29.35,
+      "beat": "",
+      "quote": "é o Cidade Villa-Lobos,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r10",
+      "source": "IMG_1494",
+      "start": 29.96,
+      "end": 33.37,
+      "beat": "",
+      "quote": "do lado do Parque Villa-Lobos e do metrô Linha 9,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r11",
+      "source": "IMG_1494",
+      "start": 34.1,
+      "end": 35.03,
+      "beat": "",
+      "quote": "estúdio,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r12",
+      "source": "IMG_1494",
+      "start": 35.18,
+      "end": 38.56,
+      "beat": "",
+      "quote": "dois dormitórios com piscina, academia,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r13",
+      "source": "IMG_1494",
+      "start": 38.71,
+      "end": 39.52,
+      "beat": "",
+      "quote": "pet care",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r14",
+      "source": "IMG_1494",
+      "start": 39.73,
+      "end": 41.49,
+      "beat": "",
+      "quote": "e churrasqueira,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r15",
+      "source": "IMG_1494",
+      "start": 42.11,
+      "end": 46.26,
+      "beat": "",
+      "quote": "e você não vai acreditar, a partir de R$ 255 mil.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r16",
+      "source": "IMG_1494",
+      "start": 47.46,
+      "end": 48.54,
+      "beat": "",
+      "quote": "Agora o pulo do gato",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r17",
+      "source": "IMG_1494",
+      "start": 49.13,
+      "end": 51.38,
+      "beat": "",
+      "quote": "é que até 20 de dezembro tem desconto.",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r18",
+      "source": "IMG_1494",
+      "start": 51.92,
+      "end": 55.62,
+      "beat": "",
+      "quote": "Entrada facilitada e a taxa mais baixa do ano Que",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r19",
+      "source": "IMG_1494",
+      "start": 56.31,
+      "end": 58.4,
+      "beat": "",
+      "quote": "vocês sabem que em 2026 a",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r20",
+      "source": "IMG_1494",
+      "start": 58.93,
+      "end": 61.39,
+      "beat": "",
+      "quote": "taxa para financiamento vai aumentar",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r21",
+      "source": "IMG_1494",
+      "start": 62.24,
+      "end": 62.8,
+      "beat": "",
+      "quote": "Então tem",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r22",
+      "source": "IMG_1494",
+      "start": 62.95,
+      "end": 66.89,
+      "beat": "",
+      "quote": "gente começando a pagar 800 reais por mês para garantir o seu primeiro imóvel",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r23",
+      "source": "IMG_1494",
+      "start": 67.85,
+      "end": 71.04,
+      "beat": "",
+      "quote": "Antes que essa condição termine ou que essa condição vire o ano Me",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r24",
+      "source": "IMG_1494",
+      "start": 71.33,
+      "end": 72.51,
+      "beat": "",
+      "quote": "chama no WhatsApp,",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r25",
+      "source": "IMG_1494",
+      "start": 72.78,
+      "end": 75.68,
+      "beat": "",
+      "quote": "pega a tabela e agenda o seu turno decorado",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    },
+    {
+      "id": "r26",
+      "source": "IMG_1494",
+      "start": 75.98,
+      "end": 77.48,
+      "beat": "",
+      "quote": "Tô te esperando, vem!",
+      "reason": "assemble_cut: final complete take of the phrase",
+      "gain_db": 0
+    }
+  ],
+  "contractHash": "6f84f9b59931551a7a197eea06baa7214728ff223a43bd06221f648e0190b2c3"
+}

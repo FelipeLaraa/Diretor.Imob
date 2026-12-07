@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>erros</title></head>
+<body>
+<template id="erros-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+
+.a-bar{position:absolute;bottom:0;width:200px;border-radius:24px 24px 0 0;transform-origin:50% 100%}
+.a-blk{position:absolute;width:200px;height:34px;border-radius:10px;background:#3ec3f0}
+.a-xl{position:absolute;left:90px;width:900px;height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #e5484d}
+.a-xl .n{position:absolute;left:24px;top:14px;width:90px;height:90px;border-radius:50%;background:#e5484d;font-family:Anton;font-size:64px;text-align:center;line-height:90px}
+.a-xl .t{position:absolute;left:140px;top:0;line-height:120px;font-weight:900;font-size:40px;white-space:nowrap}
+.a-giant{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#ffc23a;text-shadow:0 14px 50px rgba(0,0,0,.6)}
+@font-face{font-family:Oswald;src:url("assets/fonts/Oswald.ttf") format("truetype");font-weight:200 700;font-display:block}
+@font-face{font-family:Barlow;src:url("assets/fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:Barlow;src:url("assets/fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");font-weight:800;font-display:block}
+.os{font-family:Oswald;font-weight:700;line-height:1;text-transform:uppercase}
+.bc{font-family:Barlow;font-weight:800;line-height:1;text-transform:uppercase}
+.strap{position:absolute;left:80px;top:236px;background:#0d1724;color:#fff;font-family:Barlow;font-weight:800;font-size:40px;letter-spacing:2px;padding:8px 18px;text-transform:uppercase;border-left:10px solid #3ec3f0}
+.blk{position:absolute;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tag{position:absolute;background:#ffc23a;color:#0d1724;font-family:Barlow;font-weight:800;font-size:50px;border-radius:999px;padding:8px 30px;white-space:nowrap;text-transform:uppercase}
+.err{position:absolute;left:80px;width:920px;height:110px;background:rgba(13,23,36,.94);border-left:14px solid #e5484d;display:flex;align-items:center}
+.ok{position:absolute;left:80px;width:920px;background:rgba(13,23,36,.94);border-left:14px solid #33d17a;padding:18px 24px;box-sizing:border-box;font-family:Barlow;font-weight:800;font-size:46px;color:#fff;text-transform:uppercase;line-height:1.1}
+</style>
+<div id="atm-root" data-composition-id="erros" data-width="1080" data-height="1920" data-duration="59.26">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+
+ <div class="a-g" id="a"><div class="blk os" id="a1" style="left:80px;top:310px;width:780px;height:220px;background:#e5484d;color:#fff;font-size:170px;white-space:nowrap">3 ERROS</div><div class="strap" id="a0" style="top:236px">que te prendem no aluguel</div><div class="tag" id="a2" style="left:80px;top:560px;font-size:46px">o 2º é o mais importante</div></div>
+ <div class="a-g" id="b"><div class="err" id="be" style="top:300px"><div class="os" style="margin-left:20px;width:80px;height:80px;border-radius:50%;background:#e5484d;color:#fff;font-size:56px;display:flex;align-items:center;justify-content:center">1</div><div class="bc" style="margin-left:22px;font-size:48px;color:#fff">ESPERAR JUNTAR A ENTRADA INTEIRA</div></div><svg id="bx" width="90" height="90" viewBox="0 0 200 200" style="position:absolute;left:900px;top:310px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg><div class="ok" id="bo" style="top:450px"><span style="color:#33d17a">✓ </span>na planta, a entrada é parcelada até a chave</div></div>
+ <div class="a-g" id="c"><div class="err" id="ce" style="top:300px"><div class="os" style="margin-left:20px;width:80px;height:80px;border-radius:50%;background:#e5484d;color:#fff;font-size:56px;display:flex;align-items:center;justify-content:center">2</div><div class="bc" style="margin-left:22px;font-size:48px;color:#fff">ACHAR QUE NÃO CABE NA RENDA</div></div><svg id="cx" width="90" height="90" viewBox="0 0 200 200" style="position:absolute;left:900px;top:310px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg><div class="ok" id="co" style="top:450px"><span style="color:#33d17a">✓ </span>a parcela não passa de 30% da renda</div><div id="ctr" style="position:absolute;left:80px;top:610px;width:920px;height:70px;background:#1d3b5c;border-radius:35px;overflow:hidden"><div id="cf" style="width:30%;height:100%;background:#33d17a;transform-origin:0 50%"></div></div><div class="os" id="cn" style="position:absolute;left:80px;top:690px;width:920px;text-align:center;font-size:56px;color:#33d17a">0% DA RENDA</div></div>
+ <div class="a-g" id="d"><div class="err" id="de" style="top:300px"><div class="os" style="margin-left:20px;width:80px;height:80px;border-radius:50%;background:#e5484d;color:#fff;font-size:56px;display:flex;align-items:center;justify-content:center">3</div><div class="bc" style="margin-left:22px;font-size:48px;color:#fff">COMPRAR LONGE DE TUDO</div></div><svg id="dx" width="90" height="90" viewBox="0 0 200 200" style="position:absolute;left:900px;top:310px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg><div class="ok" id="do" style="top:450px"><span style="color:#33d17a">✓ </span>aqui é tudo perto</div><div id="dw" style="position:absolute;left:0;top:0;width:1080px;height:800px"><div class="strap" id="dm0">Tudo perto</div><svg width="1080" height="800" style="position:absolute;left:0;top:0"><line id="dml" x1="120" y1="470" x2="930" y2="470" stroke="#3ec3f0" stroke-width="22" stroke-linecap="round" stroke-dasharray="900" stroke-dashoffset="900"/></svg><div id="dms0" style="position:absolute;left:86px;top:436px;width:68px;height:68px;border-radius:50%;background:#fff;border:12px solid #ffc23a;box-sizing:border-box"></div><div class="bc" id="dmn0" style="position:absolute;left:-30px;top:525px;width:300px;text-align:center;font-size:52px;color:#ffc23a">ATMOSFERA</div><div id="dms1" style="position:absolute;left:366px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="dmn1" style="position:absolute;left:240px;top:380px;width:300px;text-align:center;font-size:52px;color:#fff">UNIP</div><div class="os" id="dmm1" style="position:absolute;left:240px;top:525px;width:300px;text-align:center;font-size:60px;color:#3ec3f0">3 MIN</div><div id="dms2" style="position:absolute;left:636px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="dmn2" style="position:absolute;left:510px;top:525px;width:300px;text-align:center;font-size:52px;color:#fff">USP</div><div class="os" id="dmm2" style="position:absolute;left:510px;top:320px;width:300px;text-align:center;font-size:60px;color:#3ec3f0">5 MIN</div><div id="dms3" style="position:absolute;left:906px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="dmn3" style="position:absolute;left:780px;top:380px;width:300px;text-align:center;font-size:52px;color:#fff">VILLA-LOBOS</div><div class="os" id="dmm3" style="position:absolute;left:780px;top:525px;width:300px;text-align:center;font-size:60px;color:#3ec3f0">9 MIN</div></div></div>
+ <div class="a-g" id="e"><div class="strap" id="e0">E o apê?</div><div class="tag" id="e1" style="left:80px;top:330px;font-size:50px">varanda pro verde</div><div class="tag" id="e2" style="left:80px;top:430px;font-size:50px">quarto com beliche</div><div class="tag" id="e3" style="left:80px;top:530px;font-size:50px">lazer completo</div></div>
+ <div class="a-g" id="f"><div id="f1" style="position:absolute;left:160px;top:320px;width:760px;height:320px;transform:rotate(-4deg)">
+  <div style="position:absolute;inset:0;border:12px solid #ffc23a;border-radius:26px;background:#0d1724"></div>
+  <div class="bc" style="position:absolute;left:0;top:30px;width:760px;text-align:center;font-size:190px;color:#ffc23a">CURY</div>
+  <div class="bc" style="position:absolute;left:0;top:225px;width:760px;text-align:center;font-size:52px;color:#fff">uma das mais premiadas do país</div></div></div>
+ <div class="a-g" id="g"><div class="os" id="gq" style="position:absolute;left:60px;top:240px;width:960px;text-align:center;font-size:84px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6)">QUAL ERRO VOCÊ ESTÁ COMETENDO?</div>
+ <div class="os" id="g1" style="position:absolute;left:0;top:240px;width:1080px;text-align:center;font-size:96px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6)">COMENTA</div>
+ <div class="blk os" id="g2" style="left:140px;top:350px;width:800px;height:160px;background:#1d6fd6;color:#fff;font-size:120px;border-radius:24px">ATMOSFERA</div>
+ <div class="bc" id="g3" style="position:absolute;left:60px;top:530px;width:960px;text-align:center;font-size:46px;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.7)">que eu vejo se cabe pra você</div></div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+show("#a", 0, 8.0);tl.fromTo("#a1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},1.8);tl.fromTo("#a0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},3.0);pop("#a2",5.6);
+show("#b", 8.0, 19.0);tl.fromTo("#be",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},8.05);tl.fromTo("#bx",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},8.850000000000001); tl.set("#bo",{opacity:0},0); tl.to("#bo",{opacity:1,duration:0.01},13.3);tl.fromTo("#bo",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},13.3);tl.to("#be",{opacity:0.55,duration:0.3},13.3);
+show("#c", 19.0, 30.5);tl.fromTo("#ce",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},19.1);tl.fromTo("#cx",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},19.900000000000002); tl.set("#co",{opacity:0},0); tl.to("#co",{opacity:1,duration:0.01},24.1);tl.fromTo("#co",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},24.1);tl.to("#ce",{opacity:0.55,duration:0.3},24.1);tl.set(["#cf","#cn","#ctr"],{opacity:0},0); tl.to(["#cf","#cn","#ctr"],{opacity:1,duration:0.01},26.6); tl.from("#cf",{scaleX:0,duration:0.9,ease:"power2.out"},26.6); count($("cn"),30,26.6,0.9,(v)=>"ATÉ "+Math.round(v)+"% DA RENDA");
+show("#d", 30.5, 42.1);tl.fromTo("#de",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},30.6);tl.fromTo("#dx",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},31.400000000000002); tl.set("#do",{opacity:0},0); tl.to("#do",{opacity:1,duration:0.01},33.0);tl.fromTo("#do",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},33.0);tl.to("#de",{opacity:0.55,duration:0.3},33.0);tl.set("#dw",{opacity:0},0); tl.to(["#de","#dx","#do"],{opacity:0,duration:0.2},33.8); tl.to("#dw",{opacity:1,duration:0.2},33.9);tl.fromTo("#dm0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},34.0);tl.to("#dml",{attr:{"stroke-dashoffset":0},duration:1.2,ease:"power1.inOut"},34.0);tl.from("#dms0",{scale:0,duration:0.3,ease:"back.out(3)"},34.0); tl.from("#dmn0",{opacity:0,y:20,duration:0.25},34.0+0.1);tl.from("#dms1",{scale:0,duration:0.3,ease:"back.out(3)"},34.75); tl.from("#dmn1",{opacity:0,y:20,duration:0.25},34.75+0.1);tl.from("#dmm1",{opacity:0,y:20,duration:0.25},34.75+0.15);tl.from("#dms2",{scale:0,duration:0.3,ease:"back.out(3)"},36.6); tl.from("#dmn2",{opacity:0,y:20,duration:0.25},36.6+0.1);tl.from("#dmm2",{opacity:0,y:20,duration:0.25},36.6+0.15);tl.from("#dms3",{scale:0,duration:0.3,ease:"back.out(3)"},38.8); tl.from("#dmn3",{opacity:0,y:20,duration:0.25},38.8+0.1);tl.from("#dmm3",{opacity:0,y:20,duration:0.25},38.8+0.15);
+show("#e", 42.1, 48.8);tl.fromTo("#e0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},42.15);pop("#e1",42.85); pop("#e2",44.1); pop("#e3",46.4);
+show("#f", 48.8, 53.5);tl.fromTo("#f1",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"power4.in"},48.85);
+show("#g", 53.5, 59.46);tl.set(["#g1","#g2","#g3"],{opacity:0},0);tl.from("#gq",{y:-60,opacity:0,duration:0.35,ease:"back.out(2)"},53.55); tl.to("#gq",{opacity:0,duration:0.2},55.699999999999996);tl.to(["#g1","#g2","#g3"],{opacity:1,duration:0.01},55.9); tl.from("#g1",{y:-60,opacity:0,duration:0.35,ease:"back.out(2)"},55.9);tl.fromTo("#g2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},56.199999999999996);tl.to("#g2",{scale:1.05,duration:0.35,yoyo:true,repeat:5,ease:"sine.inOut"},56.699999999999996); tl.from("#g3",{opacity:0,y:30,duration:0.3},56.8);
+  window.__timelines["erros"] = tl;
+})();
+</script>
+</template>
+</body></html>

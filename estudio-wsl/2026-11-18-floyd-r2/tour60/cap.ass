@@ -1,0 +1,91 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Oswald,150,&H00FFFFFF,&H00FFFFFF,&H0038220D,&H64000000,-1,0,0,0,100,100,0,0,1,9,3,5,40,40,0,1
+Style: L,Barlow Condensed ExtraBold,60,&H0038220D,&H0038220D,&H003DB3F2,&H003DB3F2,-1,0,0,0,100,100,4,0,3,14,0,5,40,40,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:53.05,0:00:54.80,L,,0,0,0,,{\pos(540,671)ad(120,150)}NO DIRECT
+Dialogue: 0,0:00:00.00,0:00:00.76,C,,0,0,0,,{\pos(540,1420)}OLHA ESSE MEU
+Dialogue: 0,0:00:00.76,0:00:01.40,C,,0,0,0,,{\pos(540,1420)}CLIENTE AQUI
+Dialogue: 0,0:00:01.40,0:00:02.08,C,,0,0,0,,{\pos(540,1420)}QUE COMPROU
+Dialogue: 0,0:00:02.08,0:00:02.58,C,,0,0,0,,{\pos(540,1420)}ESSA PLANTA
+Dialogue: 0,0:00:02.58,0:00:03.36,C,,0,0,0,,{\pos(540,1420)}SUPER BACANA
+Dialogue: 0,0:00:03.36,0:00:03.74,C,,0,0,0,,{\pos(540,1420)}DE DOIS
+Dialogue: 0,0:00:03.74,0:00:04.36,C,,0,0,0,,{\pos(540,1420)}DORMITÓRIOS
+Dialogue: 0,0:00:04.36,0:00:05.36,C,,0,0,0,,{\pos(540,1420)}COM ESSE FLUXO
+Dialogue: 0,0:00:05.36,0:00:06.08,C,,0,0,0,,{\pos(540,1420)}DE PAGAMENTO
+Dialogue: 0,0:00:06.51,0:00:07.02,C,,0,0,0,,{\pos(540,1420)}COM O ATO
+Dialogue: 0,0:00:07.10,0:00:07.40,C,,0,0,0,,{\pos(540,1420)}UMA ENTRADA
+Dialogue: 0,0:00:07.40,0:00:07.90,C,,0,0,0,,{\pos(540,1420)}DE R$ 800
+Dialogue: 0,0:00:08.28,0:00:08.36,C,,0,0,0,,{\pos(540,1420)}TÁ?
+Dialogue: 0,0:00:08.66,0:00:09.04,C,,0,0,0,,{\pos(540,1420)}PESSOAL
+Dialogue: 0,0:00:09.10,0:00:09.94,C,,0,0,0,,{\pos(540,1420)}UMA PLANTA
+Dialogue: 0,0:00:09.94,0:00:10.78,C,,0,0,0,,{\pos(540,1420)}SUPER BACANA
+Dialogue: 0,0:00:11.18,0:00:11.72,C,,0,0,0,,{\pos(540,1420)}VINDO PRA CÁ
+Dialogue: 0,0:00:11.72,0:00:12.16,C,,0,0,0,,{\pos(540,1420)}A GENTE JÁ
+Dialogue: 0,0:00:12.16,0:00:12.48,C,,0,0,0,,{\pos(540,1420)}VAI TER
+Dialogue: 0,0:00:12.48,0:00:12.90,C,,0,0,0,,{\pos(540,1420)}O ESPAÇO
+Dialogue: 0,0:00:12.90,0:00:13.58,C,,0,0,0,,{\pos(540,1420)}DA COZINHA
+Dialogue: 0,0:00:13.58,0:00:14.04,C,,0,0,0,,{\pos(540,1420)}QUE É
+Dialogue: 0,0:00:14.04,0:00:14.70,C,,0,0,0,,{\pos(540,1420)}INTEGRADO AQUI
+Dialogue: 0,0:00:14.70,0:00:15.04,C,,0,0,0,,{\pos(540,1420)}COM A ÁREA
+Dialogue: 0,0:00:15.04,0:00:15.74,C,,0,0,0,,{\pos(540,1420)}DE SERVIÇO
+Dialogue: 0,0:00:15.86,0:00:16.18,C,,0,0,0,,{\pos(540,1420)}TÁ BOM?
+Dialogue: 0,0:00:17.01,0:00:17.25,C,,0,0,0,,{\pos(540,1420)}AQUI
+Dialogue: 0,0:00:17.25,0:00:17.91,C,,0,0,0,,{\pos(540,1420)}NO DECORADO
+Dialogue: 0,0:00:18.30,0:00:18.50,C,,0,0,0,,{\pos(540,1420)}O PESSOAL
+Dialogue: 0,0:00:18.50,0:00:18.86,C,,0,0,0,,{\pos(540,1420)}COLOCOU
+Dialogue: 0,0:00:18.86,0:00:19.41,C,,0,0,0,,{\pos(540,1420)}ESSA MESA
+Dialogue: 0,0:00:19.59,0:00:20.07,C,,0,0,0,,{\pos(540,1420)}MAS TAMBÉM
+Dialogue: 0,0:00:20.07,0:00:20.36,C,,0,0,0,,{\pos(540,1420)}DARIA
+Dialogue: 0,0:00:20.36,0:00:20.75,C,,0,0,0,,{\pos(540,1420)}PARA COLOCAR
+Dialogue: 0,0:00:20.75,0:00:21.48,C,,0,0,0,,{\pos(540,1420)}UMA BANCADA
+Dialogue: 0,0:00:21.77,0:00:22.41,C,,0,0,0,,{\pos(540,1420)}FICARIA SUPER
+Dialogue: 0,0:00:22.41,0:00:22.84,C,,0,0,0,,{\pos(540,1420)}LEGAL
+Dialogue: 0,0:00:23.30,0:00:23.80,C,,0,0,0,,{\pos(540,1420)}AQUI A GENTE
+Dialogue: 0,0:00:23.80,0:00:24.41,C,,0,0,0,,{\pos(540,1420)}JÁ VAI TER
+Dialogue: 0,0:00:24.41,0:00:25.20,C,,0,0,0,,{\pos(540,1420)}O ESPAÇO
+Dialogue: 0,0:00:25.20,0:00:25.68,C,,0,0,0,,{\pos(540,1420)}DO PRIMEIRO
+Dialogue: 0,0:00:25.68,0:00:26.38,C,,0,0,0,,{\pos(540,1420)}DORMITÓRIO
+Dialogue: 0,0:00:27.04,0:00:27.54,C,,0,0,0,,{\pos(540,1420)}JÁ TIROU
+Dialogue: 0,0:00:27.54,0:00:28.18,C,,0,0,0,,{\pos(540,1420)}UM COCHILÃO
+Dialogue: 0,0:00:28.18,0:00:28.77,C,,0,0,0,,{\pos(540,1420)}AQUI Ó
+Dialogue: 0,0:00:29.86,0:00:30.18,C,,0,0,0,,{\pos(540,1420)}E AQUI
+Dialogue: 0,0:00:30.18,0:00:30.68,C,,0,0,0,,{\pos(540,1420)}A GENTE JÁ
+Dialogue: 0,0:00:30.68,0:00:30.98,C,,0,0,0,,{\pos(540,1420)}VAI TER
+Dialogue: 0,0:00:30.98,0:00:31.32,C,,0,0,0,,{\pos(540,1420)}O ESPAÇO
+Dialogue: 0,0:00:31.32,0:00:31.77,C,,0,0,0,,{\pos(540,1420)}DA SALA
+Dialogue: 0,0:00:31.77,0:00:32.12,C,,0,0,0,,{\pos(540,1420)}TAMBÉM
+Dialogue: 0,0:00:32.55,0:00:33.34,C,,0,0,0,,{\pos(540,1420)}SUPER LEGAL
+Dialogue: 0,0:00:33.66,0:00:34.06,C,,0,0,0,,{\pos(540,1420)}BEM
+Dialogue: 0,0:00:34.46,0:00:35.55,C,,0,0,0,,{\pos(540,1420)}É ACOMODATIVO
+Dialogue: 0,0:00:36.03,0:00:36.51,C,,0,0,0,,{\pos(540,1420)}O SEGUNDO
+Dialogue: 0,0:00:36.51,0:00:37.16,C,,0,0,0,,{\pos(540,1420)}DORMITÓRIO
+Dialogue: 0,0:00:37.16,0:00:37.56,C,,0,0,0,,{\pos(540,1420)}QUE DARIA
+Dialogue: 0,0:00:37.56,0:00:37.97,C,,0,0,0,,{\pos(540,1420)}PARA FAZER
+Dialogue: 0,0:00:37.97,0:00:38.59,C,,0,0,0,,{\pos(540,1420)}UM CLOSET
+Dialogue: 0,0:00:39.14,0:00:40.12,C,,0,0,0,,{\pos(540,1420)}UM ESCRITÓRIO
+Dialogue: 0,0:00:40.12,0:00:41.27,C,,0,0,0,,{\pos(540,1420)}TAMBÉM E POR
+Dialogue: 0,0:00:41.70,0:00:42.05,C,,0,0,0,,{\pos(540,1420)}FINAL
+Dialogue: 0,0:00:42.05,0:00:42.92,C,,0,0,0,,{\pos(540,1420)}O BANHEIRO
+Dialogue: 0,0:00:43.70,0:00:44.87,C,,0,0,0,,{\pos(540,1420)}SUPER ESPAÇOSO
+Dialogue: 0,0:00:44.87,0:00:45.92,C,,0,0,0,,{\pos(540,1420)}ATÉ PARA TOMAR
+Dialogue: 0,0:00:45.92,0:00:46.38,C,,0,0,0,,{\pos(540,1420)}BANHOZINHO
+Dialogue: 0,0:00:46.38,0:00:47.09,C,,0,0,0,,{\pos(540,1420)}AQUI AGORA E
+Dialogue: 0,0:00:47.55,0:00:47.97,C,,0,0,0,,{\pos(540,1420)}SE VOCÊ
+Dialogue: 0,0:00:47.97,0:00:48.38,C,,0,0,0,,{\pos(540,1420)}QUER MAIS
+Dialogue: 0,0:00:48.38,0:00:49.02,C,,0,0,0,,{\pos(540,1420)}INFORMAÇÕES
+Dialogue: 0,0:00:49.02,0:00:49.74,C,,0,0,0,,{\pos(540,1420)}QUE É UM
+Dialogue: 0,0:00:49.74,0:00:50.78,C,,0,0,0,,{\pos(540,1420)}FLUXO ASSIM
+Dialogue: 0,0:00:50.78,0:00:51.23,C,,0,0,0,,{\pos(540,1420)}COMO ESSE
+Dialogue: 0,0:00:51.23,0:00:51.77,C,,0,0,0,,{\pos(540,1420)}MEU CLIENTE
+Dialogue: 0,0:00:51.77,0:00:52.12,C,,0,0,0,,{\pos(540,1420)}COMPROU
+Dialogue: 0,0:00:52.12,0:00:52.98,C,,0,0,0,,{\pos(540,1420)}ME CHAMA AQUI
+Dialogue: 0,0:00:52.98,0:00:53.19,C,,0,0,0,,{\pos(540,1420)}QUE EU
+Dialogue: 0,0:00:53.19,0:00:53.73,C,,0,0,0,,{\pos(540,1420)}TE PASSO MAIS
+Dialogue: 0,0:00:53.73,0:00:54.20,C,,0,0,0,,{\pos(540,1420)}INFORMAÇÕES

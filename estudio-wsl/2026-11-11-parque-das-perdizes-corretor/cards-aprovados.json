@@ -1,0 +1,64 @@
+{
+  "job": "2026-11-11-parque-das-perdizes-corretor",
+  "regra_tempo": "cada efeito entra na palavra 'gatilho' (tempo de words.json); fundo troca no início da fala; saída do card 0,2s antes do card seguinte",
+  "falas": [
+    {"n": 1, "trecho": "gancho", "fundo": "g07 (piscina, centro)", "figurinha": false,
+     "efeitos": [
+       {"gatilho": "três", "tipo": "rotulo", "texto": "3 a 6 salários", "sfx": "whoosh"},
+       {"gatilho": "Barra", "tipo": "titulo", "texto": "Barra<br>Funda", "anim": "sobe com blur→nitido 0,4s", "sfx": "pop"}
+     ],
+     "realce_legenda": ["aluguel", "Barra Funda", "metrô"]},
+    {"n": 2, "fundo": "g09 (bosque/pergolado)", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "inicio-0.5", "tipo": "selo_entrada"},
+       {"gatilho": "Cury", "tipo": "carimbo", "cor": "musgo", "texto": "Cury", "sub": "lançamento", "sfx": "thud"}
+     ],
+     "realce_legenda": ["Perdizes", "Cury"]},
+    {"n": 3, "fundo": "g10 (mini quadra) com blur forte e escurecido; mapa por cima", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "estação", "tipo": "mapa", "desc": "linha verde desenhando da esquerda até um ponto terracota 'Palmeiras-Barra Funda' (Fraunces), selo pequeno no canto", "sfx": "whoosh"},
+       {"gatilho": "metrô", "tipo": "etiqueta", "texto": "metrô", "cor": "terracota", "sfx": "pop"},
+       {"gatilho": "trem", "tipo": "etiqueta", "texto": "trem", "cor": "verde", "sfx": "pop"},
+       {"gatilho": "rodoviária", "tipo": "etiqueta", "texto": "rodoviária", "cor": "terracota", "sfx": "pop"}
+     ],
+     "realce_legenda": ["Palmeiras", "trem", "rodoviária"]},
+    {"n": 4, "fundo": "creme #efe9dc liso", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "planta", "tipo": "planta", "desc": "p3.jpg recortada na planta (sem as notas), em card arredondado no topo, revelando com clip-path de cima pra baixo 1,2s", "sfx": "whoosh"},
+       {"gatilho": "um", "tipo": "etiqueta", "texto": "1 e 2 dorms", "cor": "verde", "sfx": "pop"},
+       {"gatilho": "terraço", "tipo": "etiqueta", "texto": "terraço", "cor": "terracota", "sfx": "pop"},
+       {"gatilho": "suíte", "tipo": "etiqueta", "texto": "suíte", "cor": "verde", "sfx": "pop"}
+     ],
+     "obs": "legenda nesta fala em musgo #2c3f22 sem sombra (fundo claro)",
+     "realce_legenda": ["dois dormitórios", "terraço", "suíte"]},
+    {"n": 5, "trecho": "condomínio (créditos de cinema)", "figurinha": true,
+     "fundo_por_item": {"piscina": "g07", "beach tennis": "g03 x0=780", "sauna": "g11", "academia": "g13 x0=800", "pet place": "g05", "churrasqueira": "g04 x0=900"},
+     "efeitos": [
+       {"gatilho": "condomínio", "tipo": "rotulo", "texto": "no condomínio", "sfx": "whoosh"},
+       {"gatilho": "cada item", "tipo": "lista_cinema", "desc": "item atual Fraunces 140px creme no centro do topo; anterior sobe e esmaece pra 38% em 64px; foto troca em corte seco no item; vinheta escura + tarjas gradiente em cima/embaixo; SEM fundo nos textos", "sfx": "tique baixo por item"}
+     ],
+     "realce_legenda": ["piscina", "sauna", "churrasqueira"]},
+    {"n": 6, "fundo": "g08 (ipê + playground)", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "Parque", "tipo": "pino", "desc": "pino verde cai com bounce + 'Parque da Água Branca' Fraunces 90px creme, 'na região' rótulo Barlow acima", "sfx": "pop"}
+     ],
+     "realce_legenda": ["Água Branca"]},
+    {"n": 7, "fundo": "g02 (redário) escurecido", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "aluguel", "tipo": "texto", "desc": "'aluguel' Fraunces 130px creme, risco terracota atravessa", "sfx": "whoosh"},
+       {"gatilho": "troca", "tipo": "texto", "desc": "flash branco 2 frames + 'parcela' substitui 'aluguel'", "sfx": "moeda"},
+       {"gatilho": "Não", "tipo": "carimbo", "cor": "terracota", "texto": "troca,", "sub": "não soma", "sfx": "thud"}
+     ],
+     "realce_legenda": ["troca", "não soma"]},
+    {"n": 8, "fundo": "g12 (salão de festas)", "figurinha": true,
+     "efeitos": [
+       {"gatilho": "vendas", "tipo": "carimbo", "cor": "terracota", "texto": "Vendas abertas", "sfx": "thud"}
+     ],
+     "realce_legenda": ["abrir"]},
+    {"n": 9, "trecho": "CTA", "fundo": "g05 (pet) escurecido 55%", "figurinha": "balao_creme_Perdizes",
+     "efeitos": [
+       {"gatilho": "Comenta", "tipo": "cta", "desc": "'Comenta' Fraunces 100 creme + bloco terracota 'Perdizes' 120px rotate(-2deg) pulsando 1x (scale 1.05) + 'que eu faço a sua simulação' itálico 54px; Figurinha vira creme 'Perdizes' com pop; selo do fim no canto inferior direito", "sfx": "ding"}
+     ],
+     "realce_legenda": ["PERDIZES"]}
+  ]
+}

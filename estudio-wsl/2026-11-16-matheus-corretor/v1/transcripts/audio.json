@@ -1,0 +1,974 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/v1/audio.wav",
+  "source_sig": "1579732:1794867472314866921",
+  "source_sha256": "9c7ae19c43459cb682f57135325637b49113344273a6e9548dee1ef6a8f16722",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 49.364,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Tá",
+      "start": 0.0,
+      "end": 0.16,
+      "prob": 0.983
+    },
+    {
+      "text": "cansado",
+      "start": 0.16,
+      "end": 0.62,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 0.62,
+      "end": 0.72,
+      "prob": 1.0
+    },
+    {
+      "text": "pagar",
+      "start": 0.72,
+      "end": 0.98,
+      "prob": 1.0
+    },
+    {
+      "text": "aluguel",
+      "start": 0.98,
+      "end": 1.44,
+      "prob": 0.996
+    },
+    {
+      "text": "de",
+      "start": 1.44,
+      "end": 1.56,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 1.56,
+      "end": 1.66,
+      "prob": 0.999
+    },
+    {
+      "text": "imóvel",
+      "start": 1.66,
+      "end": 1.92,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 1.92,
+      "end": 2.06,
+      "prob": 1.0
+    },
+    {
+      "text": "não",
+      "start": 2.06,
+      "end": 2.18,
+      "prob": 1.0
+    },
+    {
+      "text": "é",
+      "start": 2.18,
+      "end": 2.34,
+      "prob": 1.0
+    },
+    {
+      "text": "seu?",
+      "start": 2.34,
+      "end": 2.6,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 2.99,
+      "end": 3.04,
+      "prob": 0.894
+    },
+    {
+      "text": "fica",
+      "start": 3.04,
+      "end": 3.28,
+      "prob": 0.954
+    },
+    {
+      "text": "até",
+      "start": 3.28,
+      "end": 3.44,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 3.44,
+      "end": 3.52,
+      "prob": 1.0
+    },
+    {
+      "text": "final",
+      "start": 3.52,
+      "end": 3.62,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 3.62,
+      "end": 3.82,
+      "prob": 0.989
+    },
+    {
+      "text": "vídeo",
+      "start": 3.82,
+      "end": 4.08,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 4.08,
+      "end": 4.2,
+      "prob": 0.946
+    },
+    {
+      "text": "eu",
+      "start": 4.2,
+      "end": 4.26,
+      "prob": 1.0
+    },
+    {
+      "text": "vou",
+      "start": 4.26,
+      "end": 4.34,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 4.34,
+      "end": 4.44,
+      "prob": 1.0
+    },
+    {
+      "text": "mostrar",
+      "start": 4.44,
+      "end": 4.86,
+      "prob": 1.0
+    },
+    {
+      "text": "como",
+      "start": 4.86,
+      "end": 5.06,
+      "prob": 0.951
+    },
+    {
+      "text": "você",
+      "start": 5.06,
+      "end": 5.3,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue",
+      "start": 5.3,
+      "end": 5.94,
+      "prob": 1.0
+    },
+    {
+      "text": "comprar",
+      "start": 6.346,
+      "end": 6.6,
+      "prob": 0.982
+    },
+    {
+      "text": "um",
+      "start": 6.6,
+      "end": 6.72,
+      "prob": 0.898
+    },
+    {
+      "text": "imóvel",
+      "start": 6.72,
+      "end": 7.1,
+      "prob": 1.0
+    },
+    {
+      "text": "100%",
+      "start": 7.1,
+      "end": 8.06,
+      "prob": 0.996
+    },
+    {
+      "text": "financiado.",
+      "start": 8.06,
+      "end": 8.88,
+      "prob": 0.999
+    },
+    {
+      "text": "Matheus,",
+      "start": 9.218,
+      "end": 9.5,
+      "prob": 0.963
+    },
+    {
+      "text": "eu",
+      "start": 9.56,
+      "end": 9.6,
+      "prob": 1.0
+    },
+    {
+      "text": "tenho",
+      "start": 9.6,
+      "end": 9.72,
+      "prob": 1.0
+    },
+    {
+      "text": "uma",
+      "start": 9.72,
+      "end": 9.9,
+      "prob": 1.0
+    },
+    {
+      "text": "renda",
+      "start": 9.9,
+      "end": 10.1,
+      "prob": 0.992
+    },
+    {
+      "text": "de",
+      "start": 10.1,
+      "end": 10.22,
+      "prob": 1.0
+    },
+    {
+      "text": "R$4708",
+      "start": 10.22,
+      "end": 11.24,
+      "prob": 0.786
+    },
+    {
+      "text": "mil.",
+      "start": 11.24,
+      "end": 11.54,
+      "prob": 0.912
+    },
+    {
+      "text": "Consegui",
+      "start": 11.82,
+      "end": 12.14,
+      "prob": 0.723
+    },
+    {
+      "text": "comprar?",
+      "start": 12.14,
+      "end": 12.42,
+      "prob": 0.999
+    },
+    {
+      "text": "Consegue",
+      "start": 12.6,
+      "end": 13.02,
+      "prob": 0.982
+    },
+    {
+      "text": "sim.",
+      "start": 13.02,
+      "end": 13.28,
+      "prob": 0.98
+    },
+    {
+      "text": "parcelinhas",
+      "start": 13.774,
+      "end": 14.325,
+      "prob": 0.86
+    },
+    {
+      "text": "iniciais",
+      "start": 14.325,
+      "end": 14.825,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 14.825,
+      "end": 14.925,
+      "prob": 0.999
+    },
+    {
+      "text": "apenas",
+      "start": 14.925,
+      "end": 15.265,
+      "prob": 1.0
+    },
+    {
+      "text": "350",
+      "start": 15.63,
+      "end": 16.385,
+      "prob": 0.328
+    },
+    {
+      "text": "reais,",
+      "start": 16.385,
+      "end": 16.925,
+      "prob": 0.997
+    },
+    {
+      "text": "tá?",
+      "start": 17.165,
+      "end": 17.205,
+      "prob": 0.952
+    },
+    {
+      "text": "Com",
+      "start": 17.305,
+      "end": 17.365,
+      "prob": 0.955
+    },
+    {
+      "text": "a",
+      "start": 17.365,
+      "end": 17.465,
+      "prob": 1.0
+    },
+    {
+      "text": "Caixa",
+      "start": 17.465,
+      "end": 17.625,
+      "prob": 0.995
+    },
+    {
+      "text": "Econômica",
+      "start": 17.625,
+      "end": 17.965,
+      "prob": 0.885
+    },
+    {
+      "text": "Federal,",
+      "start": 17.965,
+      "end": 18.285,
+      "prob": 1.0
+    },
+    {
+      "text": "onde",
+      "start": 18.732,
+      "end": 18.865,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 18.865,
+      "end": 19.105,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 19.105,
+      "end": 19.225,
+      "prob": 0.998
+    },
+    {
+      "text": "financiar",
+      "start": 19.225,
+      "end": 19.645,
+      "prob": 0.998
+    },
+    {
+      "text": "100%",
+      "start": 19.645,
+      "end": 20.325,
+      "prob": 0.998
+    },
+    {
+      "text": "do",
+      "start": 20.325,
+      "end": 20.545,
+      "prob": 0.999
+    },
+    {
+      "text": "seu",
+      "start": 20.545,
+      "end": 20.725,
+      "prob": 1.0
+    },
+    {
+      "text": "imóvel",
+      "start": 20.725,
+      "end": 21.165,
+      "prob": 1.0
+    },
+    {
+      "text": "podendo",
+      "start": 21.568,
+      "end": 21.865,
+      "prob": 0.55
+    },
+    {
+      "text": "colocar",
+      "start": 21.865,
+      "end": 22.305,
+      "prob": 1.0
+    },
+    {
+      "text": "aí",
+      "start": 22.305,
+      "end": 22.465,
+      "prob": 0.966
+    },
+    {
+      "text": "até",
+      "start": 22.465,
+      "end": 22.645,
+      "prob": 0.998
+    },
+    {
+      "text": "3",
+      "start": 22.645,
+      "end": 22.985,
+      "prob": 0.906
+    },
+    {
+      "text": "pessoas",
+      "start": 22.985,
+      "end": 23.485,
+      "prob": 1.0
+    },
+    {
+      "text": "dentro",
+      "start": 23.485,
+      "end": 23.745,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 23.745,
+      "end": 23.945,
+      "prob": 1.0
+    },
+    {
+      "text": "mesmo",
+      "start": 23.945,
+      "end": 24.225,
+      "prob": 1.0
+    },
+    {
+      "text": "financiamento",
+      "start": 24.225,
+      "end": 25.025,
+      "prob": 1.0
+    },
+    {
+      "text": "então",
+      "start": 25.471,
+      "end": 25.585,
+      "prob": 0.218
+    },
+    {
+      "text": "é",
+      "start": 25.585,
+      "end": 25.705,
+      "prob": 0.992
+    },
+    {
+      "text": "isso",
+      "start": 25.705,
+      "end": 25.845,
+      "prob": 1.0
+    },
+    {
+      "text": "mesmo,",
+      "start": 25.845,
+      "end": 26.125,
+      "prob": 1.0
+    },
+    {
+      "text": "aproveita",
+      "start": 26.425,
+      "end": 26.885,
+      "prob": 0.998
+    },
+    {
+      "text": "essa",
+      "start": 26.885,
+      "end": 27.025,
+      "prob": 0.999
+    },
+    {
+      "text": "oportunidade",
+      "start": 27.025,
+      "end": 27.745,
+      "prob": 1.0
+    },
+    {
+      "text": "entradinha",
+      "start": 27.745,
+      "end": 28.585,
+      "prob": 0.931
+    },
+    {
+      "text": "de",
+      "start": 28.585,
+      "end": 28.845,
+      "prob": 0.969
+    },
+    {
+      "text": "apenas",
+      "start": 28.845,
+      "end": 29.185,
+      "prob": 1.0
+    },
+    {
+      "text": "500",
+      "start": 29.185,
+      "end": 29.705,
+      "prob": 0.993
+    },
+    {
+      "text": "reais,",
+      "start": 29.705,
+      "end": 30.165,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 30.55,
+      "end": 30.625,
+      "prob": 1.0
+    },
+    {
+      "text": "restante",
+      "start": 30.625,
+      "end": 31.085,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 31.085,
+      "end": 31.205,
+      "prob": 0.992
+    },
+    {
+      "text": "consultora",
+      "start": 31.205,
+      "end": 31.665,
+      "prob": 0.898
+    },
+    {
+      "text": "financia",
+      "start": 31.665,
+      "end": 32.165,
+      "prob": 0.985
+    },
+    {
+      "text": "pra",
+      "start": 32.165,
+      "end": 32.305,
+      "prob": 0.879
+    },
+    {
+      "text": "você",
+      "start": 32.305,
+      "end": 32.545,
+      "prob": 0.995
+    },
+    {
+      "text": "juntamente",
+      "start": 32.545,
+      "end": 33.045,
+      "prob": 0.987
+    },
+    {
+      "text": "com",
+      "start": 33.045,
+      "end": 33.225,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 33.225,
+      "end": 33.325,
+      "prob": 1.0
+    },
+    {
+      "text": "Caixa,",
+      "start": 33.325,
+      "end": 33.665,
+      "prob": 0.896
+    },
+    {
+      "text": "beleza?",
+      "start": 34.013,
+      "end": 34.165,
+      "prob": 1.0
+    },
+    {
+      "text": "O",
+      "start": 34.66,
+      "end": 34.725,
+      "prob": 0.618
+    },
+    {
+      "text": "apartamento",
+      "start": 34.725,
+      "end": 35.305,
+      "prob": 0.999
+    },
+    {
+      "text": "são",
+      "start": 35.305,
+      "end": 35.605,
+      "prob": 0.938
+    },
+    {
+      "text": "5",
+      "start": 35.605,
+      "end": 36.025,
+      "prob": 0.935
+    },
+    {
+      "text": "cômodos,",
+      "start": 36.025,
+      "end": 36.545,
+      "prob": 0.998
+    },
+    {
+      "text": "conta",
+      "start": 36.859,
+      "end": 37.065,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 37.065,
+      "end": 37.245,
+      "prob": 0.999
+    },
+    {
+      "text": "piscina",
+      "start": 37.245,
+      "end": 37.745,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 38.066,
+      "end": 38.225,
+      "prob": 0.009
+    },
+    {
+      "text": "infraestrutura",
+      "start": 38.225,
+      "end": 38.785,
+      "prob": 0.977
+    },
+    {
+      "text": "completa",
+      "start": 38.785,
+      "end": 39.405,
+      "prob": 1.0
+    },
+    {
+      "text": "Onde",
+      "start": 39.405,
+      "end": 40.005,
+      "prob": 0.653
+    },
+    {
+      "text": "você",
+      "start": 40.005,
+      "end": 40.285,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 40.285,
+      "end": 40.445,
+      "prob": 0.999
+    },
+    {
+      "text": "estar",
+      "start": 40.445,
+      "end": 40.605,
+      "prob": 0.928
+    },
+    {
+      "text": "localizado",
+      "start": 40.605,
+      "end": 41.445,
+      "prob": 0.992
+    },
+    {
+      "text": "em",
+      "start": 41.445,
+      "end": 41.605,
+      "prob": 0.636
+    },
+    {
+      "text": "uma",
+      "start": 41.605,
+      "end": 41.725,
+      "prob": 0.999
+    },
+    {
+      "text": "das",
+      "start": 41.725,
+      "end": 41.885,
+      "prob": 0.997
+    },
+    {
+      "text": "melhores",
+      "start": 41.885,
+      "end": 42.165,
+      "prob": 0.998
+    },
+    {
+      "text": "regiões",
+      "start": 42.165,
+      "end": 42.585,
+      "prob": 0.979
+    },
+    {
+      "text": "de",
+      "start": 42.585,
+      "end": 42.705,
+      "prob": 0.983
+    },
+    {
+      "text": "São",
+      "start": 42.705,
+      "end": 42.825,
+      "prob": 0.998
+    },
+    {
+      "text": "Paulo",
+      "start": 42.825,
+      "end": 43.185,
+      "prob": 1.0
+    },
+    {
+      "text": "Próximo",
+      "start": 43.779,
+      "end": 44.105,
+      "prob": 0.889
+    },
+    {
+      "text": "a",
+      "start": 44.105,
+      "end": 44.685,
+      "prob": 0.769
+    },
+    {
+      "text": "Allianz",
+      "start": 44.685,
+      "end": 45.045,
+      "prob": 0.959
+    },
+    {
+      "text": "Parques",
+      "start": 45.045,
+      "end": 45.425,
+      "prob": 0.824
+    },
+    {
+      "text": "Próximo",
+      "start": 45.746,
+      "end": 46.045,
+      "prob": 0.983
+    },
+    {
+      "text": "a",
+      "start": 46.045,
+      "end": 46.045,
+      "prob": 0.46
+    },
+    {
+      "text": "Metrô",
+      "start": 46.045,
+      "end": 46.385,
+      "prob": 0.9
+    },
+    {
+      "text": "Barra",
+      "start": 46.385,
+      "end": 46.625,
+      "prob": 0.899
+    },
+    {
+      "text": "Funda",
+      "start": 46.625,
+      "end": 47.085,
+      "prob": 0.986
+    },
+    {
+      "text": "E",
+      "start": 47.565,
+      "end": 47.685,
+      "prob": 0.998
+    },
+    {
+      "text": "fácil",
+      "start": 47.685,
+      "end": 48.105,
+      "prob": 0.819
+    },
+    {
+      "text": "acesso",
+      "start": 48.105,
+      "end": 48.405,
+      "prob": 0.984
+    },
+    {
+      "text": "a",
+      "start": 48.405,
+      "end": 48.525,
+      "prob": 0.815
+    },
+    {
+      "text": "Marginal",
+      "start": 48.525,
+      "end": 48.885,
+      "prob": 0.979
+    },
+    {
+      "text": "também",
+      "start": 48.885,
+      "end": 49.165,
+      "prob": 0.997
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Tá cansado de pagar aluguel de um imóvel que não é seu?"
+    },
+    {
+      "start": 2.99,
+      "end": 4.86,
+      "text": "Então fica até o final desse vídeo que eu vou te mostrar"
+    },
+    {
+      "start": 4.86,
+      "end": 8.88,
+      "text": "como você consegue comprar um imóvel 100% financiado."
+    },
+    {
+      "start": 9.218,
+      "end": 11.54,
+      "text": "Matheus, eu tenho uma renda de R$4708 mil."
+    },
+    {
+      "start": 11.82,
+      "end": 13.28,
+      "text": "Consegui comprar? Consegue sim."
+    },
+    {
+      "start": 13.774,
+      "end": 15.265,
+      "text": "parcelinhas iniciais de apenas"
+    },
+    {
+      "start": 15.63,
+      "end": 17.205,
+      "text": "350 reais, tá?"
+    },
+    {
+      "start": 17.305,
+      "end": 19.225,
+      "text": "Com a Caixa Econômica Federal, onde você vai"
+    },
+    {
+      "start": 19.225,
+      "end": 21.165,
+      "text": "financiar 100% do seu imóvel"
+    },
+    {
+      "start": 21.568,
+      "end": 23.485,
+      "text": "podendo colocar aí até 3 pessoas"
+    },
+    {
+      "start": 23.485,
+      "end": 25.025,
+      "text": "dentro do mesmo financiamento"
+    },
+    {
+      "start": 25.471,
+      "end": 27.745,
+      "text": "então é isso mesmo, aproveita essa oportunidade"
+    },
+    {
+      "start": 27.745,
+      "end": 29.185,
+      "text": "entradinha de apenas"
+    },
+    {
+      "start": 29.185,
+      "end": 31.205,
+      "text": "500 reais, o restante a"
+    },
+    {
+      "start": 31.205,
+      "end": 33.325,
+      "text": "consultora financia pra você juntamente com a"
+    },
+    {
+      "start": 33.325,
+      "end": 35.305,
+      "text": "Caixa, beleza? O apartamento"
+    },
+    {
+      "start": 35.305,
+      "end": 37.245,
+      "text": "são 5 cômodos, conta com"
+    },
+    {
+      "start": 37.245,
+      "end": 37.745,
+      "text": "piscina"
+    },
+    {
+      "start": 38.066,
+      "end": 39.405,
+      "text": "a infraestrutura completa"
+    },
+    {
+      "start": 39.405,
+      "end": 43.185,
+      "text": "Onde você vai estar localizado em uma das melhores regiões de São Paulo"
+    },
+    {
+      "start": 43.779,
+      "end": 45.425,
+      "text": "Próximo a Allianz Parques"
+    },
+    {
+      "start": 45.746,
+      "end": 47.085,
+      "text": "Próximo a Metrô Barra Funda"
+    },
+    {
+      "start": 47.565,
+      "end": 49.165,
+      "text": "E fácil acesso a Marginal também"
+    }
+  ],
+  "prompt": "",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -18.7
+    ],
+    "noise_db": -24.2,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 16
+  },
+  "timing": {
+    "audio_s": 0.37,
+    "whisper_s": 196.57,
+    "total_s": 196.96
+  },
+  "voice_seconds": 44.11
+}

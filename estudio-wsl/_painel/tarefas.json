@@ -1,0 +1,44 @@
+{
+  "perdizes-roteiro-v2": {
+    "quem": "Ian",
+    "oque": "Roteiro novo Parque das Perdizes: linha imovel pronto + moveis/escritorio imaginarios em 3D",
+    "espera": "Felipe conversar com o Ian",
+    "feito": false,
+    "atualizado": "12/11 12:40"
+  },
+  "floyd-midia7": {
+    "quem": "Lucão",
+    "oque": "Floyd: proposta com as 9 mídias prontas + mídia 7 (foto no decorado)",
+    "espera": "Lucão abrir o chat e montar a proposta; Felipe pedir a foto ao Floyd",
+    "feito": false,
+    "atualizado": "12/11 22:00"
+  },
+  "kit-floyd": {
+    "quem": "Lucão",
+    "oque": "Proposta comercial do Floyd (PDF, 6 páginas) em Downloads/Floyd-Kit-Captacao.pdf",
+    "espera": "Felipe aprovar, passar valor do pacote e pedir a foto do Floyd no decorado",
+    "feito": false,
+    "atualizado": "13/11 13:29"
+  },
+  "kit-matheus": {
+    "quem": "Lucão",
+    "oque": "Kit de Captação do Matheus (PDF, 6 páginas) em Downloads/Matheus-Kit-Captacao.pdf",
+    "espera": "Felipe aprovar; decidir valores em branco nos posts; @ do Matheus",
+    "feito": false,
+    "atualizado": "17/11 01:07"
+  },
+  "floyd-10-corretores": {
+    "quem": "Ian",
+    "oque": "Guia de gravação dos 10 corretores (molde 4 blocos) aprovado; Felipe grava no stand",
+    "espera": "",
+    "feito": true,
+    "atualizado": "25/11 17:55"
+  },
+  "kit-lancamento-v3": {
+    "quem": "Lucão",
+    "oque": "Kit Lançamento novo (10 mídias, R$ 1.300), exemplo Matheus: Downloads/Kit-Lancamento-10-Midias-Matheus.pdf",
+    "espera": "Felipe aprovar o PDF",
+    "feito": false,
+    "atualizado": "01/12 19:40"
+  }
+}

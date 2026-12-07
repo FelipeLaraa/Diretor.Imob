@@ -1,0 +1,76 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/r1/edit/fala.mp4",
+  "source_sig": "24509986:1794514202813619612",
+  "stem": "fala",
+  "duration": 22.846,
+  "noise_db": -25.0,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      4.313
+    ],
+    [
+      4.71,
+      9.436
+    ],
+    [
+      9.797,
+      12.02
+    ],
+    [
+      12.335,
+      19.873
+    ],
+    [
+      20.127,
+      20.845
+    ],
+    [
+      21.216,
+      22.588
+    ]
+  ],
+  "silences": [
+    [
+      4.313,
+      4.71
+    ],
+    [
+      9.436,
+      9.797
+    ],
+    [
+      12.02,
+      12.335
+    ],
+    [
+      19.873,
+      20.127
+    ],
+    [
+      20.845,
+      21.216
+    ],
+    [
+      22.588,
+      22.846
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -19.5,
+      -21.6
+    ],
+    "mix_db": -20.7,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -39.1,
+    "noise_peak_db": -26.3,
+    "speech_db": -19.0,
+    "threshold_db": -25.0
+  }
+}

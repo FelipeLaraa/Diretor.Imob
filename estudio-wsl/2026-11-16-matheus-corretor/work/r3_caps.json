@@ -1,0 +1,406 @@
+{
+ "caps": [
+  {
+   "lines": [
+    [
+     "ENTRADA"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.0,
+   "last": 0.72,
+   "show": 0,
+   "hide": 0.72
+  },
+  {
+   "lines": [
+    [
+     "R$ 800"
+    ],
+    [
+     "VOCÊ",
+     "VAI"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 0.72,
+   "last": 1.78,
+   "show": 0.72,
+   "hide": 1.78
+  },
+  {
+   "lines": [
+    [
+     "MORAR",
+     "DO",
+     "LADO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 1.78,
+   "last": 2.2,
+   "show": 1.78,
+   "hide": 2.2
+  },
+  {
+   "lines": [
+    [
+     "DO",
+     "PARQUE"
+    ],
+    [
+     "VILLA-LOBOS"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 2.2,
+   "last": 3.16,
+   "show": 2.2,
+   "hide": 3.16
+  },
+  {
+   "lines": [
+    [
+     "INFRAESTRUTURA"
+    ],
+    [
+     "TOP",
+     "ONDE"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 3.22,
+   "last": 4.62,
+   "show": 3.16,
+   "hide": 4.62
+  },
+  {
+   "lines": [
+    [
+     "VOCÊ",
+     "VAI",
+     "TER"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 4.62,
+   "last": 5.18,
+   "show": 4.62,
+   "hide": 5.18
+  },
+  {
+   "lines": [
+    [
+     "QUADRA"
+    ],
+    [
+     "DE",
+     "BEACH"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 5.18,
+   "last": 5.82,
+   "show": 5.18,
+   "hide": 5.82
+  },
+  {
+   "lines": [
+    [
+     "TENNIS"
+    ],
+    [
+     "ACADEMIA"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 5.82,
+   "last": 6.96,
+   "show": 5.82,
+   "hide": 7.14
+  },
+  {
+   "lines": [
+    [
+     "TEM",
+     "DUAS"
+    ],
+    [
+     "PISCINAS"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 7.42,
+   "last": 8.76,
+   "show": 7.22,
+   "hide": 8.780000000000001
+  },
+  {
+   "lines": [
+    [
+     "O",
+     "MELHOR",
+     "DE"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 8.98,
+   "last": 9.58,
+   "show": 8.780000000000001,
+   "hide": 9.58
+  },
+  {
+   "lines": [
+    [
+     "TUDO",
+     "AINDA",
+     "TEM"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 9.58,
+   "last": 10.58,
+   "show": 9.58,
+   "hide": 10.58
+  },
+  {
+   "lines": [
+    [
+     "UMA",
+     "BICICLETA"
+    ],
+    [
+     "ELÉTRICA"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 10.58,
+   "last": 11.82,
+   "show": 10.58,
+   "hide": 11.82
+  },
+  {
+   "lines": [
+    [
+     "QUE",
+     "FAZ",
+     "PARTE"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 11.82,
+   "last": 12.52,
+   "show": 11.82,
+   "hide": 12.52
+  },
+  {
+   "lines": [
+    [
+     "DO"
+    ],
+    [
+     "CONDOMÍNIO",
+     "A"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 12.52,
+   "last": 13.32,
+   "show": 12.52,
+   "hide": 13.32
+  },
+  {
+   "lines": [
+    [
+     "ENTRADA"
+    ],
+    [
+     "DE",
+     "APENAS"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 13.32,
+   "last": 14.2,
+   "show": 13.32,
+   "hide": 14.2
+  },
+  {
+   "lines": [
+    [
+     "R$ 800"
+    ],
+    [
+     "CONDOMÍNIO"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 14.2,
+   "last": 15.46,
+   "show": 14.2,
+   "hide": 15.46
+  },
+  {
+   "lines": [
+    [
+     "COMPLETO",
+     "E",
+     "UMA"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 15.46,
+   "last": 16.54,
+   "show": 15.46,
+   "hide": 16.54
+  },
+  {
+   "lines": [
+    [
+     "DAS",
+     "MELHORES"
+    ],
+    [
+     "LOCALIZAÇÕES"
+    ]
+   ],
+   "key": [
+    1,
+    0
+   ],
+   "first": 16.54,
+   "last": 17.78,
+   "show": 16.54,
+   "hide": 17.78
+  },
+  {
+   "lines": [
+    [
+     "DE",
+     "SÃO",
+     "PAULO"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 17.78,
+   "last": 18.6,
+   "show": 17.78,
+   "hide": 18.6
+  },
+  {
+   "lines": [
+    [
+     "VAI",
+     "PERDER"
+    ],
+    [
+     "TEMPO?"
+    ]
+   ],
+   "key": [
+    0,
+    1
+   ],
+   "first": 18.7,
+   "last": 19.38,
+   "show": 18.6,
+   "hide": 19.38
+  },
+  {
+   "lines": [
+    [
+     "NÃO",
+     "VAI",
+     "NÉ?"
+    ]
+   ],
+   "key": [
+    0,
+    0
+   ],
+   "first": 19.52,
+   "last": 20.04,
+   "show": 19.38,
+   "hide": 20.04
+  },
+  {
+   "lines": [
+    [
+     "ENTÃO",
+     "ME",
+     "CHAMA"
+    ]
+   ],
+   "key": [
+    0,
+    2
+   ],
+   "first": 20.16,
+   "last": 20.7,
+   "show": 20.04,
+   "hide": 20.88
+  }
+ ],
+ "log": [
+  "Allianz Parques -> Parque",
+  "Vila Lobos -> Villa-Lobos"
+ ]
+}

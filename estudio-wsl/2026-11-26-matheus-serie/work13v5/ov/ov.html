@@ -1,0 +1,400 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Oswald;src:url(Oswald.ttf);font-weight:200 700}
+@font-face{font-family:'Barlow Condensed';src:url(BarlowCondensed-Bold.ttf);font-weight:700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;background:#EFE6D3;overflow:hidden}
+#cam{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;perspective:1700px;perspective-origin:540px 900px;background:#EFE6D3}
+#sheet{position:absolute;left:0;top:0;width:1px;height:1px;transform-origin:0 0;transform-style:preserve-3d}
+#paper{position:absolute;left:-1500px;top:-1500px;width:7000px;height:8200px;background:url(paper.png),radial-gradient(ellipse at 30% 20%,#F4ECDB 0%,#EFE6D3 45%,#E7DCC5 100%);background-color:#EFE6D3}
+#light{position:absolute;left:-1500px;top:-1500px;width:7000px;height:8200px;background:linear-gradient(135deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,0) 45%,rgba(60,40,20,.12) 100%)}
+#map{position:absolute;left:-1500px;top:-1500px}
+#hud{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#dark{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(27,25,24,.22) 0,rgba(27,25,24,0) 14%,rgba(27,25,24,0) 60%,rgba(27,25,24,.5) 68%,rgba(27,25,24,.58) 80%,rgba(27,25,24,.2) 90%,rgba(27,25,24,.1) 100%)}
+#vig{position:absolute;left:0;top:0;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 60%,rgba(20,14,8,.2) 100%)}
+#sheen{position:absolute;left:0;top:0;width:1080px;height:1920px;background:linear-gradient(180deg,rgba(255,255,255,.35) 0,rgba(255,255,255,0) 60%);opacity:0}
+.abs{position:absolute;will-change:transform,opacity}
+#leg{left:120px;width:840px;text-align:center;font:700 96px/1.04 Oswald;text-transform:uppercase;color:#fff;text-shadow:0 8px 18px rgba(0,0,0,.6),0 3px 4px rgba(0,0,0,.85)}
+#leg .kw{color:#FF5233}
+text{font-family:Oswald;font-weight:700}
+.bc{font-family:'Barlow Condensed';font-weight:700}
+#tc{left:120px;top:240px;width:840px;height:400px;border-radius:24px;background:#FFF8E8;border:6px solid #1B1918;box-shadow:10px 12px 0 rgba(27,25,24,.88);overflow:hidden}
+#tc .lab{position:absolute;left:0;top:0;width:100%;height:58px;background:#2A1A13;color:#FFF1DC;font:700 33px/58px 'Barlow Condensed';letter-spacing:.22em;text-align:center;text-transform:uppercase;display:flex;align-items:center;justify-content:center;gap:22px;white-space:nowrap}
+#tc .lab .pips{display:flex;gap:10px}
+#tc .lab .pips i{display:block;width:28px;height:28px;border:4px solid #FFF1DC;border-radius:7px;background:transparent}
+#tc .lab .pips i.on{background:#FF5233;border-color:#FF5233}
+#tc .lab b{display:block;min-width:84px;text-align:left;color:#FF5233;letter-spacing:.1em}
+.st{position:absolute;left:0;top:58px;width:100%;height:336px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+.st>*{will-change:transform,opacity}
+.os{font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1;white-space:nowrap}
+.es{color:#2A1A13}.tm{color:#FF5233}.gr{color:#9C9484}
+.bc2{font-family:'Barlow Condensed';font-weight:700;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;color:#2A1A13}
+</style></head><body>
+<div id="cam"><div id="sheet">
+ <div id="paper"></div>
+ <svg id="map" width="7000" height="8200" viewBox="-1500 -1500 7000 8200" style="overflow:visible">
+  <defs id="defs">
+   <radialGradient id="halo"><stop offset="0" stop-color="#FF5233" stop-opacity=".5"/><stop offset="1" stop-color="#FF5233" stop-opacity="0"/></radialGradient>
+   <radialGradient id="glow"><stop offset="0" stop-color="#FFF8E4" stop-opacity=".95"/><stop offset=".35" stop-color="#FFD98A" stop-opacity=".6"/><stop offset="1" stop-color="#FF5233" stop-opacity="0"/></radialGradient>
+   <filter id="ds" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#2A1A13" flood-opacity=".35"/></filter>
+   <filter id="tsl" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".22"/></filter>
+   <clipPath id="clipT"><rect id="clipTR" x="-300" y="900" width="0" height="600"/></clipPath>
+  </defs>
+  <g id="world">
+   <path id="pt0" fill="none" stroke="#FF5233" stroke-width="26" stroke-linecap="round" opacity=".14"/>
+   <path id="pt" fill="none" stroke="#FF5233" stroke-width="26" stroke-linecap="round"/>
+   <g id="minorsG"></g>
+   <g id="houseA"><circle id="haloA" cx="140" cy="1600" r="210" fill="url(#halo)" opacity="0"/><g transform="translate(40,1616) scale(.72)"><g class="ii" id="hA"></g></g>
+    <g class="ef" data-xl="55" data-xr="235"><g id="plA"><rect x="20" y="1420" width="250" height="76" rx="10" fill="#1B1918"/><text class="wt" x="145" y="1480" font-size="56" fill="#FF5233" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" letter-spacing="4">ALUGUEL</text></g></g></g>
+   <g id="ghosts"></g>
+   <g id="blds"></g>
+   <g id="extras"></g>
+  </g>
+  <g id="ctaG" filter="url(#tsl)"><g id="cl1"><text class="wt" id="ct1" x="0" y="0" font-size="140" fill="#2A1A13" text-anchor="middle" font-family="Oswald" font-weight="700">COMENTA</text></g><g id="cl2"><text class="wt" id="ct2" x="0" y="0" font-size="220" fill="#FF5233" text-anchor="middle" font-family="Oswald" font-weight="700">FLIP</text></g><g id="cl3"><text class="wt bc" id="ct3" x="0" y="0" font-size="88" fill="#2A1A13" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" letter-spacing="3">que eu te mostro como</text></g></g>
+  <g id="fw"></g>
+  <g id="stick"></g>
+ </svg>
+<div id="light"></div>
+</div></div>
+<div id="vig"></div><div id="sheen"></div><div id="dark"></div>
+<div id="hud">
+ <div id="tc" class="abs"><div class="lab"><span>DEGRAU</span><span class="pips"><i></i><i></i><i></i><i></i></span><b id="cnt">0/4</b></div>
+  <div class="st" id="s1"><div class="bc2 tx" style="font-size:62px;margin-bottom:10px">SAI DO ALUGUEL E</div><div class="os tm tx" id="k1" style="font-size:140px">SOBE DE APÊ</div></div>
+  <div class="st" id="s2"><div class="bc2 tx" style="font-size:64px;margin-bottom:6px">ISSO TEM NOME</div><div class="os tm tx" id="k2" style="font-size:150px">HOUSE FLIP</div></div>
+  <div class="st" id="s3"><div class="bc2 tx" style="font-size:58px;margin-bottom:10px">NÃO É COISA SÓ DE</div><div class="os es tx" style="font-size:104px">INVESTIDOR</div><div class="os tm tx" id="k3" style="font-size:104px;margin-top:4px">RICO</div></div>
+  <div class="st" id="s4"><div class="bc2 tx" style="font-size:64px;margin-bottom:10px">FUNCIONA ASSIM</div><div class="os tm tx" id="k4" style="font-size:180px">1 · 2 · 3</div></div>
+  <div class="st" id="s5"><div class="bc2 tx" style="font-size:62px;margin-bottom:6px">NA PLANTA COM</div><div class="os tm tx" id="k5" style="font-size:200px">R$ 800</div></div>
+  <div class="st" id="s6"><div class="bc2 tx" style="font-size:60px;margin-bottom:10px">PAGA AOS POUQUINHOS</div><div class="os tm tx" id="k6" style="font-size:150px">OBRA SOBE</div></div>
+  <div class="st" id="s7"><div class="bc2 tx" style="font-size:60px;margin-bottom:10px">A OBRA SOBE E O APÊ</div><div class="os tm tx" id="k7" style="font-size:104px">PODE VALORIZAR</div></div>
+  <div class="st" id="s8"><div class="bc2 tx" style="font-size:64px;margin-bottom:6px">AÍ VOCÊ</div><div class="os tm tx" id="k8" style="font-size:200px">VENDE</div></div>
+  <div class="st" id="s9"><div class="bc2 tx" style="font-size:56px;margin-bottom:10px">USA ISSO PRA ENTRAR NUM</div><div class="os tm tx" id="k9" style="font-size:158px">APÊ MAIOR</div></div>
+  <div class="st" id="s10"><div class="bc2 tx" style="font-size:50px;margin-bottom:10px">MAIS ESPAÇO · BAIRRO MELHOR</div><div class="os tm tx" id="k10" style="font-size:122px">DO SEU JEITO</div></div>
+  <div class="st" id="s11"><div class="bc2 tx" style="font-size:50px;margin-bottom:10px">DO PRIMEIRO APÊ PRO PRÓXIMO</div><div class="os es tx" style="font-size:100px">SEM VOLTAR</div><div class="os tm tx" id="k11" style="font-size:100px;margin-top:4px">PRO ALUGUEL</div></div>
+  <div class="st" id="s12"><div class="bc2 tx" style="font-size:58px;margin-bottom:10px">MUITA GENTE VAI SUBINDO</div><div class="os tm tx" id="k12" style="font-size:156px">DE DEGRAU</div></div>
+  <div class="st" id="s13"><div class="bc2 tx" style="font-size:62px;margin-bottom:10px">E COMEÇA COM UM</div><div class="os tm tx" id="k13" style="font-size:106px">PASSO PEQUENO</div></div>
+ </div>
+ <div id="leg" class="abs" style="top:1300px;height:240px;display:flex;align-items:center;justify-content:center"><div id="legin"></div></div>
+</div>
+<script>
+
+
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const pr=(t,a,b)=>cl((t-a)/(b-a));
+const eo=p=>1-Math.pow(1-p,3), eio=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2, ei=p=>p*p*p;
+const bo=p=>{const c=1.70158,d=c+1;return 1+d*Math.pow(p-1,3)+c*Math.pow(p-1,2)};
+const lerp=(a,b,p)=>a+(b-a)*p;
+const $=id=>document.getElementById(id);
+function rpath(pts,r){
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=1;i<pts.length-1;i++){
+    const p0=pts[i-1],p1=pts[i],p2=pts[i+1];
+    const l1=Math.hypot(p0[0]-p1[0],p0[1]-p1[1]),l2=Math.hypot(p2[0]-p1[0],p2[1]-p1[1]);
+    const rr=Math.min(r,l1/2,l2/2);
+    const a=[p1[0]+(p0[0]-p1[0])/l1*rr,p1[1]+(p0[1]-p1[1])/l1*rr],b=[p1[0]+(p2[0]-p1[0])/l2*rr,p1[1]+(p2[1]-p1[1])/l2*rr];
+    d+=` L${a[0]},${a[1]} Q${p1[0]},${p1[1]} ${b[0]},${b[1]}`;
+  }
+  const L=pts[pts.length-1];return d+` L${L[0]},${L[1]}`;
+}
+// ===== shared paper-world library (iso buildings, stickman, fireworks, camera, icons, CTA letters) =====
+const iso=s=>(x,y,z)=>[(x-y)*.866*s,(x+y)*.5*s-z*s];
+const pp=(P,ox,oy,pts,fill,extra='')=>`<polygon points="${pts.map(q=>{const r=P(...q);return (r[0]+ox).toFixed(1)+','+(r[1]+oy).toFixed(1)}).join(' ')}" fill="${fill}" ${extra}/>`;
+function box(P,ox,oy,x,y,z,w,d,h,c){
+  return pp(P,ox,oy,[[x,y+d,z],[x+w,y+d,z],[x+w,y+d,z+h],[x,y+d,z+h]],c.l)+pp(P,ox,oy,[[x+w,y,z],[x+w,y+d,z],[x+w,y+d,z+h],[x+w,y,z+h]],c.r)+pp(P,ox,oy,[[x,y,z+h],[x+w,y,z+h],[x+w,y+d,z+h],[x,y+d,z+h]],c.t);
+}
+const CRE={t:'#FFF1DC',l:'#E6CDA8',r:'#C9AE88'};
+const hex=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));
+const mix=(a,b,p)=>{const A=hex(a),B=hex(b);return 'rgb('+A.map((v,i)=>Math.round(lerp(v,B[i],p))).join(',')+')'};
+const BP=iso(2.2),BOX=190,BOY=335,BW=90,BD=80,BH=150;
+let BLD=[],wlist=[];
+function buildBuildings(list){
+  BLD=list;let h='',gh='';
+  const items=[];
+  for(let r=0;r<5;r++){
+    for(let c=0;c<3;c++){const x0=8+c*27,x1=x0+19,z0=12+r*27,z1=z0+17;items.push({face:'l',r,c,pts:[[x0,BD,z0],[x1,BD,z0],[x1,BD,z1],[x0,BD,z1]]})}
+    for(let c=0;c<3;c++){const y0=8+c*24,y1=y0+17,z0=12+r*27,z1=z0+17;items.push({face:'r',r,c,pts:[[BW,y0,z0],[BW,y1,z0],[BW,y1,z1],[BW,y0,z1]]})}
+  }
+  items.sort((a,b2)=>a.r-b2.r||(a.face<b2.face?-1:1)||a.c-b2.c);wlist=items;
+  BLD.forEach((b,n)=>{
+    let g=pp(BP,BOX,BOY,[[-26,-26,0],[BW+26,-26,0],[BW+26,BD+26,0],[-26,BD+26,0]],'rgba(42,26,19,.22)');
+    g+=box(BP,BOX,BOY,0,0,0,BW,BD,BH,CRE)+box(BP,BOX,BOY,18,16,BH,50,40,14,CRE);
+    items.forEach((it,k)=>{g+=pp(BP,BOX,BOY,it.pts,'#3A261C',`id="w${n}_${k}"`)});
+    if(b.crane){const bx=BOX+60,by=BOY-(BH+14)*2.2+10;
+      g+=`<g id="crane${n}" stroke="#1B1918" stroke-width="5" stroke-linecap="round" fill="none"><line x1="${bx}" y1="${by}" x2="${bx}" y2="${by-190}"/><line x1="${bx-90}" y1="${by-190}" x2="${bx+120}" y2="${by-190}"/><line x1="${bx-70}" y1="${by-190}" x2="${bx-70}" y2="${by-120}"/><rect x="${bx-86}" y="${by-120}" width="32" height="22" fill="#FF5233"/></g>`;}
+    h+=`<g id="b${n}" opacity="0"><g id="bi${n}">${g}</g></g>`;
+    const kf=b.k1,hw=170*kf,ht=545*kf;
+    gh+=`<g id="gh${n}" opacity="0" transform="translate(${b.sx},${b.sy})"><rect x="${-hw*.95}" y="${-ht*.9}" width="${hw*1.9}" height="${ht*.9}" fill="none" stroke="#1B1918" stroke-width="5" stroke-dasharray="16 14" opacity=".45"/><polyline points="${-hw*.95},${-ht*.9} ${-hw*.5},${-ht} ${hw*.95},${-ht} ${hw*.95},${-ht*.9}" fill="none" stroke="#1B1918" stroke-width="5" stroke-dasharray="16 14" opacity=".45"/></g>`;
+  });
+  document.getElementById('blds').innerHTML=h;
+  if(document.getElementById('ghosts'))document.getElementById('ghosts').innerHTML=gh;
+}
+function placeB(n,p,k,lit,fade){
+  const b=BLD[n];
+  $('bi'+n).setAttribute('transform',`translate(${b.sx},${b.sy}) scale(${k},${k*Math.max(.02,bo(p))}) translate(-200,-520)`);
+  $('b'+n).style.opacity=(p>0?1:0)*(fade==null?1:fade);
+  if(lit!=null)for(let q=0;q<wlist.length;q++){const it=wlist[q];const el=document.getElementById(`w${n}_${q}`);const u=pr(lit,q/wlist.length*0.8,q/wlist.length*0.8+0.2);const col=it.face==='l'?'#FFD98A':'#E3B35C';el.setAttribute('fill',mix('#3A261C',col,eo(u)))}
+}
+// ---- icons (flat ink style, centred on 0,0; ~120 px)
+const ICON={
+ bag:()=>`<path d="M-44,-40 H44 V50 H-44 Z" fill="#2A1A13" stroke="#1B1918" stroke-width="6" stroke-linejoin="round"/><path d="M-22,-40 C-22,-96 22,-96 22,-40" fill="none" stroke="#1B1918" stroke-width="9" stroke-linecap="round"/><rect x="-26" y="-10" width="52" height="22" fill="#FF5233"/>`,
+ cup:()=>`<path d="M-34,-44 L34,-44 L26,46 L-26,46 Z" fill="#FF5233" stroke="#1B1918" stroke-width="6" stroke-linejoin="round"/><line x1="8" y1="-44" x2="30" y2="-92" stroke="#1B1918" stroke-width="8" stroke-linecap="round"/><rect x="-26" y="-18" width="52" height="16" fill="#FFF1DC"/>`,
+ car:()=>`<path d="M-70,20 L-70,-6 L-44,-6 L-24,-40 L30,-40 L52,-6 L70,-6 L70,20 Z" fill="#FFF1DC" stroke="#1B1918" stroke-width="6" stroke-linejoin="round"/><circle cx="-38" cy="24" r="17" fill="#2A1A13" stroke="#1B1918" stroke-width="5"/><circle cx="38" cy="24" r="17" fill="#2A1A13" stroke="#1B1918" stroke-width="5"/><path d="M-18,-34 L26,-34 L42,-8 L-34,-8 Z" fill="#BFD0D8" stroke="#1B1918" stroke-width="4"/>`,
+ coin:()=>`<circle r="40" fill="#FFD98A" stroke="#1B1918" stroke-width="6"/><circle r="27" fill="none" stroke="#1B1918" stroke-width="3" opacity=".5"/><text y="14" font-size="42" text-anchor="middle" fill="#2A1A13" font-family="Oswald" font-weight="700">R$</text>`,
+ brick:()=>`<rect x="-52" y="-24" width="104" height="48" rx="6" fill="#FF5233" stroke="#2A1A13" stroke-width="5"/><line x1="-40" y1="0" x2="40" y2="0" stroke="#FFF1DC" stroke-opacity=".55" stroke-width="3"/>`,
+ key:()=>`<circle cx="-26" cy="0" r="17" fill="none" stroke="#FF5233" stroke-width="10"/><line x1="-9" y1="0" x2="34" y2="0" stroke="#FF5233" stroke-width="10" stroke-linecap="round"/><line x1="22" y1="0" x2="22" y2="14" stroke="#FF5233" stroke-width="9" stroke-linecap="round"/><line x1="8" y1="0" x2="8" y2="11" stroke="#FF5233" stroke-width="9" stroke-linecap="round"/>`,
+ house:()=>`<path d="M-30,0 L130,-120 L290,0 Z" fill="#8A8076" stroke="#1B1918" stroke-width="7" stroke-linejoin="round"/><rect x="0" y="0" width="260" height="140" fill="#E6D8BF" stroke="#1B1918" stroke-width="7"/><rect x="95" y="40" width="70" height="100" fill="#3A261C"/><rect x="25" y="30" width="46" height="46" fill="#BFD0D8" stroke="#1B1918" stroke-width="5"/><rect x="190" y="30" width="46" height="46" fill="#BFD0D8" stroke="#1B1918" stroke-width="5"/>`
+};
+function iconG(id,name,x,y,s=1){return `<g id="${id}" transform="translate(${x},${y}) scale(${s})"><g class="ii">${ICON[name]()}</g></g>`}
+// ---- stickman
+(function(){
+  $('stick').innerHTML=`<g id="sk" fill="none" stroke="#1B1918" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+   <circle cx="0" cy="-130" r="23" fill="#FFF1DC"/><path id="smile" d="M-11,-124 Q0,-112 11,-124"/><circle cx="-8" cy="-136" r="2" fill="#1B1918" stroke-width="3"/><circle cx="8" cy="-136" r="2" fill="#1B1918" stroke-width="3"/>
+   <line x1="0" y1="-106" x2="0" y2="-52"/><line id="armL" x1="0" y1="-92" x2="-40" y2="-70"/><line id="armR" x1="0" y1="-92" x2="40" y2="-70"/>
+   <line id="legL" x1="0" y1="-52" x2="-24" y2="0"/><line id="legR" x1="0" y1="-52" x2="24" y2="0"/></g>`;
+})();
+function setStick(x,y,mode,t,sc,sfx='',gid='stick'){ // mode: idle | walk | cheer | arms (arms up) | hide
+  const st=$(gid);if(mode==='hide'){st.style.opacity=0;return}
+  st.style.opacity=1;
+  const L1=$('legL'+sfx),R1=$('legR'+sfx),AL=$('armL'+sfx),AR=$('armR'+sfx);
+  let jump=0;
+  if(mode==='cheer'){jump=Math.abs(Math.sin(t*5.5))*46;const ang=0.45+0.22*Math.sin(t*11);AL.setAttribute('x2',-Math.sin(ang)*60-2);AL.setAttribute('y2',-92-Math.cos(ang)*50);AR.setAttribute('x2',Math.sin(ang)*60+2);AR.setAttribute('y2',-92-Math.cos(ang)*50);const s2=jump>8?16:24;L1.setAttribute('x2',-s2);R1.setAttribute('x2',s2)}
+  else if(mode==='arms'){jump=Math.abs(Math.sin(t*3))*8;AL.setAttribute('x2',-34);AL.setAttribute('y2',-140);AR.setAttribute('x2',34);AR.setAttribute('y2',-140);L1.setAttribute('x2',-18);R1.setAttribute('x2',18)}
+  else if(mode==='walk'){const s=Math.sin(t*11);L1.setAttribute('x2',-26*s);R1.setAttribute('x2',26*s);AL.setAttribute('x2',34*s);AL.setAttribute('y2',-70);AR.setAttribute('x2',-34*s);AR.setAttribute('y2',-70)}
+  else{jump=Math.abs(Math.sin(t*3))*6;L1.setAttribute('x2',-18);R1.setAttribute('x2',18);AL.setAttribute('x2',-36);AL.setAttribute('y2',-62);AR.setAttribute('x2',36);AR.setAttribute('y2',-62)}
+  st.setAttribute('transform',`translate(${x},${y-jump}) scale(${sc})`);
+}
+// ---- fireworks
+(function(){let h='';for(let b=0;b<6;b++){h+=`<g id="fb${b}">`;for(let i=0;i<14;i++){const col=i%2?'#FF5233':'#FFF1DC';
+  h+=`<line id="fb${b}r${i}" x1="0" y1="0" x2="0" y2="0" stroke="#1B1918" stroke-width="13" stroke-linecap="round"/><line id="fb${b}c${i}" x1="0" y1="0" x2="0" y2="0" stroke="${col}" stroke-width="8" stroke-linecap="round"/>`}
+  h+=`</g>`}$('fw').innerHTML=h})();
+function fwFrame(t,SK,FW){
+  FW.forEach((f,b)=>{
+    const g=document.getElementById('fb'+b);const p=pr(t,f[0],f[0]+0.85);
+    g.setAttribute('transform',`translate(${SK.x+f[1]},${SK.y+f[2]})`);g.style.opacity=(t<f[0]||p>=1)?0:1-ei(p);
+    const r0=lerp(10,200*f[3],eo(p)),r1=lerp(40,270*f[3],eo(p));
+    for(let i=0;i<14;i++){const a=i/14*Math.PI*2,ca=Math.cos(a),sa=Math.sin(a);
+      const l1=document.getElementById(`fb${b}r${i}`),l2=document.getElementById(`fb${b}c${i}`);
+      [l1,l2].forEach(l=>{l.setAttribute('x1',ca*r0);l.setAttribute('y1',sa*r0);l.setAttribute('x2',ca*Math.max(r0,r1*(1-0.45*p)));l.setAttribute('y2',sa*Math.max(r0,r1*(1-0.45*p)))})}
+  });
+}
+// ---- camera
+let KF=[];const add=(t,fx,fy,z,tilt,rot,ax=540,ay=800)=>KF.push({t,fx,fy,z,tilt,rot,ax,ay});
+const KEYS=['fx','fy','z','tilt','rot','ax','ay'];
+function camAt(t){
+  let i=0;while(i<KF.length-2&&t>KF[i+1].t)i++;
+  const a=KF[i],b=KF[i+1],h=b.t-a.t,u=cl((t-a.t)/h);const out={};
+  KEYS.forEach(k=>{const p0=KF[Math.max(0,i-1)],p3=KF[Math.min(KF.length-1,i+2)];
+    const m1=(i>0)?(b[k]-p0[k])/(b.t-p0.t):0,m2=(i<KF.length-2)?(p3[k]-a[k])/(p3.t-a.t):0;const u2=u*u,u3=u2*u;
+    out[k]=(2*u3-3*u2+1)*a[k]+(u3-2*u2+u)*h*m1+(-2*u3+3*u2)*b[k]+(u3-u2)*h*m2});
+  return out;
+}
+function applyCam(t,shx=0,shy=0){
+  KF.sort((a,b)=>a.t-b.t);
+  const c=camAt(t);
+  $('sheet').style.transform=`translate(${c.ax+shx}px,${c.ay+shy}px) rotateX(${c.tilt}deg) rotateZ(${c.rot}deg) scale(${c.z}) translate(${-c.fx}px,${-c.fy}px)`;
+  $('cam').style.perspectiveOrigin=`${c.ax}px ${c.ay+100}px`;
+  $('sheen').style.opacity=cl((c.tilt-24)/14)*0.55;
+  return c;
+}
+function popG(el,t0,cx,cy,dur=.35){const p=pr(t,t0,t0+dur);el.setAttribute('transform',`translate(${cx},${cy}) scale(${Math.max(.001,bo(p))}) translate(${-cx},${-cy})`);el.style.opacity=t<t0?0:1}
+function legHTML(txt,kw){return txt.split('<br>').map(l=>l.split(' ').map(w=>w===kw?`<span class="kw">${w}</span>`:w).join(' ')).join('<br>')}
+function legend(t,LEG){let cur=null;for(const L of LEG){if(t>=L[0]-0.12&&t<L[1])cur=L}
+  const lg=$('legin');
+  if(cur){const st=cur[0]-0.12,p=pr(t,st,st+0.14);if(lg._k!==cur[2]){lg._k=cur[2];lg.innerHTML=legHTML(cur[2],cur[3])}
+    lg.style.opacity=p;lg.style.transform=`translateY(${lerp(16,0,eo(p))}px) scale(${lerp(.94,1,eo(p))})`}
+  else{lg.style.opacity=0;lg._k=null}}
+function ctaLetters(t,T0){for(let i=1;i<=3;i++){const e=document.getElementById('cl'+i);if(!e)continue;const p=pr(t,T0+(i-1)*0.15,T0+(i-1)*0.15+0.5);e.style.opacity=p;e.setAttribute('transform','translate(0,'+lerp(70,0,eo(p))+')');e.style.filter='blur('+((1-eo(p))*16)+'px)'}}
+function mkCTA(cx,y1,y2,y3,l1,l2,l3){ // paper-friendly: espresso lines 1 and 3, tomato keyword, light shadow
+  return `<g id="ctaG" filter="url(#tsl)"><g id="cl1"><text x="${cx}" y="${y1}" font-size="140" fill="#2A1A13" text-anchor="middle" font-family="Oswald" font-weight="700">${l1}</text></g>`+
+   `<g id="cl2"><text x="${cx}" y="${y2}" font-size="220" fill="#FF5233" text-anchor="middle" font-family="Oswald" font-weight="700">${l2}</text></g>`+
+   `<g id="cl3"><text x="${cx}" y="${y3}" font-size="88" fill="#2A1A13" text-anchor="middle" font-family="Barlow Condensed" font-weight="700" letter-spacing="3">${l3}</text></g></g>`;
+}
+function rpath(pts,r){
+  let d=`M${pts[0][0]},${pts[0][1]}`;
+  for(let i=1;i<pts.length-1;i++){
+    const p0=pts[i-1],p1=pts[i],p2=pts[i+1];
+    const l1=Math.hypot(p0[0]-p1[0],p0[1]-p1[1]),l2=Math.hypot(p2[0]-p1[0],p2[1]-p1[1]);
+    const rr=Math.min(r,l1/2,l2/2);
+    const a=[p1[0]+(p0[0]-p1[0])/l1*rr,p1[1]+(p0[1]-p1[1])/l1*rr],b=[p1[0]+(p2[0]-p1[0])/l2*rr,p1[1]+(p2[1]-p1[1])/l2*rr];
+    d+=` L${a[0]},${a[1]} Q${p1[0]},${p1[1]} ${b[0]},${b[1]}`;
+  }
+  const L=pts[pts.length-1];return d+` L${L[0]},${L[1]}`;
+}
+function smooth(tt,t){if(t<=tt[0][0])return tt[0][1];for(let i=1;i<tt.length;i++){if(t<=tt[i][0]){const p=(t-tt[i-1][0])/(tt[i][0]-tt[i-1][0]);return lerp(tt[i-1][1],tt[i][1],p)}}return tt[tt.length-1][1]}
+let t=0;
+// shared defs (light shadow for paper CTA)
+
+
+
+// ===== scene 13 v5 (paper world: house flip staircase) =====
+const A={"S": [0.15, 2.94, 4.6, 6.51, 7.76, 10.12, 12.62, 15.03, 16.05, 17.97, 21.12, 23.86, 26.13, 27.72], "DU": [2.59, 1.46, 1.71, 1.05, 2.16, 2.3, 2.21, 0.82, 1.72, 2.95, 2.54, 2.07, 1.39, 1.63], "D": 31.95, "cta": 27.72, "WD": [[{"w": "Sabia", "s": 0.15, "e": 0.57}, {"w": "que", "s": 0.57, "e": 0.69}, {"w": "tem", "s": 0.69, "e": 0.81}, {"w": "gente", "s": 0.81, "e": 1.01}, {"w": "que", "s": 1.01, "e": 1.17}, {"w": "sai", "s": 1.17, "e": 1.35}, {"w": "do", "s": 1.35, "e": 1.43}, {"w": "aluguel", "s": 1.43, "e": 1.75}, {"w": "e", "s": 1.75, "e": 1.87}, {"w": "ainda", "s": 1.87, "e": 2.05}, {"w": "sobe", "s": 2.05, "e": 2.39}, {"w": "de", "s": 2.39, "e": 2.49}, {"w": "AP?", "s": 2.49, "e": 2.63}], [{"w": "Isso", "s": 2.94, "e": 3.18}, {"w": "tem", "s": 3.18, "e": 3.32}, {"w": "nome,", "s": 3.32, "e": 3.6}, {"w": "House", "s": 3.8, "e": 4.02}, {"w": "flip.", "s": 4.02, "e": 4.28}], [{"w": "E", "s": 4.6, "e": 4.72}, {"w": "não", "s": 4.72, "e": 4.84}, {"w": "é", "s": 4.84, "e": 4.98}, {"w": "coisa", "s": 4.98, "e": 5.24}, {"w": "só", "s": 5.24, "e": 5.44}, {"w": "de", "s": 5.44, "e": 5.58}, {"w": "investidor", "s": 5.58, "e": 6.0}, {"w": "rico.", "s": 6.0, "e": 6.2}], [{"w": "Funciona", "s": 6.51, "e": 6.99}, {"w": "assim,", "s": 6.99, "e": 7.19}, {"w": "ó.", "s": 7.35, "e": 7.49}], [{"w": "Você", "s": 7.76, "e": 8.06}, {"w": "entra", "s": 8.06, "e": 8.32}, {"w": "na", "s": 8.32, "e": 8.44}, {"w": "planta", "s": 8.44, "e": 8.78}, {"w": "com", "s": 8.78, "e": 8.9}, {"w": "oitocentos", "s": 8.9, "e": 9.46}, {"w": "reais.", "s": 9.46, "e": 9.66}], [{"w": "Apaga", "s": 10.12, "e": 10.34}, {"w": "a", "s": 10.34, "e": 10.46}, {"w": "entrada", "s": 10.46, "e": 10.62}, {"w": "aos", "s": 10.62, "e": 10.82}, {"w": "pouquinhos,", "s": 10.82, "e": 11.28}, {"w": "enquanto", "s": 11.4, "e": 11.72}, {"w": "a", "s": 11.72, "e": 11.84}, {"w": "obra", "s": 11.84, "e": 12.06}, {"w": "sobe.", "s": 12.06, "e": 12.4}], [{"w": "Enquanto", "s": 12.62, "e": 13.04}, {"w": "a", "s": 13.04, "e": 13.12}, {"w": "obra", "s": 13.12, "e": 13.3}, {"w": "sobe,", "s": 13.3, "e": 13.64}, {"w": "o", "s": 13.78, "e": 13.88}, {"w": "AP", "s": 13.88, "e": 14.02}, {"w": "pode", "s": 14.02, "e": 14.32}, {"w": "valorizar.", "s": 14.32, "e": 14.8}], [{"w": "Aí", "s": 15.03, "e": 15.25}, {"w": "você", "s": 15.25, "e": 15.53}, {"w": "vende.", "s": 15.53, "e": 15.79}], [{"w": "E", "s": 16.05, "e": 16.17}, {"w": "usa", "s": 16.17, "e": 16.41}, {"w": "isso", "s": 16.41, "e": 16.67}, {"w": "pra", "s": 16.67, "e": 16.83}, {"w": "entrar", "s": 16.83, "e": 17.07}, {"w": "num", "s": 17.07, "e": 17.23}, {"w": "AP", "s": 17.23, "e": 17.41}, {"w": "maior.", "s": 17.41, "e": 17.61}], [{"w": "Com", "s": 17.97, "e": 18.09}, {"w": "mais", "s": 18.09, "e": 18.33}, {"w": "espaço,", "s": 18.33, "e": 18.75}, {"w": "num", "s": 18.91, "e": 19.09}, {"w": "bairro", "s": 19.09, "e": 19.41}, {"w": "melhor,", "s": 19.41, "e": 19.61}, {"w": "do", "s": 19.79, "e": 19.95}, {"w": "jeito", "s": 19.95, "e": 20.19}, {"w": "que", "s": 20.19, "e": 20.31}, {"w": "você", "s": 20.31, "e": 20.53}, {"w": "queria.", "s": 20.53, "e": 20.77}], [{"w": "Do", "s": 21.12, "e": 21.28}, {"w": "primeiro", "s": 21.28, "e": 21.58}, {"w": "apê", "s": 21.58, "e": 21.86}, {"w": "pro", "s": 21.86, "e": 21.96}, {"w": "próximo,", "s": 21.96, "e": 22.3}, {"w": "sem", "s": 22.48, "e": 22.68}, {"w": "voltar", "s": 22.68, "e": 22.98}, {"w": "pro", "s": 22.98, "e": 23.24}, {"w": "aluguel.", "s": 23.24, "e": 23.6}], [{"w": "É", "s": 23.86, "e": 23.98}, {"w": "assim", "s": 23.98, "e": 24.22}, {"w": "que", "s": 24.22, "e": 24.38}, {"w": "muita", "s": 24.38, "e": 24.64}, {"w": "gente", "s": 24.64, "e": 24.88}, {"w": "vai", "s": 24.88, "e": 25.1}, {"w": "subindo", "s": 25.1, "e": 25.46}, {"w": "de", "s": 25.46, "e": 25.6}, {"w": "degrau.", "s": 25.6, "e": 25.9}], [{"w": "E", "s": 26.13, "e": 26.23}, {"w": "começa", "s": 26.23, "e": 26.59}, {"w": "com", "s": 26.59, "e": 26.79}, {"w": "um", "s": 26.79, "e": 26.89}, {"w": "passo", "s": 26.89, "e": 27.09}, {"w": "pequeno.", "s": 27.09, "e": 27.49}], [{"w": "Comenta,", "s": 27.72, "e": 28.1}, {"w": "FLIP,", "s": 28.26, "e": 28.42}, {"w": "que", "s": 28.48, "e": 28.54}, {"w": "eu", "s": 28.54, "e": 28.62}, {"w": "te", "s": 28.62, "e": 28.74}, {"w": "mostro", "s": 28.74, "e": 29.08}, {"w": "como.", "s": 29.08, "e": 29.24}]], "LEG": [[0.15, 1.01, "SABIA QUE TEM<br>GENTE", "GENTE"], [1.01, 1.75, "QUE SAI DO<br>ALUGUEL", "ALUGUEL"], [1.75, 2.89, "E AINDA SOBE<br>DE APÊ?", "APÊ?"], [2.94, 3.8, "ISSO TEM NOME:", "NOME:"], [3.8, 4.55, "HOUSE FLIP.", "FLIP."], [4.6, 5.58, "E NÃO É COISA<br>SÓ DE", "SÓ"], [5.58, 6.46, "INVESTIDOR<br>RICO.", "RICO."], [6.51, 7.71, "FUNCIONA<br>ASSIM, Ó.", "ASSIM,"], [7.76, 8.78, "VOCÊ ENTRA<br>NA PLANTA", "PLANTA"], [8.78, 10.07, "COM OITOCENTOS<br>REAIS.", "REAIS."], [10.12, 11.4, "PAGA A ENTRADA<br>AOS POUQUINHOS,", "POUQUINHOS,"], [11.4, 12.57, "ENQUANTO A<br>OBRA SOBE.", "SOBE."], [12.62, 13.88, "E ENQUANTO A<br>OBRA SOBE,", "SOBE,"], [13.88, 14.98, "O APÊ PODE<br>VALORIZAR.", "VALORIZAR."], [15.03, 16.0, "AÍ VOCÊ<br>VENDE.", "VENDE."], [16.05, 16.83, "E USA ISSO PRA", "USA"], [16.83, 17.92, "ENTRAR NUM<br>APÊ MAIOR.", "MAIOR."], [17.97, 18.91, "COM MAIS<br>ESPAÇO,", "ESPAÇO,"], [18.91, 19.79, "NUM BAIRRO<br>MELHOR,", "MELHOR,"], [19.79, 21.07, "DO JEITO QUE<br>VOCÊ QUERIA.", "QUERIA."], [21.12, 22.48, "DO PRIMEIRO APÊ<br>PRO PRÓXIMO.", "PRÓXIMO."], [22.48, 23.81, "SEM VOLTAR<br>PRO ALUGUEL.", "ALUGUEL."], [23.86, 24.88, "É ASSIM QUE<br>MUITA GENTE", "GENTE"], [24.88, 26.08, "VAI SUBINDO<br>DE DEGRAU.", "DEGRAU."], [26.13, 26.89, "E COMEÇA<br>COM UM", "COMEÇA"], [26.89, 27.67, "PASSO<br>PEQUENO.", "PEQUENO."]], "EV": [["pop", 0.27], ["tick", 0.45], ["tick", 0.85], ["tick", 1.25], ["pop", 3.8], ["fast-whoosh", 3.97], ["pop", 5.48], ["tick", 6.02], ["tick", 6.22], ["pop", 6.56], ["pop", 6.86], ["pop", 7.16], ["fast-whoosh", 7.71], ["pop", 8.54], ["pop", 8.95], ["tick", 10.24], ["tick", 10.6], ["tick", 10.96], ["tick", 11.32], ["tick", 11.68], ["fast-whoosh", 11.74], ["fast-whoosh", 12.92], ["notification-ding", 14.47], ["dull-thud", 15.58], ["fast-whoosh", 16.1], ["pop", 17.36], ["pop", 18.53], ["pop", 19.29], ["pop", 19.59], ["notification-ding", 20.63], ["fast-whoosh", 21.17], ["fast-whoosh", 23.96], ["pop", 25.45], ["notification-ding", 26.84], ["fast-whoosh", 27.12], ["pop", 27.74], ["pop", 28.12], ["pop", 28.5], ["pop", 28.88], ["pop", 29.26], ["pop", 29.64], ["pop", 30.02], ["pop", 30.4], ["pop", 30.78], ["pop", 31.16]]};
+const S=A.S,WD=A.WD;
+const F=n=>S[n-1];
+const nrm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9$]/g,'');
+function wt(f,txt,def){for(const w of WD[f-1]){if(nrm(w.w).startsWith(nrm(txt)))return w.s}return def==null?S[f-1]:def}
+const T=F(14);
+const PTS=[[133,1700],[900,1700],[1100,1500],[1700,1500],[1900,1300],[2500,1300],[2700,1100],[3500,1100]];
+$('pt0').setAttribute('d',rpath(PTS,110));$('pt').setAttribute('d',rpath(PTS,110));
+const pt=$('pt'),LT=pt.getTotalLength();
+function lenAt(x,y){let best=0,bd=1e9;for(let s=0;s<=LT;s+=3){const p=pt.getPointAtLength(s);const d=(p.x-x)**2+(p.y-y)**2;if(d<bd){bd=d;best=s}}return best}
+const ST=[[650,1700],[1250,1500],[1950,1300],[2650,1100]];
+const LS=ST.map(s=>lenAt(s[0],s[1]));
+$('hA').innerHTML=ICON.house();
+// stations + minor dots
+(function(){
+  let h=ST.map((s,i)=>`<g id="sn${i}"><circle cx="${s[0]}" cy="${s[1]}" r="34" fill="#fff" stroke="#FF5233" stroke-width="14"/></g>`).join('');
+  let k=0;window.MINL=[];
+  for(let L=170;L<LT-400;L+=220){if(LS.some(x=>Math.abs(x-L)<130))continue;const p=pt.getPointAtLength(L);h+=`<circle id="mn${k}" cx="${p.x}" cy="${p.y}" r="15" fill="#fff" stroke="#FF5233" stroke-width="8"/>`;MINL.push(L);k++}
+  $('minorsG').innerHTML=h;
+})();
+buildBuildings([{sx:650,sy:1655,k0:.55,k1:.95,crane:true},{sx:1250,sy:1455,k0:1,k1:1,crane:false},{sx:1950,sy:1255,k0:1,k1:1,crane:false},{sx:2650,sy:1055,k0:.5,k1:.5,crane:false}]);
+// balcony on building 1 (front-left face), drawn inside the building group
+(function(){
+  const P=BP;const pr3=(x,y,z)=>{const r=P(x,y,z);return [(r[0]+BOX).toFixed(1),(r[1]+BOY).toFixed(1)]};
+  let g=box(P,BOX,BOY,24,BD,66,56,20,5,{t:'#FFF8E8',l:'#E6CDA8',r:'#C9AE88'});
+  const poly=(pts,fill,sw)=>`<polygon points="${pts.map(q=>pr3(...q).join(',')).join(' ')}" fill="${fill}" stroke="#1B1918" stroke-width="${sw}" stroke-linejoin="round"/>`;
+  g+=poly([[24,BD+20,71],[80,BD+20,71],[80,BD+20,96],[24,BD+20,96]],'rgba(255,248,232,.55)',4);
+  g+=poly([[80,BD,71],[80,BD+20,71],[80,BD+20,96],[80,BD,96]],'rgba(230,205,168,.6)',4);
+  const c=pr3(40,BD+10,104);g+=`<circle cx="${c[0]}" cy="${c[1]}" r="15" fill="#A9B79A" stroke="#1B1918" stroke-width="4"/>`;
+  const c2=pr3(62,BD+10,104);g+=`<circle cx="${c2[0]}" cy="${c2[1]}" r="12" fill="#FF5233" stroke="#1B1918" stroke-width="4"/>`;
+  $('bi1').insertAdjacentHTML('beforeend',`<g id="bal" opacity="0">${g}</g>`);
+})();
+// ---- extras: title, hat, numbers, tag, coins, arrow, sign, trees, glow
+const CXW=880;
+const TREE=(x,s)=>`<g transform="translate(${x},1490) scale(${s})"><line x1="0" y1="0" x2="0" y2="-70" stroke="#1B1918" stroke-width="9" stroke-linecap="round"/><circle cx="0" cy="-104" r="46" fill="#A9B79A" stroke="#1B1918" stroke-width="7"/><circle cx="-14" cy="-114" r="12" fill="#C7D2B8"/></g>`;
+$('extras').innerHTML=`
+ <g class="ef" data-xl="500" data-xr="1260"><g id="titleG"><g clip-path="url(#clipT)"><text class="wt" id="titleT" x="${CXW}" y="1330" font-size="170" fill="#1B1918" text-anchor="middle" letter-spacing="4">HOUSE FLIP</text></g><path id="ul" d="M ${CXW-330},1372 Q ${CXW},1396 ${CXW+330},1360" fill="none" stroke="#FF5233" stroke-width="20" stroke-linecap="round" stroke-dasharray="700" stroke-dashoffset="700"/></g></g>
+ <g id="hatG"><g id="hatI"><ellipse cx="0" cy="62" rx="104" ry="22" fill="#2A1A13" stroke="#1B1918" stroke-width="7"/><rect x="-64" y="-92" width="128" height="156" rx="10" fill="#2A1A13" stroke="#1B1918" stroke-width="7"/><rect x="-64" y="22" width="128" height="28" fill="#FF5233"/><rect x="-46" y="-78" width="14" height="80" rx="7" fill="#FFF1DC" opacity=".3"/>
+   <line id="x1" x1="-120" y1="-80" x2="120" y2="90" stroke="#FF5233" stroke-width="26" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/><line id="x2" x1="120" y1="-80" x2="-120" y2="90" stroke="#FF5233" stroke-width="26" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/></g></g>
+ ${[0,1,2].map(i=>`<g class="ef" data-xl="${CXW-200+i*200-72}" data-xr="${CXW-200+i*200+72}"><g id="nm${i}"><circle cx="${CXW-200+i*200}" cy="1262" r="72" fill="#FF5233" stroke="#1B1918" stroke-width="8" filter="url(#ds)"/><text class="wt" x="${CXW-200+i*200}" y="1298" font-size="104" fill="#fff" text-anchor="middle">${i+1}</text></g></g>`).join('')}
+ <g class="ef" data-xl="820" data-xr="1180"><g id="tag"><rect x="820" y="1300" width="360" height="104" rx="12" fill="#1B1918"/><text class="wt" x="1000" y="1384" font-size="86" fill="#FF5233" text-anchor="middle">R$ 800</text></g></g>
+ ${[0,1,2,3,4].map(i=>`<g id="cn${i}"><g class="ii" transform="translate(${900+i*88},1420) scale(.95)">${ICON.coin().replace(/<text[^>]*>R\$<\/text>/,'')}</g></g>`).join('')}
+ <g id="arr"><rect x="965" y="1360" width="70" height="160" rx="8" fill="#FF5233" stroke="#1B1918" stroke-width="6"/><polygon points="915,1364 1085,1364 1000,1240" fill="#FF5233" stroke="#1B1918" stroke-width="6" stroke-linejoin="round"/></g>
+ <g class="ef" data-xl="850" data-xr="1150"><g id="sign"><line x1="1000" y1="1385" x2="1000" y2="1595" stroke="#1B1918" stroke-width="9" stroke-linecap="round"/><rect x="850" y="1275" width="300" height="110" rx="12" fill="#FF5233" stroke="#1B1918" stroke-width="6" filter="url(#ds)"/><text class="wt" x="1000" y="1360" font-size="82" fill="#fff" text-anchor="middle">VENDIDO</text></g></g>
+ <g id="tr0">${TREE(1540,1)}</g><g id="tr1">${TREE(1660,1.25)}</g>
+ <path id="arc" d="M 690,1090 Q 960,760 1180,880" fill="none" stroke="#FF5233" stroke-width="16" stroke-linecap="round" stroke-dasharray="700" stroke-dashoffset="700"/><polygon id="arh" points="1180,880 1120,846 1130,920" fill="#FF5233" stroke="#FF5233" stroke-width="6" stroke-linejoin="round" opacity="0"/>
+ <g id="hx"><line id="hx1" x1="40" y1="1440" x2="260" y2="1690" stroke="#FF5233" stroke-width="22" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/><line id="hx2" x1="260" y1="1440" x2="40" y2="1690" stroke="#FF5233" stroke-width="22" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/></g>
+ <circle id="glow3" cx="2650" cy="1250" r="340" fill="url(#glow)" opacity="0"/>
+`;
+{const bb=$('titleT').getBBox();window.TB=bb;$('clipTR').setAttribute('x',bb.x-20);$('clipTR').setAttribute('y',bb.y-30);$('clipTR').setAttribute('height',bb.height+80)}
+// ---- stickman, fireworks
+const S4=ST[3],SK={x:S4[0],y:S4[1]},CX=S4[0]+110;
+$('ct1').setAttribute('x',CX);$('ct1').setAttribute('y',S4[1]+290);$('ct2').setAttribute('x',CX);$('ct2').setAttribute('y',S4[1]+500);$('ct3').setAttribute('x',CX);$('ct3').setAttribute('y',S4[1]+620);
+const FWB=[[0,-380,1.0],[190,-420,.85],[-200,-410,.9],[30,-470,1.0],[-290,-330,.75],[290,-330,.75],[110,-360,.9],[-120,-450,.85],[0,-340,1.0]];
+const FW=FWB.map((f,i)=>[T+.4+i*.38,f[0],f[1]+110,f[2]*.85]);
+(function(){let h='';for(let b=0;b<FW.length;b++){h+=`<g id="fb${b}">`;for(let i=0;i<14;i++){const col=i%2?'#FF5233':'#FFF1DC';h+=`<line id="fb${b}r${i}" x1="0" y1="0" x2="0" y2="0" stroke="#1B1918" stroke-width="13" stroke-linecap="round"/><line id="fb${b}c${i}" x1="0" y1="0" x2="0" y2="0" stroke="${col}" stroke-width="8" stroke-linecap="round"/>`}h+=`</g>`}$('fw').innerHTML=h})();
+// ---- timeline anchors
+const RT=[wt(5,'planta')+.05,wt(9,'maior')-.3,wt(12,'subindo')+.15,wt(13,"passo")-.1];
+const TKT=[wt(5,'planta')+.2,wt(9,'maior')-.1,wt(12,'subindo')+.3,wt(13,"passo")+.0];
+const tTitle0=wt(2,'nome')+.05,tTitle1=wt(2,'house'),tHat=wt(3,'investidor')-.25,tRico=wt(3,'rico');
+// ---- camera
+const AY=985,TL=8;
+add(0,450,1421,.7,TL,0,540,AY);add(F(1)+1.5,520,1421,.7,TL,0,540,AY);add(F(2)+.45,880,1440,.84,TL,0,540,AY);
+add(F(9)-.05,880,1440,.84,TL,0,540,AY);add(F(9)+1.45,1380,1240,.84,TL,0,540,AY);
+add(F(11)-.05,1380,1240,.84,TL,0,540,AY);add(F(11)+1.0,680,1258,.6,TL,0,540,AY);
+add(F(12)-.05,680,1258,.6,TL,0,540,AY);add(F(12)+1.5,1980,1040,.84,TL,0,540,AY);
+add(F(13)-.05,1980,1040,.84,TL,0,540,AY);add(F(13)+.8,2300,1000,.84,TL,0,540,AY);
+add(T-.5,2300,1000,.84,TL,0,540,AY);add(T+.15,CX,S4[1]+230,.9,0,0,540,930);add(90,CX,S4[1]+230,.9,0,0,540,930);
+// ---- stickman path in time
+const ease=(tt,t)=>{if(t<=tt[0][0])return tt[0][1];for(let i=1;i<tt.length;i++){if(t<=tt[i][0]){const p=(t-tt[i-1][0])/(tt[i][0]-tt[i-1][0]);const q=p*p*(3-2*p);return lerp(tt[i-1][1],tt[i][1],q*.6+p*.4)}}return tt[tt.length-1][1]};
+const SKT=[[0,0],[.25,0],[1.0,260],[F(2)-.05,LS[0]],[F(9)+.05,LS[0]],[F(9)+1.5,LS[1]],[F(12)+.1,LS[1]],[F(12)+1.55,LS[2]],[F(13)+.05,LS[2]],[F(13)+1.0,LS[3]],[90,LS[3]]];
+const LEG=A.LEG.map((l,i,a)=>{const n=a[i+1];return (n&&n[0]-l[1]<.3&&n[0]>l[1])?[l[0],n[0],l[2],l[3]]:l});
+function legend2(t){let cur=null;for(const L of LEG){if(t>=L[0]-0.12&&t<L[1])cur=L}
+  const lg=$('legin');
+  if(cur){const st=cur[0]-0.12,p=pr(t,st,st+0.12);if(lg._k!==cur[2]){lg._k=cur[2];lg.innerHTML=legHTML(cur[2],cur[3])}
+    lg.style.opacity=1;lg.style.transform=`translateY(${lerp(5,0,eo(p))}px) scale(${lerp(.96,1,eo(p))})`}
+  else{lg.style.opacity=0;lg._k=null}}
+const KW=[null,wt(1,'sobe'),wt(2,'house'),wt(3,'rico'),wt(4,'assim'),wt(5,'oitocentos'),wt(6,'obra',1),wt(7,'valorizar'),wt(8,'vende'),wt(9,'maior'),wt(10,'jeito'),wt(11,'voltar'),wt(12,'degrau'),wt(13,'pequeno')];
+let cntN=-1;
+function tcRender(t){
+  const tc=$('tc');const a1=T-.12;
+  const cp=pr(t,0,.3);tc.style.opacity=1-pr(t,a1,a1+.1);
+  tc.style.transform=`translateY(${lerp(-40,0,eo(cp))}px) scale(${lerp(.92,1,bo(cp))})`;
+  for(let k=1;k<=13;k++){
+    const aB=F(k)-.05,bB=k<13?F(k+1)-.05:1e9;
+    const el=$('s'+k);
+    const inn=k===1?1:pr(t,aB-.01,aB+.13), out=k<13?1-pr(t,bB-.09,bB-.01):1;
+    el.style.opacity=Math.min(inn,out);
+    el.style.transform=`translateY(${k===1?0:lerp(14,0,eo(pr(t,aB-.01,aB+.22)))}px)`;
+    const kk=$('k'+k);if(kk){const q=pr(t,KW[k]-.05,KW[k]+.35);kk.style.transform=`scale(${1+.1*Math.sin(Math.PI*q)})`}
+  }
+  const n=TKT.filter(x=>t>=x).length;
+  if(n!==cntN){cntN=n;$('cnt').textContent=n+'/4';[...document.querySelectorAll('.pips i')].forEach((e,i)=>e.classList.toggle('on',i<n))}
+  const tn=TKT[Math.max(0,n-1)];const pq=n>0?pr(t,tn,tn+.35):0;
+  $('cnt').style.transform=`scale(${1+.35*Math.sin(Math.PI*pq)})`;$('cnt').style.transformOrigin='0 50%';
+}
+function ctaLetters2(t,T0){for(let i=1;i<=3;i++){const e=$('cl'+i);const t0=T0+(i-1)*.04,p=pr(t,t0,t0+.22);e.style.opacity=p;e.setAttribute('transform','translate(0,'+lerp(40,0,eo(p))+')');e.style.filter=p>=1?'none':'blur('+((1-eo(p))*8)+'px)'}}
+const EFS=[...document.querySelectorAll('.ef')];
+function efApply(c){EFS.forEach(e=>{const xl=+e.dataset.xl,xr=+e.dataset.xr;const l=540+(xl-c.fx)*c.z,r=540+(xr-c.fx)*c.z;e.style.opacity=pr(l,136,160)*(1-pr(r,920,944))})}
+window.render=function(tt){
+  t=tt;
+  const c=applyCam(t);efApply(c);
+  const Lk=ease(SKT,t);
+  // ---- house A: pop, blink on "aluguel", grey when left behind (F11)
+  {const hp=1;$("plA").style.opacity=1;
+   const ta=wt(1,'aluguel'),bl=(t>=ta&&t<F(2)+.3)?(Math.sin((t-ta)*9)>0?1:0):0;$('haloA').style.opacity=bl;
+   const g=pr(t,F(11)+.05,F(11)+.9),ha=$('houseA');ha.style.opacity=(1-pr(t,F(4),F(4)+.4)+pr(t,F(11)-.05,F(11)+.5))*(1-.62*g);ha.style.filter=g>0?`grayscale(${g})`:'none';
+   ha.setAttribute('transform',`translate(140,1700) scale(${lerp(.5,1,bo(hp))}) translate(-140,-1700)`)}
+  // ---- ghosts of the staircase (dashed), stations
+  [-.35,-.15,.05,.25].forEach((a,n)=>{const g=$('gh'+n);const real=pr(t,RT[n],RT[n]+.2);
+    const tv=n===0?1-.65*(pr(t,tTitle0,tTitle0+.2)*(1-pr(t,F(3)+.5,F(3)+.8))):1;
+    g.style.opacity=pr(t,a,a+.45)*(1-real)*tv});
+  ST.forEach((s,i)=>{const a=[2.6,F(9)+1.35,F(12)+1.4,F(13)+.95][i];popG($('sn'+i),a,s[0],s[1],.35);$('sn'+i).style.opacity=t<a?0:1});
+  MINL.forEach((q,i)=>{$('mn'+i).style.opacity=(t>.5&&Lk+500>=q)?1:0});
+  // ---- F2 title lettering HOUSE FLIP + underline
+  {const tb=TB,p=pr(t,tTitle0,tTitle1+.55);$('clipTR').setAttribute('width',(tb.width+40)*eio(p));
+   const up=pr(t,tTitle1+.15,tTitle1+.5);$('ul').setAttribute('stroke-dashoffset',700*(1-eo(up)));
+   const g=$('titleG');g.style.opacity=(t<tTitle0?0:1)*(1-pr(t,F(3)+.5,F(3)+.8))}
+  // ---- F3 top hat struck with marker
+  {const p=pr(t,tHat,tHat+.4),o=(t<tHat?0:1)*(1-pr(t,F(4)-.12,F(4)+.1));$('hatG').style.opacity=o;
+   $('hatI').setAttribute('transform',`scale(${1.9*Math.max(.001,bo(p))})`);$('hatG').setAttribute('transform',`translate(${CXW},1250)`);
+   $('x1').setAttribute('stroke-dashoffset',400*(1-eo(pr(t,tRico,tRico+.22))));$('x2').setAttribute('stroke-dashoffset',400*(1-eo(pr(t,tRico+.2,tRico+.42))))}
+  // ---- F4 numbers 1 2 3
+  [0,1,2].forEach(i=>{const a=F(4)+.05+i*.3;const cx=CXW-200+i*200;popG($('nm'+i),a,cx,1262,.3);
+    const o=1-pr(t,F(5)-.12,F(5)+.1);$('nm'+i).style.opacity=(t<a?0:1)*o});
+  // ---- F5 building 0 (planta) + R$ 800 tag
+  {const p1=pr(t,RT[0],RT[0]+.5),grow=pr(t,F(6)+.15,wt(6,'sobe')+.4),k=lerp(BLD[0].k0,BLD[0].k1,eio(grow));
+   placeB(0,p1,k,pr(t,wt(7,'valorizar')-.1,wt(7,'valorizar')+1.0),1);
+   const cr=$('crane0');cr.style.opacity=(t<RT[0]+.45?0:1)*(1-pr(t,wt(6,"sobe")+.0,wt(6,"sobe")+.3));
+   const ta=wt(5,'oitocentos')+.02;popG($('tag'),ta,1000,1352,.35);
+   $('tag').style.opacity=(t<ta?0:1)*(1-pr(t,F(6)+.05,F(6)+.25))}
+  // ---- F6 coins in a queue
+  for(let i=0;i<5;i++){const a=F(6)+.1+i*.36,p=pr(t,a,a+.3);const g=$('cn'+i);
+    g.setAttribute('transform',`translate(0,${lerp(-150,0,bo(p))})`);g.style.opacity=(t<a?0:1)*(1-pr(t,F(7)+.2,F(7)+.45))}
+  // ---- F7 arrow up (valorizar)
+  {const a=F(7)+.3,p=pr(t,a,a+.4),g=$('arr');g.style.opacity=(t<a?0:1)*(1-pr(t,F(8)-.05,F(8)+.2));
+   g.setAttribute('transform',`translate(0,${lerp(70,0,eo(p))-9*Math.sin(t*6)*p})`)}
+  // ---- F8 VENDIDO sign
+  {const a=wt(8,'vende')-.12,p=pr(t,a,a+.3);const g=$('sign');g.style.opacity=(t<a?0:1)*(1-pr(t,F(9)+.1,F(9)+.4));
+   const sh=(t>a+.28&&t<a+.55)?Math.sin((t-a-.28)*80)*3*(1-pr(t,a+.28,a+.55)):0;
+   g.setAttribute('transform',`translate(${sh},${lerp(-130,0,bo(p))})`)}
+  // ---- F9 building 1, F10 lit + balcony + trees
+  {const p=pr(t,RT[1],RT[1]+.5);placeB(1,p,1.0,pr(t,F(10)+.1,wt(10,'queria')+.3),1);
+   const b=pr(t,wt(10,'espaco')+.1,wt(10,'espaco')+.45);$('bal').style.opacity=b;$('bal').setAttribute('transform',`translate(0,${lerp(-18,0,eo(b))})`);
+   [0,1].forEach(i=>{const a=wt(10,'bairro')+.15+i*.28;popG($('tr'+i),a,[1540,1660][i],1490,.35);$('tr'+i).style.opacity=t<a?0:1})}
+  // ---- F12 building 2, F13 step lights up
+  {placeB(2,pr(t,RT[2],RT[2]+.5),1.0,pr(t,RT[2]+.3,RT[2]+1.1),1);
+   const p3=pr(t,RT[3],RT[3]+.4);placeB(3,p3,.5,pr(t,RT[3]+.1,RT[3]+.6),1);
+   const gl=pr(t,RT[3],RT[3]+.3);$('glow3').style.opacity=.9*gl*(.75+.25*Math.sin(t*10))}
+  // ---- F11 hop arc first -> next apê, X over the rent house
+  {const a0=F(11)+.15,a1=wt(11,'proximo')+.25,p=pr(t,a0,a1),o=1-pr(t,F(12)+.1,F(12)+.4);
+   $('arc').setAttribute('stroke-dashoffset',700*(1-eio(p)));$('arc').style.opacity=o;$('arh').style.opacity=(p>.93?1:0)*o;
+   const tv=wt(11,'voltar')-.05;$('hx1').setAttribute('stroke-dashoffset',400*(1-eo(pr(t,tv,tv+.22))));$('hx2').setAttribute('stroke-dashoffset',400*(1-eo(pr(t,tv+.2,tv+.42))))}
+  // ---- line reveal ahead of the stickman
+  {pt.setAttribute('stroke-dasharray',`${LT} ${LT+50}`);const len=Math.min(LT,Lk+650);pt.setAttribute('stroke-dashoffset',String(LT-len));pt.style.opacity=1;$('pt0').style.opacity=1}
+  // ---- stickman
+  {const p=pt.getPointAtLength(Math.min(Lk,LT-.5));
+   const v=Math.abs(ease(SKT,t+0.05)-ease(SKT,t-0.05));
+   let mode='idle';if(t<.25)mode='hide';else if(v>1)mode='walk';else if(t>=tTitle1&&t<F(3)+.2)mode='arms';
+   if(t>=T-.1)mode='cheer';
+   const sc=1.5*Math.max(.2,bo(pr(t,.25,.55)));
+   setStick(p.x,p.y,mode,t,sc);
+   SK.x=ST[3][0];SK.y=ST[3][1];fwFrame(t,SK,FW)}
+  $('world').style.opacity=1-pr(t,T-.3,T-.05);
+  ctaLetters2(t,T);
+  $('dark').style.opacity=1-pr(t,T-.4,T);
+  tcRender(t);
+  legend2(t);
+};
+render(0);
+
+</script></body></html>

@@ -1,0 +1,31 @@
+{
+  "key": "c3ca1c9136b75757",
+  "engine": "mc256-3",
+  "provider": "CPUExecutionProvider",
+  "id": "r001",
+  "method": "cut",
+  "source": null,
+  "base": "cut.mp4",
+  "note": "edl.json was not found",
+  "frames": 1608,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "stats": {
+    "frames": 1608,
+    "person_frames": 1497,
+    "top": 0.25521,
+    "top_median": 0.40313,
+    "left": 0.0,
+    "right": 1.0,
+    "head_cx": 0.50501,
+    "touch_left": 0.1349,
+    "touch_right": 0.1503,
+    "touch_bottom": 0.6627
+  },
+  "sync": null,
+  "seconds": 462.58,
+  "created_at": "2026-11-18T16:11:32-03:00"
+}

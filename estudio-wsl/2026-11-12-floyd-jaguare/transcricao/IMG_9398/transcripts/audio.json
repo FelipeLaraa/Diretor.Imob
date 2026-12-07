@@ -1,0 +1,352 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-12-floyd-jaguare/transcricao/IMG_9398/audio.wav",
+  "source_sig": "509348:1794509886092148446",
+  "source_sha256": "5c27eb344678cccc6cac8d0408a5266518c09e432f63f50ea1cca2d8f5600b73",
+  "cache_version": 2,
+  "requested_language": "auto",
+  "stem": "audio",
+  "duration": 15.915,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "São",
+      "start": 0.407,
+      "end": 0.52,
+      "prob": 0.954
+    },
+    {
+      "text": "apartamentos",
+      "start": 0.52,
+      "end": 1.22,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 1.22,
+      "end": 1.36,
+      "prob": 0.997
+    },
+    {
+      "text": "eu",
+      "start": 1.36,
+      "end": 1.46,
+      "prob": 0.996
+    },
+    {
+      "text": "consigo",
+      "start": 1.46,
+      "end": 1.78,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 1.78,
+      "end": 1.96,
+      "prob": 0.997
+    },
+    {
+      "text": "formalizar",
+      "start": 1.96,
+      "end": 2.46,
+      "prob": 0.998
+    },
+    {
+      "text": "uma",
+      "start": 2.46,
+      "end": 2.6,
+      "prob": 0.997
+    },
+    {
+      "text": "proposta",
+      "start": 2.6,
+      "end": 3.12,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 3.12,
+      "end": 3.26,
+      "prob": 0.989
+    },
+    {
+      "text": "R$",
+      "start": 3.26,
+      "end": 3.4,
+      "prob": 0.723
+    },
+    {
+      "text": "800,00",
+      "start": 3.4,
+      "end": 4.16,
+      "prob": 0.678
+    },
+    {
+      "text": "de",
+      "start": 4.16,
+      "end": 4.3,
+      "prob": 0.987
+    },
+    {
+      "text": "entrada",
+      "start": 4.3,
+      "end": 4.68,
+      "prob": 1.0
+    },
+    {
+      "text": "E",
+      "start": 4.68,
+      "end": 4.769,
+      "prob": 0.044
+    },
+    {
+      "text": "o",
+      "start": 5.2,
+      "end": 5.3,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 5.3,
+      "end": 5.5,
+      "prob": 1.0
+    },
+    {
+      "text": "bacana",
+      "start": 5.5,
+      "end": 5.94,
+      "prob": 0.999
+    },
+    {
+      "text": "é",
+      "start": 5.94,
+      "end": 6.06,
+      "prob": 0.983
+    },
+    {
+      "text": "que",
+      "start": 6.06,
+      "end": 6.12,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 6.12,
+      "end": 6.36,
+      "prob": 1.0
+    },
+    {
+      "text": "consegue",
+      "start": 6.36,
+      "end": 6.74,
+      "prob": 0.998
+    },
+    {
+      "text": "até",
+      "start": 6.74,
+      "end": 6.94,
+      "prob": 0.994
+    },
+    {
+      "text": "100%",
+      "start": 6.94,
+      "end": 7.66,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 7.66,
+      "end": 7.88,
+      "prob": 1.0
+    },
+    {
+      "text": "financiamento",
+      "start": 7.88,
+      "end": 8.62,
+      "prob": 1.0
+    },
+    {
+      "text": "dependendo",
+      "start": 8.62,
+      "end": 9.18,
+      "prob": 0.912
+    },
+    {
+      "text": "da",
+      "start": 9.18,
+      "end": 9.32,
+      "prob": 1.0
+    },
+    {
+      "text": "sua",
+      "start": 9.32,
+      "end": 9.52,
+      "prob": 1.0
+    },
+    {
+      "text": "renda",
+      "start": 9.52,
+      "end": 9.9,
+      "prob": 0.999
+    },
+    {
+      "text": "e",
+      "start": 10.241,
+      "end": 10.3,
+      "prob": 0.738
+    },
+    {
+      "text": "da",
+      "start": 10.3,
+      "end": 10.46,
+      "prob": 0.998
+    },
+    {
+      "text": "sua",
+      "start": 10.46,
+      "end": 10.64,
+      "prob": 0.999
+    },
+    {
+      "text": "simulação",
+      "start": 10.64,
+      "end": 11.22,
+      "prob": 0.999
+    },
+    {
+      "text": "de",
+      "start": 11.22,
+      "end": 11.34,
+      "prob": 0.998
+    },
+    {
+      "text": "financiamento",
+      "start": 11.34,
+      "end": 11.9,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 11.9,
+      "end": 12.04,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 12.04,
+      "end": 12.16,
+      "prob": 1.0
+    },
+    {
+      "text": "caixa",
+      "start": 12.16,
+      "end": 12.476,
+      "prob": 0.813
+    },
+    {
+      "text": "Me",
+      "start": 13.03,
+      "end": 13.14,
+      "prob": 0.968
+    },
+    {
+      "text": "chame",
+      "start": 13.14,
+      "end": 13.38,
+      "prob": 0.942
+    },
+    {
+      "text": "aqui",
+      "start": 13.38,
+      "end": 13.68,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 13.68,
+      "end": 13.768,
+      "prob": 0.98
+    },
+    {
+      "text": "eu",
+      "start": 14.14,
+      "end": 14.2,
+      "prob": 0.999
+    },
+    {
+      "text": "vou",
+      "start": 14.2,
+      "end": 14.3,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 14.3,
+      "end": 14.42,
+      "prob": 0.999
+    },
+    {
+      "text": "passar",
+      "start": 14.42,
+      "end": 14.68,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 14.68,
+      "end": 14.82,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 14.82,
+      "end": 14.96,
+      "prob": 1.0
+    },
+    {
+      "text": "cenário",
+      "start": 14.96,
+      "end": 15.46,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.407,
+      "end": 4.68,
+      "text": "São apartamentos que eu consigo te formalizar uma proposta com R$ 800,00 de entrada"
+    },
+    {
+      "start": 4.68,
+      "end": 12.476,
+      "text": "E o mais bacana é que você consegue até 100% de financiamento dependendo da sua renda e da sua simulação de financiamento com a caixa"
+    },
+    {
+      "start": 13.03,
+      "end": 15.46,
+      "text": "Me chame aqui que eu vou te passar o seu cenário"
+    }
+  ],
+  "prompt": " Minha Casa Minha Vida, Atmosfera Jaguaré, Vila Lobos, Jaguaré, Cury, corretor Floyd, Ian Gabriel",
+  "audio": {
+    "channels": 1,
+    "used": "mono",
+    "levels_db": [
+      -21.2
+    ],
+    "noise_db": -27.0,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 6
+  },
+  "timing": {
+    "audio_s": 0.31,
+    "whisper_s": 39.01,
+    "total_s": 39.31
+  },
+  "voice_seconds": 13.46
+}

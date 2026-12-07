@@ -1,0 +1,42 @@
+{
+  "key": "d53f25e51b550974",
+  "engine": "mc256-3",
+  "provider": "CPUExecutionProvider",
+  "id": "r027",
+  "method": "source",
+  "source": "/home/felipe/editonny-jobs/cury-tenor/IMG_1494_sdr.mp4",
+  "base": "cut.mp4",
+  "note": "",
+  "frames": 12,
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "stats": {
+    "frames": 12,
+    "person_frames": 12,
+    "top": 0.38646,
+    "top_median": 0.38958,
+    "left": 0.0,
+    "right": 1.0,
+    "head_cx": 0.58708,
+    "touch_left": 1.0,
+    "touch_right": 1.0,
+    "touch_bottom": 1.0
+  },
+  "sync": {
+    "start": {
+      "mad": 0.207,
+      "best_offset": 0,
+      "ok": true
+    },
+    "end": {
+      "mad": 0.207,
+      "best_offset": 0,
+      "ok": true
+    }
+  },
+  "seconds": 5.47,
+  "created_at": "2026-11-04T21:47:22-03:00"
+}

@@ -1,0 +1,219 @@
+{
+ "r1": {
+  "joins_in_speech": [
+   23.5,
+   37.8,
+   41.63
+  ],
+  "n_joins": 22,
+  "energy_longest_quiet": [
+   4.4,
+   0.25
+  ],
+  "energy_runs_gt_0_3": [],
+  "file": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/render/Matheus-Reel1-Aluguel.mp4",
+  "dur": 43.72,
+  "mb": 15.59,
+  "I": "-14.2",
+  "TP": "-2.1",
+  "max_gap_words": [
+   0.28,
+   9.66
+  ],
+  "longest_silence_38dB": null,
+  "n_silences_gt_0_3": [],
+  "last_word_end": 43.64,
+  "diffs": [
+   [
+    "replace",
+    "4700",
+    "r $ 4 700"
+   ],
+   [
+    "replace",
+    "8000 consigo",
+    "r $ 8 000 consegui"
+   ],
+   [
+    "insert",
+    "",
+    "r $"
+   ],
+   [
+    "insert",
+    "",
+    "r $"
+   ],
+   [
+    "replace",
+    "construtora",
+    "consultora"
+   ],
+   [
+    "replace",
+    "cinco",
+    "5"
+   ],
+   [
+    "replace",
+    "parque",
+    "parcs"
+   ],
+   [
+    "replace",
+    "ao",
+    "a"
+   ]
+  ]
+ },
+ "r2": {
+  "joins_in_speech": [
+   28.6
+  ],
+  "n_joins": 18,
+  "energy_longest_quiet": [
+   25.75,
+   0.27
+  ],
+  "energy_runs_gt_0_3": [],
+  "file": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/render/Matheus-Reel2-SemCLT.mp4",
+  "dur": 40.49,
+  "mb": 14.95,
+  "I": "-14.1",
+  "TP": "-2.4",
+  "max_gap_words": [
+   0.42,
+   20.32
+  ],
+  "longest_silence_38dB": null,
+  "n_silences_gt_0_3": [],
+  "last_word_end": 40.4,
+  "diffs": [
+   [
+    "replace",
+    "4700",
+    "r $4 700 00"
+   ],
+   [
+    "replace",
+    "ser",
+    "do"
+   ],
+   [
+    "replace",
+    "500",
+    "r $500 00"
+   ],
+   [
+    "replace",
+    "construtora",
+    "consultora"
+   ],
+   [
+    "replace",
+    "300",
+    "r $300 00"
+   ],
+   [
+    "replace",
+    "morando",
+    "morano"
+   ],
+   [
+    "replace",
+    "1200",
+    "r $1 200 00"
+   ]
+  ]
+ },
+ "r3": {
+  "joins_in_speech": [
+   1.47,
+   3.23,
+   10.0
+  ],
+  "n_joins": 13,
+  "energy_longest_quiet": [
+   18.53,
+   0.22
+  ],
+  "energy_runs_gt_0_3": [],
+  "file": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/render/Matheus-Reel3-VillaLobos.mp4",
+  "dur": 20.79,
+  "mb": 8.37,
+  "I": "-14.1",
+  "TP": "-2.2",
+  "max_gap_words": [
+   0.46,
+   6.96
+  ],
+  "longest_silence_38dB": null,
+  "n_silences_gt_0_3": [],
+  "last_word_end": 20.7,
+  "diffs": [
+   [
+    "replace",
+    "800",
+    "r $800"
+   ],
+   [
+    "replace",
+    "villa",
+    "vila"
+   ],
+   [
+    "replace",
+    "800",
+    "r $800"
+   ]
+  ]
+ },
+ "r4": {
+  "joins_in_speech": [],
+  "n_joins": 14,
+  "energy_longest_quiet": [
+   10.55,
+   0.2
+  ],
+  "energy_runs_gt_0_3": [],
+  "file": "/home/felipe/Downloads/editonny/2026-11-16-matheus-corretor/render/Matheus-Reel4-BarraFunda.mp4",
+  "dur": 25.42,
+  "mb": 9.3,
+  "I": "-14.1",
+  "TP": "-2.4",
+  "max_gap_words": [
+   0.16,
+   13.7
+  ],
+  "longest_silence_38dB": null,
+  "n_silences_gt_0_3": [],
+  "last_word_end": 25.34,
+  "diffs": [
+   [
+    "replace",
+    "quer",
+    "reais é"
+   ],
+   [
+    "insert",
+    "",
+    "reais"
+   ],
+   [
+    "replace",
+    "dois",
+    "2"
+   ],
+   [
+    "replace",
+    "cinco",
+    "5"
+   ],
+   [
+    "replace",
+    "e",
+    "em"
+   ]
+  ]
+ }
+}

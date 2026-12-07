@@ -1,0 +1,12 @@
+<!doctype html><html><body style="margin:0"><canvas id=c width=1080 height=1920></canvas>
+<script type="importmap">{"imports":{"three":"/vendor/three.module.js"}}</script>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from '/vendor/jsm/loaders/GLTFLoader.js';
+const gl=document.getElementById('c').getContext('webgl2');console.log('LOG gl',!!gl, gl&&gl.getParameter(gl.VERSION));
+for(const n of ['Xbot','Soldier']){
+const g=await new GLTFLoader().loadAsync('/vendor/models/'+n+'.glb');
+console.log('LOG',n,'anims',g.animations.map(a=>a.name+':'+a.duration.toFixed(2)).join(','));
+g.scene.traverse(o=>{if(o.isMesh||o.isSkinnedMesh){o.geometry.computeBoundingBox();const b=o.geometry.boundingBox;console.log('LOG',n,o.type,o.name,o.material.name,o.geometry.attributes.position.count,[b.min.x,b.min.y,b.min.z].map(v=>v.toFixed(2)).join(','),[b.max.x,b.max.y,b.max.z].map(v=>v.toFixed(2)).join(','),!!o.geometry.attributes.uv)}if(o.isBone&&n=='Xbot')console.log('LOG bone',o.name)});
+}
+window.READY=true;window.renderAt=()=>{};
+</script></body></html>

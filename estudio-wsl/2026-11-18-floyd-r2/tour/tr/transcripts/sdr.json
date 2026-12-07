@@ -1,0 +1,1066 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-18-floyd-r2/tour/raw/sdr.mp4",
+  "source_sig": "93392015:1795027920604501825",
+  "source_sha256": "1751ee5b4fc725aa794a720a3e8d99177da22c73d6dff5fcc9e5ab72ceef4f59",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "sdr",
+  "duration": 60.308,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Olha",
+      "start": 1.644,
+      "end": 1.82,
+      "prob": 0.785
+    },
+    {
+      "text": "esse",
+      "start": 1.82,
+      "end": 2.0,
+      "prob": 0.991
+    },
+    {
+      "text": "meu",
+      "start": 2.0,
+      "end": 2.16,
+      "prob": 0.996
+    },
+    {
+      "text": "cliente",
+      "start": 2.16,
+      "end": 2.58,
+      "prob": 1.0
+    },
+    {
+      "text": "aqui",
+      "start": 2.58,
+      "end": 2.8,
+      "prob": 0.997
+    },
+    {
+      "text": "Que",
+      "start": 2.8,
+      "end": 3.18,
+      "prob": 0.146
+    },
+    {
+      "text": "comprou",
+      "start": 3.18,
+      "end": 3.48,
+      "prob": 0.999
+    },
+    {
+      "text": "essa",
+      "start": 3.48,
+      "end": 3.64,
+      "prob": 0.997
+    },
+    {
+      "text": "planta",
+      "start": 3.64,
+      "end": 3.98,
+      "prob": 1.0
+    },
+    {
+      "text": "super",
+      "start": 3.98,
+      "end": 4.26,
+      "prob": 0.942
+    },
+    {
+      "text": "bacana",
+      "start": 4.26,
+      "end": 4.74,
+      "prob": 0.999
+    },
+    {
+      "text": "De",
+      "start": 4.74,
+      "end": 4.92,
+      "prob": 0.946
+    },
+    {
+      "text": "dois",
+      "start": 4.92,
+      "end": 5.14,
+      "prob": 0.969
+    },
+    {
+      "text": "dormitórios",
+      "start": 5.14,
+      "end": 5.76,
+      "prob": 0.999
+    },
+    {
+      "text": "com",
+      "start": 5.76,
+      "end": 5.98,
+      "prob": 0.565
+    },
+    {
+      "text": "esse",
+      "start": 5.98,
+      "end": 6.24,
+      "prob": 0.997
+    },
+    {
+      "text": "fluxo",
+      "start": 6.24,
+      "end": 6.74,
+      "prob": 0.99
+    },
+    {
+      "text": "De",
+      "start": 6.74,
+      "end": 6.84,
+      "prob": 0.562
+    },
+    {
+      "text": "pagamento",
+      "start": 6.84,
+      "end": 7.48,
+      "prob": 1.0
+    },
+    {
+      "text": "com",
+      "start": 7.909,
+      "end": 7.98,
+      "prob": 0.863
+    },
+    {
+      "text": "atozinho",
+      "start": 7.98,
+      "end": 8.42,
+      "prob": 0.798
+    },
+    {
+      "text": "Uma",
+      "start": 8.42,
+      "end": 8.54,
+      "prob": 0.956
+    },
+    {
+      "text": "entrada",
+      "start": 8.54,
+      "end": 8.78,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 8.78,
+      "end": 8.94,
+      "prob": 1.0
+    },
+    {
+      "text": "800",
+      "start": 8.94,
+      "end": 9.22,
+      "prob": 0.694
+    },
+    {
+      "text": "reais,",
+      "start": 9.22,
+      "end": 9.62,
+      "prob": 0.998
+    },
+    {
+      "text": "tá?",
+      "start": 9.7,
+      "end": 9.78,
+      "prob": 0.998
+    },
+    {
+      "text": "Pessoal,",
+      "start": 10.2,
+      "end": 10.44,
+      "prob": 0.99
+    },
+    {
+      "text": "uma",
+      "start": 10.5,
+      "end": 10.58,
+      "prob": 0.99
+    },
+    {
+      "text": "planta",
+      "start": 10.58,
+      "end": 11.34,
+      "prob": 0.995
+    },
+    {
+      "text": "super",
+      "start": 11.34,
+      "end": 11.62,
+      "prob": 0.991
+    },
+    {
+      "text": "bacana",
+      "start": 11.62,
+      "end": 12.16,
+      "prob": 1.0
+    },
+    {
+      "text": "Vindo",
+      "start": 12.16,
+      "end": 12.8,
+      "prob": 0.998
+    },
+    {
+      "text": "pra",
+      "start": 12.8,
+      "end": 12.96,
+      "prob": 0.863
+    },
+    {
+      "text": "cá",
+      "start": 12.96,
+      "end": 13.12,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 13.12,
+      "end": 13.22,
+      "prob": 0.886
+    },
+    {
+      "text": "gente",
+      "start": 13.22,
+      "end": 13.38,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 13.38,
+      "end": 13.56,
+      "prob": 0.999
+    },
+    {
+      "text": "vai",
+      "start": 13.56,
+      "end": 13.74,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 13.74,
+      "end": 13.88,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 13.88,
+      "end": 13.98,
+      "prob": 0.977
+    },
+    {
+      "text": "espaço",
+      "start": 13.98,
+      "end": 14.3,
+      "prob": 0.984
+    },
+    {
+      "text": "da",
+      "start": 14.3,
+      "end": 14.46,
+      "prob": 0.899
+    },
+    {
+      "text": "cozinha",
+      "start": 14.46,
+      "end": 14.96,
+      "prob": 0.96
+    },
+    {
+      "text": "Que",
+      "start": 14.96,
+      "end": 15.36,
+      "prob": 0.998
+    },
+    {
+      "text": "é",
+      "start": 15.36,
+      "end": 15.44,
+      "prob": 1.0
+    },
+    {
+      "text": "integrado",
+      "start": 15.44,
+      "end": 15.94,
+      "prob": 0.867
+    },
+    {
+      "text": "aqui",
+      "start": 15.94,
+      "end": 16.12,
+      "prob": 0.994
+    },
+    {
+      "text": "com",
+      "start": 16.12,
+      "end": 16.3,
+      "prob": 0.909
+    },
+    {
+      "text": "a",
+      "start": 16.3,
+      "end": 16.34,
+      "prob": 0.99
+    },
+    {
+      "text": "área",
+      "start": 16.34,
+      "end": 16.44,
+      "prob": 1.0
+    },
+    {
+      "text": "de",
+      "start": 16.44,
+      "end": 16.58,
+      "prob": 0.959
+    },
+    {
+      "text": "serviço",
+      "start": 16.58,
+      "end": 17.14,
+      "prob": 0.994
+    },
+    {
+      "text": "Tá",
+      "start": 17.14,
+      "end": 17.32,
+      "prob": 0.942
+    },
+    {
+      "text": "bom?",
+      "start": 17.32,
+      "end": 17.56,
+      "prob": 1.0
+    },
+    {
+      "text": "Aqui",
+      "start": 18.41,
+      "end": 18.655,
+      "prob": 0.736
+    },
+    {
+      "text": "no",
+      "start": 18.655,
+      "end": 18.775,
+      "prob": 0.992
+    },
+    {
+      "text": "decorado,",
+      "start": 18.775,
+      "end": 19.315,
+      "prob": 0.985
+    },
+    {
+      "text": "o",
+      "start": 19.495,
+      "end": 19.715,
+      "prob": 0.991
+    },
+    {
+      "text": "pessoal",
+      "start": 19.715,
+      "end": 19.895,
+      "prob": 0.999
+    },
+    {
+      "text": "colocou",
+      "start": 19.895,
+      "end": 20.255,
+      "prob": 0.999
+    },
+    {
+      "text": "essa",
+      "start": 20.255,
+      "end": 20.415,
+      "prob": 0.982
+    },
+    {
+      "text": "mesa,",
+      "start": 20.415,
+      "end": 20.815,
+      "prob": 1.0
+    },
+    {
+      "text": "mas",
+      "start": 20.995,
+      "end": 21.255,
+      "prob": 0.998
+    },
+    {
+      "text": "também",
+      "start": 21.255,
+      "end": 21.475,
+      "prob": 1.0
+    },
+    {
+      "text": "daria",
+      "start": 21.475,
+      "end": 21.755,
+      "prob": 0.998
+    },
+    {
+      "text": "para",
+      "start": 21.755,
+      "end": 21.875,
+      "prob": 0.541
+    },
+    {
+      "text": "colocar",
+      "start": 21.875,
+      "end": 22.175,
+      "prob": 0.999
+    },
+    {
+      "text": "uma",
+      "start": 22.175,
+      "end": 22.295,
+      "prob": 0.998
+    },
+    {
+      "text": "bancada.",
+      "start": 22.295,
+      "end": 22.875,
+      "prob": 1.0
+    },
+    {
+      "text": "Ficaria",
+      "start": 23.135,
+      "end": 23.475,
+      "prob": 0.997
+    },
+    {
+      "text": "super",
+      "start": 23.475,
+      "end": 23.835,
+      "prob": 0.999
+    },
+    {
+      "text": "legal.",
+      "start": 23.835,
+      "end": 24.235,
+      "prob": 0.951
+    },
+    {
+      "text": "Aqui",
+      "start": 24.695,
+      "end": 24.895,
+      "prob": 0.998
+    },
+    {
+      "text": "a",
+      "start": 24.895,
+      "end": 25.035,
+      "prob": 0.993
+    },
+    {
+      "text": "gente",
+      "start": 25.035,
+      "end": 25.195,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 25.195,
+      "end": 25.415,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 25.415,
+      "end": 25.615,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 25.615,
+      "end": 25.815,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 25.815,
+      "end": 26.255,
+      "prob": 0.999
+    },
+    {
+      "text": "espaço",
+      "start": 26.255,
+      "end": 26.595,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 26.595,
+      "end": 26.755,
+      "prob": 1.0
+    },
+    {
+      "text": "primeiro",
+      "start": 26.755,
+      "end": 27.075,
+      "prob": 0.998
+    },
+    {
+      "text": "dormitório.",
+      "start": 27.075,
+      "end": 27.775,
+      "prob": 0.998
+    },
+    {
+      "text": "Já",
+      "start": 28.115,
+      "end": 28.595,
+      "prob": 0.992
+    },
+    {
+      "text": "tirou",
+      "start": 28.595,
+      "end": 28.935,
+      "prob": 0.874
+    },
+    {
+      "text": "um",
+      "start": 28.935,
+      "end": 29.075,
+      "prob": 0.999
+    },
+    {
+      "text": "cochilão",
+      "start": 29.075,
+      "end": 29.575,
+      "prob": 0.997
+    },
+    {
+      "text": "aqui,",
+      "start": 29.575,
+      "end": 29.935,
+      "prob": 1.0
+    },
+    {
+      "text": "nossa.",
+      "start": 30.075,
+      "end": 30.575,
+      "prob": 0.507
+    },
+    {
+      "text": "E",
+      "start": 31.577,
+      "end": 32.076,
+      "prob": 0.288
+    },
+    {
+      "text": "aqui",
+      "start": 32.645,
+      "end": 32.865,
+      "prob": 0.975
+    },
+    {
+      "text": "a",
+      "start": 32.865,
+      "end": 33.045,
+      "prob": 0.869
+    },
+    {
+      "text": "gente",
+      "start": 33.045,
+      "end": 33.205,
+      "prob": 1.0
+    },
+    {
+      "text": "já",
+      "start": 33.205,
+      "end": 33.385,
+      "prob": 0.989
+    },
+    {
+      "text": "vai",
+      "start": 33.385,
+      "end": 33.545,
+      "prob": 1.0
+    },
+    {
+      "text": "ter",
+      "start": 33.545,
+      "end": 33.665,
+      "prob": 1.0
+    },
+    {
+      "text": "espaço",
+      "start": 33.665,
+      "end": 34.025,
+      "prob": 0.939
+    },
+    {
+      "text": "da",
+      "start": 34.025,
+      "end": 34.205,
+      "prob": 0.97
+    },
+    {
+      "text": "sala",
+      "start": 34.205,
+      "end": 34.485,
+      "prob": 1.0
+    },
+    {
+      "text": "também,",
+      "start": 34.485,
+      "end": 34.825,
+      "prob": 0.976
+    },
+    {
+      "text": "super",
+      "start": 35.185,
+      "end": 35.625,
+      "prob": 0.998
+    },
+    {
+      "text": "legal,",
+      "start": 35.625,
+      "end": 36.065,
+      "prob": 0.995
+    },
+    {
+      "text": "bem",
+      "start": 36.365,
+      "end": 36.625,
+      "prob": 0.999
+    },
+    {
+      "text": "acomodativo,",
+      "start": 37.155,
+      "end": 38.225,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 38.745,
+      "end": 38.845,
+      "prob": 0.992
+    },
+    {
+      "text": "segundo",
+      "start": 38.845,
+      "end": 39.185,
+      "prob": 0.997
+    },
+    {
+      "text": "dormitório",
+      "start": 39.185,
+      "end": 39.865,
+      "prob": 0.999
+    },
+    {
+      "text": "que",
+      "start": 39.865,
+      "end": 40.005,
+      "prob": 0.909
+    },
+    {
+      "text": "daria",
+      "start": 40.005,
+      "end": 40.265,
+      "prob": 0.999
+    },
+    {
+      "text": "para",
+      "start": 40.265,
+      "end": 40.385,
+      "prob": 0.815
+    },
+    {
+      "text": "fazer",
+      "start": 40.385,
+      "end": 40.645,
+      "prob": 1.0
+    },
+    {
+      "text": "um",
+      "start": 40.645,
+      "end": 40.785,
+      "prob": 1.0
+    },
+    {
+      "text": "closet,",
+      "start": 40.785,
+      "end": 41.265,
+      "prob": 0.994
+    },
+    {
+      "text": "enfim,",
+      "start": 41.905,
+      "end": 43.065,
+      "prob": 0.966
+    },
+    {
+      "text": "um",
+      "start": 43.365,
+      "end": 43.525,
+      "prob": 1.0
+    },
+    {
+      "text": "escritório",
+      "start": 43.525,
+      "end": 44.125,
+      "prob": 1.0
+    },
+    {
+      "text": "também",
+      "start": 44.125,
+      "end": 44.445,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 44.445,
+      "end": 45.125,
+      "prob": 0.632
+    },
+    {
+      "text": "por",
+      "start": 45.125,
+      "end": 45.685,
+      "prob": 0.786
+    },
+    {
+      "text": "final",
+      "start": 45.685,
+      "end": 46.065,
+      "prob": 0.999
+    },
+    {
+      "text": "o",
+      "start": 46.065,
+      "end": 46.425,
+      "prob": 0.942
+    },
+    {
+      "text": "banheiro,",
+      "start": 46.425,
+      "end": 46.905,
+      "prob": 1.0
+    },
+    {
+      "text": "super",
+      "start": 47.695,
+      "end": 48.205,
+      "prob": 1.0
+    },
+    {
+      "text": "espaçoso.",
+      "start": 48.205,
+      "end": 48.945,
+      "prob": 0.999
+    },
+    {
+      "text": "Peraí",
+      "start": 50.251,
+      "end": 50.515,
+      "prob": 0.572
+    },
+    {
+      "text": "até",
+      "start": 50.515,
+      "end": 50.795,
+      "prob": 0.996
+    },
+    {
+      "text": "pra",
+      "start": 50.795,
+      "end": 50.975,
+      "prob": 0.581
+    },
+    {
+      "text": "tomar",
+      "start": 50.975,
+      "end": 51.235,
+      "prob": 0.98
+    },
+    {
+      "text": "um",
+      "start": 51.235,
+      "end": 51.355,
+      "prob": 0.889
+    },
+    {
+      "text": "banhozinho",
+      "start": 51.355,
+      "end": 51.675,
+      "prob": 0.99
+    },
+    {
+      "text": "aqui",
+      "start": 51.675,
+      "end": 51.855,
+      "prob": 0.995
+    },
+    {
+      "text": "agora.",
+      "start": 51.855,
+      "end": 52.255,
+      "prob": 0.995
+    },
+    {
+      "text": "E",
+      "start": 52.535,
+      "end": 52.835,
+      "prob": 0.999
+    },
+    {
+      "text": "se",
+      "start": 52.835,
+      "end": 53.015,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 53.015,
+      "end": 53.275,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 53.275,
+      "end": 53.475,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 53.475,
+      "end": 53.695,
+      "prob": 1.0
+    },
+    {
+      "text": "informações,",
+      "start": 53.695,
+      "end": 54.315,
+      "prob": 1.0
+    },
+    {
+      "text": "quer",
+      "start": 54.635,
+      "end": 54.875,
+      "prob": 0.998
+    },
+    {
+      "text": "um",
+      "start": 54.875,
+      "end": 55.035,
+      "prob": 1.0
+    },
+    {
+      "text": "fluxo,",
+      "start": 55.035,
+      "end": 55.575,
+      "prob": 0.998
+    },
+    {
+      "text": "assim",
+      "start": 55.675,
+      "end": 56.075,
+      "prob": 0.999
+    },
+    {
+      "text": "como",
+      "start": 56.075,
+      "end": 56.375,
+      "prob": 1.0
+    },
+    {
+      "text": "esse",
+      "start": 56.375,
+      "end": 56.515,
+      "prob": 0.998
+    },
+    {
+      "text": "meu",
+      "start": 56.515,
+      "end": 56.675,
+      "prob": 1.0
+    },
+    {
+      "text": "cliente",
+      "start": 56.675,
+      "end": 56.995,
+      "prob": 1.0
+    },
+    {
+      "text": "comprou,",
+      "start": 56.995,
+      "end": 57.415,
+      "prob": 0.999
+    },
+    {
+      "text": "me",
+      "start": 57.695,
+      "end": 57.855,
+      "prob": 1.0
+    },
+    {
+      "text": "chama",
+      "start": 57.855,
+      "end": 58.115,
+      "prob": 0.997
+    },
+    {
+      "text": "aqui",
+      "start": 58.115,
+      "end": 58.295,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 58.295,
+      "end": 58.395,
+      "prob": 1.0
+    },
+    {
+      "text": "eu",
+      "start": 58.395,
+      "end": 58.475,
+      "prob": 1.0
+    },
+    {
+      "text": "te",
+      "start": 58.475,
+      "end": 58.535,
+      "prob": 1.0
+    },
+    {
+      "text": "passo",
+      "start": 58.535,
+      "end": 58.795,
+      "prob": 0.995
+    },
+    {
+      "text": "mais",
+      "start": 58.795,
+      "end": 59.015,
+      "prob": 1.0
+    },
+    {
+      "text": "informações.",
+      "start": 59.015,
+      "end": 59.535,
+      "prob": 1.0
+    }
+  ],
+  "segments": [
+    {
+      "start": 1.644,
+      "end": 2.8,
+      "text": "Olha esse meu cliente aqui"
+    },
+    {
+      "start": 2.8,
+      "end": 4.74,
+      "text": "Que comprou essa planta super bacana"
+    },
+    {
+      "start": 4.74,
+      "end": 6.74,
+      "text": "De dois dormitórios com esse fluxo"
+    },
+    {
+      "start": 6.74,
+      "end": 8.42,
+      "text": "De pagamento com atozinho"
+    },
+    {
+      "start": 8.42,
+      "end": 9.78,
+      "text": "Uma entrada de 800 reais, tá?"
+    },
+    {
+      "start": 10.2,
+      "end": 12.16,
+      "text": "Pessoal, uma planta super bacana"
+    },
+    {
+      "start": 12.16,
+      "end": 14.96,
+      "text": "Vindo pra cá a gente já vai ter o espaço da cozinha"
+    },
+    {
+      "start": 14.96,
+      "end": 17.14,
+      "text": "Que é integrado aqui com a área de serviço"
+    },
+    {
+      "start": 17.14,
+      "end": 17.56,
+      "text": "Tá bom?"
+    },
+    {
+      "start": 18.41,
+      "end": 22.875,
+      "text": "Aqui no decorado, o pessoal colocou essa mesa, mas também daria para colocar uma bancada."
+    },
+    {
+      "start": 23.135,
+      "end": 24.235,
+      "text": "Ficaria super legal."
+    },
+    {
+      "start": 24.695,
+      "end": 27.775,
+      "text": "Aqui a gente já vai ter o espaço do primeiro dormitório."
+    },
+    {
+      "start": 28.115,
+      "end": 30.575,
+      "text": "Já tirou um cochilão aqui, nossa."
+    },
+    {
+      "start": 31.577,
+      "end": 48.945,
+      "text": "E aqui a gente já vai ter espaço da sala também, super legal, bem acomodativo, o segundo dormitório que daria para fazer um closet, enfim, um escritório também e por final o banheiro, super espaçoso."
+    },
+    {
+      "start": 50.251,
+      "end": 52.255,
+      "text": "Peraí até pra tomar um banhozinho aqui agora."
+    },
+    {
+      "start": 52.535,
+      "end": 57.415,
+      "text": "E se você quer mais informações, quer um fluxo, assim como esse meu cliente comprou,"
+    },
+    {
+      "start": 57.695,
+      "end": 59.535,
+      "text": "me chama aqui que eu te passo mais informações."
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.8,
+      -18.8
+    ],
+    "mix_db": -18.8,
+    "used": "mix",
+    "noise_db": -47.3,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 7
+  },
+  "timing": {
+    "audio_s": 0.92,
+    "whisper_s": 98.29,
+    "total_s": 99.22
+  },
+  "voice_seconds": 54.52
+}

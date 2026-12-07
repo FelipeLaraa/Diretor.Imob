@@ -1,0 +1,91 @@
+{
+ "fps": 30.0,
+ "fps_str": "30",
+ "width": 1080,
+ "height": 1920,
+ "duration": 23.6,
+ "frames": 708,
+ "video": "cut.mp4",
+ "segments": [
+  {
+   "id": "r001",
+   "source": "raw",
+   "src_start": 0.0,
+   "src_end": 1.35,
+   "out_start": 0,
+   "out_end": 1.35
+  },
+  {
+   "id": "r002",
+   "source": "raw",
+   "src_start": 6.0,
+   "src_end": 7.35,
+   "out_start": 1.35,
+   "out_end": 2.7
+  },
+  {
+   "id": "r003",
+   "source": "raw",
+   "src_start": 8.75,
+   "src_end": 9.95,
+   "out_start": 2.7,
+   "out_end": 3.9
+  },
+  {
+   "id": "r004",
+   "source": "raw",
+   "src_start": 11.75,
+   "src_end": 12.65,
+   "out_start": 3.9,
+   "out_end": 4.8
+  },
+  {
+   "id": "r005",
+   "source": "raw",
+   "src_start": 13.05,
+   "src_end": 14.75,
+   "out_start": 4.8,
+   "out_end": 6.5
+  },
+  {
+   "id": "r006",
+   "source": "raw",
+   "src_start": 16.05,
+   "src_end": 19.45,
+   "out_start": 6.5,
+   "out_end": 9.9
+  },
+  {
+   "id": "r007",
+   "source": "raw",
+   "src_start": 20.05,
+   "src_end": 24.95,
+   "out_start": 9.9,
+   "out_end": 14.8
+  },
+  {
+   "id": "r008",
+   "source": "raw",
+   "src_start": 25.65,
+   "src_end": 27.05,
+   "out_start": 14.8,
+   "out_end": 16.2
+  },
+  {
+   "id": "r009",
+   "source": "raw",
+   "src_start": 29.75,
+   "src_end": 34.75,
+   "out_start": 16.2,
+   "out_end": 21.2
+  },
+  {
+   "id": "r010",
+   "source": "raw",
+   "src_start": 35.45,
+   "src_end": 37.75,
+   "out_start": 21.2,
+   "out_end": 23.5
+  }
+ ]
+}

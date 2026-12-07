@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "source-001",
+      "path": "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4",
+      "sha256": "e7c8ed2564c21f1073e49553a422834bdfc1da27e4c74fb804b27ab380bc1228",
+      "size": 633135,
+      "facts": {
+        "path": "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4",
+        "duration": 43.666667,
+        "has_video": true,
+        "has_audio": true,
+        "audio_tracks": 1,
+        "audio_channels": 1,
+        "sample_rate": 24000,
+        "audio_start_time": 0.0,
+        "audio_duration": 41.016,
+        "width": 1080,
+        "height": 1920,
+        "display_width": 1080,
+        "display_height": 1920,
+        "rotation": 0,
+        "fps": 30.0,
+        "fps_str": "30/1",
+        "codec": "h264",
+        "pix_fmt": "yuv420p",
+        "bit_depth": 8,
+        "color_transfer": "",
+        "color_primaries": "",
+        "color_space": "",
+        "color_range": "",
+        "chroma_location": "left",
+        "sample_aspect_ratio": "1:1",
+        "time_base": "1/15360",
+        "nominal_fps_str": "30/1",
+        "is_vfr": false,
+        "side_data": [],
+        "profile": "High",
+        "is_hdr": false,
+        "cadence": {
+          "timing": "cfr",
+          "observedPackets": 1310,
+          "method": "presentation timestamps"
+        }
+      },
+      "streams": [
+        0
+      ],
+      "language": {
+        "status": "unknown",
+        "reason": "No confident bounded local speech sample; keep source-language detection automatic"
+      }
+    }
+  ],
+  "sourceIdentityHash": "0b959f82db5316f8c1e2439d893e27bd3b4a0b8b132db4e553a8f48d06f7fcca",
+  "limitations": [
+    "Bounded language sampling does not prove all spoken languages; no model is downloaded during inspection."
+  ],
+  "confirmationRequired": true,
+  "proposal": {
+    "config": {
+      "title": "My video",
+      "edit": "../edit",
+      "format": "9:16",
+      "style": "paper",
+      "workflow": {
+        "schemaVersion": 1,
+        "sourceIds": [
+          "source-001"
+        ],
+        "language": {
+          "conversation": "en-US",
+          "transcription": "auto",
+          "captions": "source",
+          "translation": null
+        },
+        "editing": {
+          "scope": "full",
+          "intervals": [],
+          "protectedIntervals": [],
+          "cleanup": "standard"
+        },
+        "video": {
+          "width": 1080,
+          "height": 1920,
+          "frameRate": "30",
+          "timing": "cfr",
+          "fit": "preserve"
+        },
+        "color": {
+          "mode": "preserve",
+          "target": "source",
+          "grade": null,
+          "conversion": null,
+          "inputOverride": null
+        },
+        "encoding": {
+          "container": "mp4",
+          "videoCodec": "auto",
+          "bitDepth": "source",
+          "chroma": "source"
+        },
+        "audio": {
+          "mode": "normalize",
+          "targetLufs": -14.0,
+          "processingPeak": -1.5,
+          "truePeakLimit": -1.0,
+          "denoise": "off",
+          "music": false,
+          "effects": false,
+          "tracks": "source"
+        },
+        "visuals": {
+          "scenes": "off",
+          "allowedSceneIds": [],
+          "cameraMotion": false,
+          "transitions": "off",
+          "backgroundTreatment": "none"
+        },
+        "review": {
+          "sample": "agent"
+        },
+        "delivery": {
+          "directory": "../../../exports",
+          "workspaceRoot": "/home/felipe/Downloads/editonny",
+          "executionContext": "local",
+          "basename": "my-video",
+          "subtitleFormats": [],
+          "variants": []
+        }
+      },
+      "captions": {
+        "enabled": true,
+        "style": "standard",
+        "maxWords": 3,
+        "inFrame": false
+      },
+      "blocks": [
+        {
+          "scene": "fullscreen",
+          "start": 0,
+          "zoom": 1.0
+        }
+      ],
+      "animations": [],
+      "sounds": []
+    },
+    "summary": {
+      "intent": "full edit; preserve meaning and requested scope",
+      "sources": [
+        "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4"
+      ],
+      "image": "Original image, no color treatment",
+      "format": {
+        "video": {
+          "width": 1080,
+          "height": 1920,
+          "frameRate": "30/1",
+          "timing": "cfr",
+          "fit": "preserve"
+        },
+        "encoding": {
+          "container": "mp4",
+          "videoCodec": "auto",
+          "bitDepth": "source",
+          "chroma": "source"
+        }
+      },
+      "language": {
+        "conversation": "en-US",
+        "transcription": "auto",
+        "captions": "source",
+        "translation": null,
+        "observedSpeech": [
+          {
+            "status": "unknown",
+            "reason": "No confident bounded local speech sample; keep source-language detection automatic"
+          }
+        ]
+      },
+      "captions": {
+        "enabled": true,
+        "style": "standard",
+        "maxWords": 3,
+        "inFrame": false
+      },
+      "cleanup": {
+        "scope": "full",
+        "intervals": [],
+        "protectedIntervals": [],
+        "cleanup": "standard"
+      },
+      "audio": {
+        "mode": "normalize",
+        "targetLufs": -14.0,
+        "processingPeak": -1.5,
+        "truePeakLimit": -1.0,
+        "denoise": "off",
+        "music": false,
+        "effects": false,
+        "tracks": "source"
+      },
+      "graphics": {
+        "scenes": "off",
+        "allowedSceneIds": [],
+        "cameraMotion": false,
+        "transitions": "off",
+        "backgroundTreatment": "none"
+      },
+      "reviewAndDelivery": {
+        "review": {
+          "sample": "agent"
+        },
+        "delivery": {
+          "directory": "../../../exports",
+          "workspaceRoot": "/home/felipe/Downloads/editonny",
+          "executionContext": "local",
+          "basename": "my-video",
+          "subtitleFormats": [],
+          "variants": []
+        },
+        "location": "/home/felipe/Downloads/editonny"
+      }
+    },
+    "settingsHash": "bec2f26d0bf24db42e23238b7a35c73a9367b78e188f0e302361f486926adadd",
+    "sourceIdentityHash": "0b959f82db5316f8c1e2439d893e27bd3b4a0b8b132db4e553a8f48d06f7fcca",
+    "confirmationRequired": true,
+    "provenance": {
+      "requested": {},
+      "observed": {
+        "schemaVersion": 1,
+        "sources": [
+          {
+            "id": "source-001",
+            "path": "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4",
+            "sha256": "e7c8ed2564c21f1073e49553a422834bdfc1da27e4c74fb804b27ab380bc1228",
+            "size": 633135,
+            "facts": {
+              "path": "/home/felipe/Downloads/editonny/2026-11-11-parque-das-perdizes-corretor/edit/voz.mp4",
+              "duration": 43.666667,
+              "has_video": true,
+              "has_audio": true,
+              "audio_tracks": 1,
+              "audio_channels": 1,
+              "sample_rate": 24000,
+              "audio_start_time": 0.0,
+              "audio_duration": 41.016,
+              "width": 1080,
+              "height": 1920,
+              "display_width": 1080,
+              "display_height": 1920,
+              "rotation": 0,
+              "fps": 30.0,
+              "fps_str": "30/1",
+              "codec": "h264",
+              "pix_fmt": "yuv420p",
+              "bit_depth": 8,
+              "color_transfer": "",
+              "color_primaries": "",
+              "color_space": "",
+              "color_range": "",
+              "chroma_location": "left",
+              "sample_aspect_ratio": "1:1",
+              "time_base": "1/15360",
+              "nominal_fps_str": "30/1",
+              "is_vfr": false,
+              "side_data": [],
+              "profile": "High",
+              "is_hdr": false,
+              "cadence": {
+                "timing": "cfr",
+                "observedPackets": 1310,
+                "method": "presentation timestamps"
+              }
+            },
+            "streams": [
+              0
+            ],
+            "language": {
+              "status": "unknown",
+              "reason": "No confident bounded local speech sample; keep source-language detection automatic"
+            }
+          }
+        ],
+        "sourceIdentityHash": "0b959f82db5316f8c1e2439d893e27bd3b4a0b8b132db4e553a8f48d06f7fcca",
+        "limitations": [
+          "Bounded language sampling does not prove all spoken languages; no model is downloaded during inspection."
+        ],
+        "confirmationRequired": true
+      },
+      "defaults": "proposed, not approved"
+    }
+  }
+}

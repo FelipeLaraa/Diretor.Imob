@@ -1,0 +1,150 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-18-floyd-teste3d/edit/cut.mp4",
+  "source_sig": "7741511:1795027169014193166",
+  "source_sha256": "9cf4adc940d254c0f9e61a74b1b7198e327a3c15de2f93a680172b6d5e67c082",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "cut",
+  "duration": 5.6,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "mês,",
+      "start": 0.0,
+      "end": 0.2,
+      "prob": 0.842
+    },
+    {
+      "text": "eu",
+      "start": 0.48,
+      "end": 0.6,
+      "prob": 0.98
+    },
+    {
+      "text": "e",
+      "start": 0.6,
+      "end": 0.86,
+      "prob": 0.372
+    },
+    {
+      "text": "o",
+      "start": 0.86,
+      "end": 0.98,
+      "prob": 0.962
+    },
+    {
+      "text": "seu",
+      "start": 0.98,
+      "end": 1.1,
+      "prob": 0.999
+    },
+    {
+      "text": "corretor",
+      "start": 1.1,
+      "end": 1.58,
+      "prob": 0.996
+    },
+    {
+      "text": "vai",
+      "start": 1.58,
+      "end": 2.06,
+      "prob": 0.888
+    },
+    {
+      "text": "estar",
+      "start": 2.06,
+      "end": 2.18,
+      "prob": 0.863
+    },
+    {
+      "text": "pagando",
+      "start": 2.18,
+      "end": 2.62,
+      "prob": 1.0
+    },
+    {
+      "text": "todas",
+      "start": 3.119,
+      "end": 3.38,
+      "prob": 0.999
+    },
+    {
+      "text": "as",
+      "start": 3.38,
+      "end": 3.74,
+      "prob": 1.0
+    },
+    {
+      "text": "entradas",
+      "start": 3.74,
+      "end": 4.16,
+      "prob": 0.999
+    },
+    {
+      "text": "possíveis,",
+      "start": 4.16,
+      "end": 4.78,
+      "prob": 0.999
+    },
+    {
+      "text": "então",
+      "start": 4.92,
+      "end": 5.06,
+      "prob": 1.0
+    },
+    {
+      "text": "aquele",
+      "start": 5.06,
+      "end": 5.32,
+      "prob": 0.977
+    },
+    {
+      "text": "ativo",
+      "start": 5.32,
+      "end": 5.58,
+      "prob": 0.984
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.58,
+      "text": "mês, eu e o seu corretor"
+    },
+    {
+      "start": 1.58,
+      "end": 3.74,
+      "text": "vai estar pagando todas as"
+    },
+    {
+      "start": 3.74,
+      "end": 5.58,
+      "text": "entradas possíveis, então aquele ativo"
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -17.7,
+      -17.7
+    ],
+    "mix_db": -17.7,
+    "used": "mix",
+    "noise_db": -39.1,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 1
+  },
+  "timing": {
+    "audio_s": 0.53,
+    "whisper_s": 24.8,
+    "total_s": 25.33
+  },
+  "voice_seconds": 5.16
+}

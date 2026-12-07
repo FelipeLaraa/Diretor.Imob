@@ -1,0 +1,151 @@
+{
+  "video": "/home/felipe/Downloads/editonny/2026-11-18-floyd-teste3d/edit/cut.mp4",
+  "transcript": "/home/felipe/Downloads/editonny/2026-11-18-floyd-teste3d/edit/transcripts/cut.json",
+  "thresholdDb": -36.1,
+  "words": [
+    {
+      "i": 0,
+      "text": "mês,",
+      "whisper": 0.0,
+      "start": 0.0,
+      "end": 0.2,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 1,
+      "text": "eu",
+      "whisper": 0.48,
+      "start": 0.44,
+      "end": 0.6,
+      "dif": -0.04,
+      "method": "vale"
+    },
+    {
+      "i": 2,
+      "text": "e",
+      "whisper": 0.6,
+      "start": 0.79,
+      "end": 0.86,
+      "dif": 0.19,
+      "method": "pause"
+    },
+    {
+      "i": 3,
+      "text": "o",
+      "whisper": 0.86,
+      "start": 0.86,
+      "end": 0.98,
+      "dif": 0.0,
+      "method": "whisper"
+    },
+    {
+      "i": 4,
+      "text": "seu",
+      "whisper": 0.98,
+      "start": 1.01,
+      "end": 1.1,
+      "dif": 0.03,
+      "method": "vale"
+    },
+    {
+      "i": 5,
+      "text": "corretor",
+      "whisper": 1.1,
+      "start": 1.2,
+      "end": 1.58,
+      "dif": 0.1,
+      "method": "vale"
+    },
+    {
+      "i": 6,
+      "text": "vai",
+      "whisper": 1.58,
+      "start": 1.94,
+      "end": 2.06,
+      "dif": 0.36,
+      "method": "pause"
+    },
+    {
+      "i": 7,
+      "text": "estar",
+      "whisper": 2.06,
+      "start": 2.14,
+      "end": 2.18,
+      "dif": 0.08,
+      "method": "vale"
+    },
+    {
+      "i": 8,
+      "text": "pagando",
+      "whisper": 2.18,
+      "start": 2.29,
+      "end": 2.62,
+      "dif": 0.11,
+      "method": "pause"
+    },
+    {
+      "i": 9,
+      "text": "todas",
+      "whisper": 3.119,
+      "start": 3.12,
+      "end": 3.38,
+      "dif": 0.001,
+      "method": "pause"
+    },
+    {
+      "i": 10,
+      "text": "as",
+      "whisper": 3.38,
+      "start": 3.38,
+      "end": 3.74,
+      "dif": 0.0,
+      "method": "vale"
+    },
+    {
+      "i": 11,
+      "text": "entradas",
+      "whisper": 3.74,
+      "start": 3.94,
+      "end": 4.16,
+      "dif": 0.2,
+      "method": "pause"
+    },
+    {
+      "i": 12,
+      "text": "possíveis,",
+      "whisper": 4.16,
+      "start": 4.34,
+      "end": 4.78,
+      "dif": 0.18,
+      "method": "pause"
+    },
+    {
+      "i": 13,
+      "text": "então",
+      "whisper": 4.92,
+      "start": 4.99,
+      "end": 5.06,
+      "dif": 0.07,
+      "method": "pause"
+    },
+    {
+      "i": 14,
+      "text": "aquele",
+      "whisper": 5.06,
+      "start": 5.23,
+      "end": 5.32,
+      "dif": 0.17,
+      "method": "vale"
+    },
+    {
+      "i": 15,
+      "text": "ativo",
+      "whisper": 5.32,
+      "start": 5.48,
+      "end": 5.58,
+      "dif": 0.16,
+      "method": "vale"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-05-teste-rapido/edit/cut.mp4",
+  "source_sig": "4905310:1793904607789098500",
+  "stem": "cut",
+  "duration": 23.6,
+  "noise_db": -21.2,
+  "noise_mode": "auto",
+  "min_silence": 0.25,
+  "speech": [
+    [
+      0.0,
+      4.925
+    ],
+    [
+      5.274,
+      11.635
+    ],
+    [
+      11.939,
+      13.421
+    ],
+    [
+      13.986,
+      23.6
+    ]
+  ],
+  "silences": [
+    [
+      4.925,
+      5.274
+    ],
+    [
+      11.635,
+      11.939
+    ],
+    [
+      13.421,
+      13.986
+    ]
+  ],
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -16.8,
+      -16.8
+    ],
+    "mix_db": -16.8,
+    "used": "mix"
+  },
+  "noise_estimate": {
+    "floor_db": -34.1,
+    "noise_peak_db": -22.5,
+    "speech_db": -15.2,
+    "threshold_db": -21.2
+  }
+}

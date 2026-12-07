@@ -1,0 +1,496 @@
+{
+  "source": "/home/felipe/Downloads/editonny/2026-11-18-floyd-r2/stand/edit/cut.mp4",
+  "source_sig": "35044971:1795028116132543606",
+  "source_sha256": "880b9051a8297ab3b35d6527efe676f596aaaff23f2cd76d75ae104a32882b25",
+  "cache_version": 2,
+  "requested_language": "pt",
+  "stem": "cut",
+  "duration": 22.2,
+  "language": "pt",
+  "engine": "faster-whisper/large-v3-turbo",
+  "words": [
+    {
+      "text": "Estamos",
+      "start": 0.0,
+      "end": 0.44,
+      "prob": 0.953
+    },
+    {
+      "text": "chegando",
+      "start": 0.44,
+      "end": 0.88,
+      "prob": 1.0
+    },
+    {
+      "text": "na",
+      "start": 0.88,
+      "end": 1.04,
+      "prob": 0.998
+    },
+    {
+      "text": "Black",
+      "start": 1.04,
+      "end": 1.28,
+      "prob": 0.995
+    },
+    {
+      "text": "Friday",
+      "start": 1.28,
+      "end": 1.64,
+      "prob": 0.994
+    },
+    {
+      "text": "e",
+      "start": 1.64,
+      "end": 1.92,
+      "prob": 0.996
+    },
+    {
+      "text": "não",
+      "start": 1.92,
+      "end": 2.16,
+      "prob": 1.0
+    },
+    {
+      "text": "tem",
+      "start": 2.16,
+      "end": 2.4,
+      "prob": 1.0
+    },
+    {
+      "text": "momento",
+      "start": 2.4,
+      "end": 2.8,
+      "prob": 0.999
+    },
+    {
+      "text": "melhor",
+      "start": 2.8,
+      "end": 3.08,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 3.08,
+      "end": 3.26,
+      "prob": 0.658
+    },
+    {
+      "text": "você",
+      "start": 3.26,
+      "end": 3.54,
+      "prob": 0.999
+    },
+    {
+      "text": "realizar",
+      "start": 3.54,
+      "end": 3.9,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 3.9,
+      "end": 4.04,
+      "prob": 0.993
+    },
+    {
+      "text": "conquista",
+      "start": 4.04,
+      "end": 4.42,
+      "prob": 0.999
+    },
+    {
+      "text": "do",
+      "start": 4.42,
+      "end": 4.58,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 4.58,
+      "end": 4.74,
+      "prob": 1.0
+    },
+    {
+      "text": "imóvel.",
+      "start": 4.74,
+      "end": 5.18,
+      "prob": 1.0
+    },
+    {
+      "text": "Somente",
+      "start": 5.42,
+      "end": 5.82,
+      "prob": 0.999
+    },
+    {
+      "text": "até",
+      "start": 5.82,
+      "end": 6.0,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 6.0,
+      "end": 6.12,
+      "prob": 1.0
+    },
+    {
+      "text": "final",
+      "start": 6.12,
+      "end": 6.34,
+      "prob": 1.0
+    },
+    {
+      "text": "desse",
+      "start": 6.34,
+      "end": 6.58,
+      "prob": 0.982
+    },
+    {
+      "text": "mês,",
+      "start": 6.58,
+      "end": 6.92,
+      "prob": 1.0
+    },
+    {
+      "text": "eu,",
+      "start": 7.14,
+      "end": 7.3,
+      "prob": 0.998
+    },
+    {
+      "text": "o",
+      "start": 7.44,
+      "end": 7.62,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 7.62,
+      "end": 7.78,
+      "prob": 1.0
+    },
+    {
+      "text": "corretor,",
+      "start": 7.78,
+      "end": 8.28,
+      "prob": 0.998
+    },
+    {
+      "text": "vai",
+      "start": 8.641,
+      "end": 8.74,
+      "prob": 0.999
+    },
+    {
+      "text": "estar",
+      "start": 8.74,
+      "end": 8.88,
+      "prob": 0.997
+    },
+    {
+      "text": "pagando",
+      "start": 8.88,
+      "end": 9.32,
+      "prob": 1.0
+    },
+    {
+      "text": "todas",
+      "start": 9.819,
+      "end": 10.1,
+      "prob": 1.0
+    },
+    {
+      "text": "as",
+      "start": 10.1,
+      "end": 10.42,
+      "prob": 1.0
+    },
+    {
+      "text": "entradas",
+      "start": 10.42,
+      "end": 10.86,
+      "prob": 1.0
+    },
+    {
+      "text": "possíveis.",
+      "start": 10.86,
+      "end": 11.46,
+      "prob": 1.0
+    },
+    {
+      "text": "Então",
+      "start": 11.62,
+      "end": 11.74,
+      "prob": 1.0
+    },
+    {
+      "text": "aquele",
+      "start": 11.74,
+      "end": 12.04,
+      "prob": 0.767
+    },
+    {
+      "text": "atinho",
+      "start": 12.04,
+      "end": 12.32,
+      "prob": 0.863
+    },
+    {
+      "text": "de",
+      "start": 12.32,
+      "end": 12.46,
+      "prob": 1.0
+    },
+    {
+      "text": "R$800",
+      "start": 12.46,
+      "end": 12.88,
+      "prob": 0.806
+    },
+    {
+      "text": "já",
+      "start": 12.88,
+      "end": 13.322,
+      "prob": 0.982
+    },
+    {
+      "text": "está",
+      "start": 13.74,
+      "end": 13.9,
+      "prob": 0.987
+    },
+    {
+      "text": "garantido",
+      "start": 13.9,
+      "end": 14.36,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 14.36,
+      "end": 14.5,
+      "prob": 1.0
+    },
+    {
+      "text": "você",
+      "start": 14.5,
+      "end": 14.74,
+      "prob": 1.0
+    },
+    {
+      "text": "realizar",
+      "start": 14.74,
+      "end": 15.04,
+      "prob": 0.999
+    },
+    {
+      "text": "a",
+      "start": 15.04,
+      "end": 15.14,
+      "prob": 1.0
+    },
+    {
+      "text": "conquista",
+      "start": 15.14,
+      "end": 15.44,
+      "prob": 1.0
+    },
+    {
+      "text": "do",
+      "start": 15.44,
+      "end": 15.56,
+      "prob": 1.0
+    },
+    {
+      "text": "seu",
+      "start": 15.56,
+      "end": 15.7,
+      "prob": 1.0
+    },
+    {
+      "text": "imóvel,",
+      "start": 15.7,
+      "end": 16.02,
+      "prob": 1.0
+    },
+    {
+      "text": "tá?",
+      "start": 16.12,
+      "end": 16.2,
+      "prob": 0.999
+    },
+    {
+      "text": "Me",
+      "start": 16.46,
+      "end": 16.66,
+      "prob": 0.999
+    },
+    {
+      "text": "chama",
+      "start": 16.66,
+      "end": 16.94,
+      "prob": 0.996
+    },
+    {
+      "text": "aqui",
+      "start": 16.94,
+      "end": 17.24,
+      "prob": 1.0
+    },
+    {
+      "text": "que",
+      "start": 17.24,
+      "end": 17.311,
+      "prob": 0.901
+    },
+    {
+      "text": "eu",
+      "start": 17.62,
+      "end": 17.72,
+      "prob": 0.996
+    },
+    {
+      "text": "vou",
+      "start": 17.72,
+      "end": 17.82,
+      "prob": 1.0
+    },
+    {
+      "text": "passar",
+      "start": 17.82,
+      "end": 18.04,
+      "prob": 1.0
+    },
+    {
+      "text": "mais",
+      "start": 18.04,
+      "end": 18.22,
+      "prob": 1.0
+    },
+    {
+      "text": "informações",
+      "start": 18.22,
+      "end": 18.74,
+      "prob": 1.0
+    },
+    {
+      "text": "e",
+      "start": 18.74,
+      "end": 18.96,
+      "prob": 1.0
+    },
+    {
+      "text": "a",
+      "start": 18.96,
+      "end": 19.04,
+      "prob": 1.0
+    },
+    {
+      "text": "gente",
+      "start": 19.04,
+      "end": 19.16,
+      "prob": 1.0
+    },
+    {
+      "text": "vai",
+      "start": 19.16,
+      "end": 19.34,
+      "prob": 1.0
+    },
+    {
+      "text": "encontrar",
+      "start": 19.34,
+      "end": 19.74,
+      "prob": 1.0
+    },
+    {
+      "text": "o",
+      "start": 19.74,
+      "end": 19.88,
+      "prob": 1.0
+    },
+    {
+      "text": "apartamento",
+      "start": 19.88,
+      "end": 20.44,
+      "prob": 0.999
+    },
+    {
+      "text": "ideal",
+      "start": 20.44,
+      "end": 20.72,
+      "prob": 1.0
+    },
+    {
+      "text": "para",
+      "start": 20.72,
+      "end": 20.96,
+      "prob": 0.997
+    },
+    {
+      "text": "você.",
+      "start": 20.96,
+      "end": 21.32,
+      "prob": 1.0
+    },
+    {
+      "text": "Vem!",
+      "start": 21.879,
+      "end": 22.06,
+      "prob": 0.873
+    }
+  ],
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.18,
+      "text": "Estamos chegando na Black Friday e não tem momento melhor para você realizar a conquista do seu imóvel."
+    },
+    {
+      "start": 5.42,
+      "end": 11.46,
+      "text": "Somente até o final desse mês, eu, o seu corretor, vai estar pagando todas as entradas possíveis."
+    },
+    {
+      "start": 11.62,
+      "end": 16.2,
+      "text": "Então aquele atinho de R$800 já está garantido para você realizar a conquista do seu imóvel, tá?"
+    },
+    {
+      "start": 16.46,
+      "end": 21.32,
+      "text": "Me chama aqui que eu vou passar mais informações e a gente vai encontrar o apartamento ideal para você."
+    },
+    {
+      "start": 21.879,
+      "end": 22.06,
+      "text": "Vem!"
+    }
+  ],
+  "prompt": null,
+  "audio": {
+    "channels": 2,
+    "levels_db": [
+      -18.3,
+      -18.3
+    ],
+    "mix_db": -18.3,
+    "used": "mix",
+    "noise_db": -30.5,
+    "shortened_gaps": 0
+  },
+  "guard": {
+    "silence": 0,
+    "loop": 0,
+    "known_phrase": 0,
+    "refined_edges": 5
+  },
+  "timing": {
+    "audio_s": 0.8,
+    "whisper_s": 47.38,
+    "total_s": 48.18
+  },
+  "voice_seconds": 20.36
+}

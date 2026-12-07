@@ -1,0 +1,95 @@
+{
+  "title": "Atmosfera serie 4",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 9.27,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 26.9,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 37.17,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 49.16,
+      "db": -20
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 28.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 29.8,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 31.599999999999998,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 34.0,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 37.2,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 43.6,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/notification-ding.wav",
+      "at": 49.66,
+      "db": -18
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/se4.html",
+      "start": 0,
+      "end": 56.0
+    }
+  ]
+}

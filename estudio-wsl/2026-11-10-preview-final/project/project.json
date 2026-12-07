@@ -1,0 +1,210 @@
+{
+  "title": "pv",
+  "skill": "/home/felipe/.local/share/editonny/engine",
+  "edit": "../edit",
+  "format": "9:16",
+  "style": "dinamico",
+  "corrections": {},
+  "blocks": [
+    {
+      "scene": "fullscreen",
+      "start": 0,
+      "zoom": 1.0
+    }
+  ],
+  "captions": {
+    "enabled": true,
+    "style": "standard",
+    "maxWords": 3,
+    "inFrame": false
+  },
+  "animations": [],
+  "sounds": [
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 7.2,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 12.45,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 18.2,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 23.45,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 34.15,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 36.55,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 45.6,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 52.17,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 56.87,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/fast-whoosh.wav",
+      "at": 58.67,
+      "db": -22
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 5.7,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 26.65,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 46.61,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 47.86,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/pop.wav",
+      "at": 50.17,
+      "db": -24
+    },
+    {
+      "file": "assets/sfx/dull-thud.wav",
+      "at": 29.900000000000002,
+      "db": -18
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 1.2000000000000002,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 2.5,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 7.3999999999999995,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 12.56,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 12.6,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 13.85,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 18.400000000000002,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 20.85,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 23.55,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 23.650000000000002,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 32.2,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 34.4,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 36.85,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 45.75,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 54.03,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 57.019999999999996,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 57.800000000000004,
+      "db": -28
+    },
+    {
+      "file": "assets/sfx/tick.wav",
+      "at": 61.4,
+      "db": -28
+    }
+  ],
+  "endHold": 0,
+  "endCard": {
+    "enabled": false,
+    "seconds": 1.8,
+    "title": "",
+    "sub": "",
+    "button": "Tap Learn more",
+    "logo": ""
+  },
+  "scenes": [
+    {
+      "file": "compositions/scenes/pv.html",
+      "start": 0,
+      "end": 64.16999999999999
+    }
+  ]
+}

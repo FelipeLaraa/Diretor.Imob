@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=1080, height=1920"/>
+<title>r3v2 (compose)</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>window.__scenes = {"r3v2":{"start":0.0,"end":18.13,"duration":18.13,"width":1080,"height":1920,"safeArea":[140,230,940,1530],"colors":{"paper":"#fffdf9","line":"#f0e2d6","base":"#ffd0ab","accent":"#e85d1a","ink":"#14314e","green":"#2e9e5b","red":"#e5484d"},"backgroundCss":null,"face":{"x0":378,"y0":576,"x1":702,"y1":902,"top":462},"frame":null,"words":[{"text":"Uma","t":0.0,"end":0.1},{"text":"ótima","t":0.1,"end":0.4},{"text":"opção","t":0.4,"end":0.7},{"text":"de","t":0.7,"end":0.84},{"text":"investimento","t":0.84,"end":1.44},{"text":"pra","t":1.44,"end":1.62},{"text":"você","t":1.62,"end":2.02},{"text":"que","t":2.02,"end":2.3},{"text":"procura","t":2.3,"end":2.96},{"text":"ter","t":2.96,"end":3.2},{"text":"uma","t":3.2,"end":3.36},{"text":"rentabilidade","t":3.36,"end":4.02},{"text":"com","t":4.02,"end":4.22},{"text":"imóveis","t":4.22,"end":4.619},{"text":"Próximo","t":4.881,"end":5.34},{"text":"aqui","t":5.34,"end":5.46},{"text":"ao","t":5.46,"end":5.6},{"text":"Parque","t":5.6,"end":5.88},{"text":"Villa-Lobos,","t":5.88,"end":6.5},{"text":"Marginal","t":6.58,"end":7.0},{"text":"Pinheiros,","t":7.0,"end":7.42},{"text":"Estação","t":7.56,"end":7.86},{"text":"Villa-Lobos","t":7.86,"end":8.54},{"text":"Tendo","t":8.54,"end":8.82},{"text":"fácil","t":8.82,"end":9.24},{"text":"acesso","t":9.24,"end":9.64},{"text":"tanto","t":9.64,"end":9.96},{"text":"sentido","t":9.96,"end":10.66},{"text":"norte","t":10.66,"end":11.24},{"text":"quanto","t":11.24,"end":11.54},{"text":"sentido","t":11.54,"end":12.04},{"text":"sul","t":12.04,"end":12.38},{"text":"São","t":12.38,"end":12.72},{"text":"apartamentos","t":12.72,"end":13.4},{"text":"que","t":13.4,"end":13.56},{"text":"eu","t":13.56,"end":13.64},{"text":"consigo","t":13.64,"end":13.96},{"text":"formalizar","t":13.96,"end":14.5},{"text":"uma","t":14.5,"end":14.64},{"text":"proposta","t":14.64,"end":15.14},{"text":"com","t":15.14,"end":15.3},{"text":"R$","t":15.3,"end":15.52},{"text":"800","t":15.52,"end":15.86},{"text":"de","t":15.86,"end":16.32},{"text":"entrada","t":16.32,"end":16.7},{"text":"Vem","t":16.7,"end":16.94},{"text":"falar","t":16.94,"end":17.18},{"text":"comigo","t":17.18,"end":17.42}],"time":"whisper"}};</script>
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-weight:400;font-display:block}
+@font-face{font-family:Caveat;src:url("assets/fonts/Caveat.ttf") format("truetype");font-weight:400 700;font-display:block}
+@font-face{font-family:Mono;src:url("assets/fonts/JetBrainsMono.ttf") format("truetype");font-weight:100 800;font-display:block}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:100%;height:100%;overflow:hidden;font-family:Montserrat;background:#000;color:#14314e}
+#stage{position:absolute;inset:0}
+#bg{position:absolute;inset:0;opacity:0;background-color:#fffdf9;background-image:linear-gradient(#f0e2d6 2px,transparent 2px),linear-gradient(90deg,#f0e2d6 2px,transparent 2px);background-size:60px 60px}
+#border{position:absolute;left:520px;top:980px;width:400px;height:540px;border-radius:40px;opacity:0;box-shadow:0 0 0 6px #ffd0ab, 0 16px 0 2px #e85d1a, 0 30px 50px rgba(20,49,78,.30)}
+#frame{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#inner,#innerp{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+#cam,.person-behind,.last{position:absolute;left:0px;top:0px;width:1080px;height:1920px;object-fit:cover}
+#behind,#pieces,#backgrounds{position:absolute;inset:0}
+.parallax-background{position:absolute;inset:0;transform-origin:50% 50%}
+.track{position:absolute;inset:0;pointer-events:none}
+.cap{position:absolute;left:40px;right:40px;text-align:center;white-space:nowrap;font-family:Anton;font-weight:900;color:#ffffff;
+  opacity:0;letter-spacing:.5px;-webkit-text-stroke:10px #12243a;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);z-index:50}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="18.133" data-width="1080" data-height="1920" data-fps="30">
+<div id="stage" data-track-index="60" data-timeline-label="Camera and scenes">
+<div id="bg" data-track-index="63" data-timeline-label="Background paper"></div>
+<div id="border" data-track-index="64" data-timeline-label="Frame border"></div>
+<div id="frame" data-track-index="62" data-timeline-label="Frame crop"><div id="inner" class="camera" data-track-index="61" data-timeline-label="Camera: zoom and position">
+  <video id="cam" src="assets/cut.mp4" muted playsinline data-start="0" data-duration="18.133" data-media-start="0.0" data-track-index="0" data-timeline-label="Cut video"></video>
+</div></div>
+<div id="pieces" data-track-index="67" data-timeline-label="Animation layer">
+<div id="scene-r3v2" class="track" data-composition-id="r3v2" data-composition-src="compositions/scenes/r3v2.html" data-start="0.0" data-duration="18.13" data-track-index="30" data-timeline-label="Scene · r3v2" data-width="1080" data-height="1920"></div>
+</div>
+</div>
+<audio id="voice" src="assets/cut.mp4" data-start="0" data-duration="18.133" data-media-start="0.0" data-track-index="80" data-timeline-label="Voice"></audio>
+<audio id="sound0" src="assets/sfx/fast-whoosh.wav" data-start="0.0" data-duration="0.303" data-media-start="0.0916" data-volume="0.203" data-fade-in="0.01" data-track-index="81" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound1" src="assets/sfx/pop.wav" data-start="0.297" data-duration="0.16" data-media-start="0.0" data-volume="0.071" data-track-index="82" data-timeline-label="Sound · pop"></audio>
+<audio id="sound2" src="assets/sfx/fast-whoosh.wav" data-start="3.228" data-duration="0.395" data-media-start="0.0" data-volume="0.161" data-track-index="83" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound3" src="assets/sfx/pop.wav" data-start="3.397" data-duration="0.16" data-media-start="0.0" data-volume="0.089" data-track-index="84" data-timeline-label="Sound · pop"></audio>
+<audio id="sound4" src="assets/sfx/fast-whoosh.wav" data-start="4.638" data-duration="0.395" data-media-start="0.0" data-volume="0.203" data-track-index="85" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound5" src="assets/sfx/fast-whoosh.wav" data-start="5.308" data-duration="0.395" data-media-start="0.0" data-volume="0.128" data-track-index="86" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound6" src="assets/sfx/pop.wav" data-start="5.727" data-duration="0.16" data-media-start="0.0" data-volume="0.112" data-track-index="87" data-timeline-label="Sound · pop"></audio>
+<audio id="sound7" src="assets/sfx/pop.wav" data-start="6.747" data-duration="0.16" data-media-start="0.0" data-volume="0.112" data-track-index="88" data-timeline-label="Sound · pop"></audio>
+<audio id="sound8" src="assets/sfx/pop.wav" data-start="7.707" data-duration="0.16" data-media-start="0.0" data-volume="0.112" data-track-index="89" data-timeline-label="Sound · pop"></audio>
+<audio id="sound9" src="assets/sfx/tick.wav" data-start="6.799" data-duration="0.07" data-media-start="0.0" data-volume="0.071" data-track-index="90" data-timeline-label="Sound · tick"></audio>
+<audio id="sound10" src="assets/sfx/tick.wav" data-start="8.699" data-duration="0.07" data-media-start="0.0" data-volume="0.071" data-track-index="91" data-timeline-label="Sound · tick"></audio>
+<audio id="sound11" src="assets/sfx/fast-whoosh.wav" data-start="9.518" data-duration="0.395" data-media-start="0.0" data-volume="0.161" data-track-index="92" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound12" src="assets/sfx/fast-whoosh.wav" data-start="12.358" data-duration="0.395" data-media-start="0.0" data-volume="0.161" data-track-index="93" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound13" src="assets/sfx/coin.wav" data-start="15.48" data-duration="0.32" data-media-start="0.0" data-volume="0.141" data-track-index="94" data-timeline-label="Sound · coin"></audio>
+<audio id="sound14" src="assets/sfx/fast-whoosh.wav" data-start="16.608" data-duration="0.395" data-media-start="0.0" data-volume="0.203" data-track-index="95" data-timeline-label="Sound · fast-whoosh"></audio>
+<audio id="sound15" src="assets/sfx/notification-ding.wav" data-start="17.136" data-duration="0.997" data-media-start="0.0" data-volume="0.283" data-fade-out="0.05" data-track-index="96" data-timeline-label="Sound · notification-ding"></audio>
+<audio id="sound16" src="assets/sfx/tick.wav" data-start="17.549" data-duration="0.07" data-media-start="0.0" data-volume="0.071" data-track-index="97" data-timeline-label="Sound · tick"></audio>
+</div>
+<script>
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#frame",{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1},{"clipPath":"inset(0px 0px 0px 0px round 0px)","opacity":1,"duration":0.04,"ease":"none"},0);
+tl.fromTo(".camera",{"x":0.0,"y":0.0,"scale":1.0},{"x":0.0,"y":0.0,"scale":1.0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#bg",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+tl.fromTo("#border",{"opacity":0},{"opacity":0,"duration":0.04,"ease":"none"},0);
+window.__timelines["main"] = tl;
+</script>
+</body></html>

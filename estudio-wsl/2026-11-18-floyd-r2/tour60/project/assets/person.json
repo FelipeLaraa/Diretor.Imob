@@ -1,0 +1,28 @@
+{
+ "video": "person.webm",
+ "fps": 60.0,
+ "width": 1080,
+ "height": 1920,
+ "frames": 3288,
+ "start": 0.0,
+ "end": 54.8,
+ "intervals": [
+  {
+   "id": "r001",
+   "start": 0.0,
+   "end": 54.8,
+   "stats": {
+    "frames": 3288,
+    "person_frames": 3056,
+    "top": 0.25833,
+    "top_median": 0.40208,
+    "left": 0.0,
+    "right": 1.0,
+    "head_cx": 0.50658,
+    "touch_left": 0.1315,
+    "touch_right": 0.1522,
+    "touch_bottom": 0.6711
+   }
+  }
+ ]
+}
