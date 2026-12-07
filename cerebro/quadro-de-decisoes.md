@@ -8,6 +8,7 @@ detalhe mora no projeto de cada agente, aqui só o resumo. Quem fecha uma decis�
 
 ## Negócio
 - Perfil do Felipe = "social media dos corretores": portfólio pra vender edição de vídeo a corretores (imobiliária/lançamento). Leads de comprador → corretor parceiro.
+- Agência própria (07/12): oferta-mãe editar → postar → divulgar. Marca = Lima Neon 60-30-10 (preto #1A1A1A · creme #F2EFE9 · lima #C6FF4A só acento, nunca fundo). Muse = CMO parceiro: conteúdo de venda/marketing, bio do @diretor.imob, conversa com o time de Instagram; nada publicado sem ok do Felipe.
 - Abordagem a corretor é SEMPRE privada: refaz o vídeo ruim dele e manda no direct (rascunho; quem envia é o Felipe). Antes/depois só vai pro perfil se o corretor topar → série "Refiz o vídeo do corretor".
 
 - Kit Lançamento Atmosfera (Downloads/Atmosfera-Kit-Lancamento.pdf + serie/kitpdf.py): SÓ o chat "Kit Lançamento Atmosfera: dono do PDF" altera, e só com pedido do Felipe. Outros agentes: nunca editar; sugestão vai pro Felipe.
