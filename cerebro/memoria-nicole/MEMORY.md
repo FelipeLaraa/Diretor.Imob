@@ -23,4 +23,5 @@
 - [Série educativa "A conta que ninguém te mostra"](serie-educativa-conta-que-ninguem-mostra.md) — 26/11: 8 templates-produto, case Matheus, regras de honestidade (troca só na chave, R$800 = 1ª parcela)
 - [Felipe lê roteiro antes](felipe-le-roteiro-antes.md) — sem ok no texto, sem render; peça comercial, ressalva fica pra venda
 - [Voz IA 1,25x, peça 30–40 s](voz-ia-125x-30-40s.md) — 30/11: roteiro longo, medir TTS +25% antes do render
-- [Blender 3D no WSL](blender-3d.md) — 04/12: Blender 4.5 LTS + Cycles CUDA (GTX 1650) pra cenas 3D realistas
+- [3D fora do escopo](blender-3d.md) — 07/12: Felipe tirou o 3D da Nicole; vai pro NAGAMI na nuvem
+- [Segundo cérebro no GitHub](segundo-cerebro-github.md) — 07/12: cerebro/ é fonte única; Muse decide, eu integro e envio
