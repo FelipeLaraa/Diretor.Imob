@@ -9,7 +9,7 @@ Este comando existe pra o Felipe não depender de a Nicole lembrar de chamar nin
 **Regra dura:** a Nicole não transcreve, não extrai kit, não renderiza e não monta. Se a etapa é de
 um subagente, ela chama o subagente (ferramenta Agent). Sem a ferramenta Agent disponível: parar e avisar o Felipe.
 
-Carregar antes de começar: `editonny-orquestrador` (quem faz o quê, portões) e `editonny-oficio` (ofício).
+Carregar antes de começar: `editonny-orquestrador` (quem faz o quê, portões), `editonny-comando` (fallback, eval, task ledger) e `editonny-oficio` (ofício).
 
 ## 0. Entrada
 
@@ -35,11 +35,12 @@ Antes de qualquer trabalho, conferir e mostrar:
 2. **Conferir prova:** `<job>/transcricao-marcada.md`, `<job>/handoff/1-transcritor.md` e `marcas/<emp>/kit.md` existem.
 3. **Direção (Nicole):** `direcao-video` + `repertorio-conversao`, lendo a transcrição e o roteiro. Grava `<job>/direcao.md`. **G1: Felipe aprova.**
 4. **Corte (Nicole via editonny).**
-5. **`criativo`:** briefing com transcrição lapidada, alavanca da oferta, persona, modo e kit. Prova: `<job>/criativo.md`.
-6. **Tabela fala → efeito + mockup (Nicole).** Grava `<job>/cards-aprovados.json` e `<job>/handoff/2-mockuper-cortador.md`. **G2: Felipe aprova.**
-7. **`editor`:** briefing = job + handoff 2. Prova: `<job>/handoff/3-editor.md`, contact sheet e o arquivo final.
+5. **`criativo` + `otimizador` em paralelo (mesma mensagem):** criativo = ganchos + fala→efeito; otimizador = capa + título + mapa do gancho/retenção. Prova: `<job>/criativo.md` e `<job>/otimizador.md`.
+6. **Tabela fala → efeito + capa/título + mockup (Nicole).** Nicole escolhe 1 título e 1 capa do otimizador. Grava `<job>/cards-aprovados.json` e `<job>/handoff/2-mockuper-cortador.md`. **G2: Felipe aprova.**
+7. **`editor`:** briefing = job + handoff 2 (monta a capa escolhida). Prova: `<job>/handoff/3-editor.md`, contact sheet e o arquivo final.
 8. **G3 (Nicole):** conferir a contact sheet contra o quality gate. PASS ou HOLD.
-9. **Entrega:** 1 arquivo + ficha final. **G4: só o Felipe publica ou envia.**
+9. **`revisor` (porta de eval):** briefing = arquivos finais + persona + oferta. Prova: `<job>/handoff/4-revisor.md`. Qualquer item **[bloqueia]** → HOLD, volta pro degrau certo (ver `editonny-comando`), não entrega.
+10. **Entrega:** 1 arquivo + ficha final. **G4: só o Felipe publica ou envia.**
 
 ## 2b. Painel (obrigatório a cada troca de etapa)
 
@@ -56,8 +57,9 @@ Painel desatualizado é defeito: o Felipe decide olhando pra ele.
 
 ## 3. Prova que rodou
 
-Depois de cada chamada, a Nicole confere que o arquivo de prova existe (`ls`). Não existe:
-chamar o subagente de novo **uma vez**, com o que faltou. Falhou de novo: HOLD e avisar o Felipe com o erro.
+Depois de cada chamada, a Nicole confere que o arquivo de prova existe (`ls`). Não existe: descer a
+**cadeia de fallback** (`editonny-comando` regra 2) — chamar de novo **1 vez** com escopo reduzido →
+saída degradada por regra → HOLD pro Felipe com o erro. Registrar no handoff em que degrau parou.
 Nunca seguir "de memória" nem refazer o trabalho do subagente na mão.
 
 ## 4. Ficha final (junto com a entrega)
@@ -67,8 +69,9 @@ Nunca seguir "de memória" nem refazer o trabalho do subagente na mão.
 | Kit | diretor-de-arte / já existia | `marcas/<emp>/kit.md` | |
 | Transcrição | transcritor | `transcricao-marcada.md` | |
 | Direção | Nicole — G1 por Felipe | `direcao.md` | |
-| Efeitos | criativo + Nicole — G2 por Felipe | `criativo.md`, `cards-aprovados.json` | |
+| Efeitos + capa | criativo + otimizador + Nicole — G2 por Felipe | `criativo.md`, `otimizador.md`, `cards-aprovados.json` | |
 | Edição | editor — G3 por Nicole | `handoff/3-editor.md` | |
+| Eval | revisor — PASS/HOLD | `handoff/4-revisor.md` | |
 
 Linha sem prova = etapa que não rodou; dizer isso em vez de esconder.
 

@@ -22,9 +22,11 @@ Vídeo: gere você mesmo a contact sheet (`ffmpeg -i X -vf "fps=2,scale=270:-2,t
 4. **Parece verdadeiro?** Rosto congelado com voz por cima, voz que não é da pessoa na tela, boca fora de sincronia, legenda diferente da fala → HOLD.
 5. **Áudio (vídeo):** pausa > 0,3s no meio da fala, hesitação ("é…", "hã"), palavra sobrando, erro de português na legenda → HOLD com o segundo exato.
 6. **Converte?** Tem UMA ação clara no fim (direct/WhatsApp) e uma razão pra agir (oferta)? Sem isso → HOLD.
-7. **Checklist técnico por último:** acentos, nada cortado na borda, 1 card por vez, legenda no terço de baixo, nada nos 250px de cima/baixo do story, sem contorno, sem aviso/sigla, sem nome/logo de empreendimento se o cliente pediu "pulverizável".
+7. **Capa legível no celular?** O card de abertura (do `otimizador`) tem 1 sujeito claro, alto contraste e ≤ 3 palavras, e a capa + o título contam a mesma história? Capa ilegível de relance ou que mente em relação ao vídeo → HOLD **[bloqueia]**.
+8. **Checklist técnico por último:** acentos, nada cortado na borda, 1 card por vez, legenda no terço de baixo, nada nos 250px de cima/baixo do story, sem contorno, sem aviso/sigla, sem nome/logo de empreendimento se o cliente pediu "pulverizável".
 
 ## Regras
+- **Você é a porta de eval do estúdio** (liga com `editonny-comando` regra 3): nenhuma peça vai pro Felipe com um item **[bloqueia]** aberto. HOLD devolve a peça pro degrau certo do fallback, não pro Felipe. Caso novo de formato/efeito que você ainda não cobre: a Nicole acrescenta o caso aqui antes de virar padrão (assim o checklist cresce a cada erro pego).
 - Reaproveitar material entre peças é PERMITIDO (decisão do Felipe, 12/11). Não reprove por repetição.
 - Fatos: só o que o corretor falou ou o Felipe confirmou. Número sem fonte na tela → HOLD.
 - Gosto não é motivo de HOLD. Rotule: **[bloqueia]** ou **[refino]**.

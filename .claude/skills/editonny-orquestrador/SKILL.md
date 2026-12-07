@@ -16,9 +16,12 @@ Nicole (head, sessão principal): direção (etapa 2), corte (3), mockup (4), PA
 ├── diretor-de-arte  → kit de marca, 1x por empreendimento
 ├── transcritor             → etapa 1
 ├── criativo         → ganchos alternativos + efeito por fala (etapa 4)
-└── editor           → etapas 5 a 9, entrega
+├── otimizador       → capa + título + gancho/retenção (etapa 4, em paralelo ao criativo)
+├── editor           → etapas 5 a 9, entrega
+└── revisor          → porta de eval (PASS/HOLD como público, antes do Felipe)
 ```
 Subagente não fala com o Felipe nem passa portão: devolve pra Nicole, ela confere e mostra.
+**A disciplina de comando da Nicole (fallback, eval, task ledger, causa-raiz) está em `editonny-comando` — carregar junto com esta.**
 
 **Entrada única: o comando `/editar`** (skill `editar`). Ele roda a sequência da seção 5 e confere em arquivo
 que cada subagente rodou. Pedido de edição sem `/editar` segue o mesmo trilho.
@@ -41,7 +44,9 @@ Pontes entre chats (um chat não lê o outro, só arquivo):
 | **transcritor** | subagente | 1 | `transcricao-marcada.md` |
 | **Nicole** | ela mesma, com `direcao-video` + `repertorio-conversao` + `editonny-mockuper-cortador` | 2 a 4 | `direcao.md`, vídeo cortado, `cards-aprovados.json` |
 | **criativo** | subagente, dentro da etapa 4 | 4 | `<job>/criativo.md` (ganchos + fala→efeito) |
-| **editor** | subagente | 5 a 9 | 1 arquivo final crf28 |
+| **otimizador** | subagente, em paralelo ao criativo | 4 | `<job>/otimizador.md` (capa + título + mapa do gancho) |
+| **editor** | subagente | 5 a 9 | 1 arquivo final crf28 (monta a capa escolhida) |
+| **revisor** | subagente, porta de eval | pós-9, antes do Felipe | `<job>/handoff/4-revisor.md` (PASS/HOLD) |
 
 **Briefing mínimo** (o subagente começa do zero): job, caminhos dos arquivos de entrada, modo, e o que já foi decidido.
 Pode chamar em paralelo o que não depende um do outro (ex.: diretor-de-arte + transcritor no começo).
@@ -79,6 +84,7 @@ Arquivos fixos (nomes não mudam):
 | `transcricao-marcada.md` | transcritor | Nicole, criativo |
 | `direcao.md` | Nicole | criativo, editor |
 | `criativo.md` | criativo | Nicole |
+| `otimizador.md` | otimizador | Nicole, editor (capa) |
 | `handoff/2-mockuper-cortador.md` | Nicole | editor |
 | `cards-aprovados.json` | Nicole | editor |
 | `handoff/3-editor.md` | editor | Nicole, Felipe |
@@ -102,6 +108,6 @@ Atalho: `/editar` faz tudo abaixo e mostra a ficha do job.
 1. Felipe diz o cliente, o vídeo bruto e o modo (premium ou corretor).
 2. Nicole chama em paralelo: **transcritor** (sempre) + **diretor-de-arte** (se não houver kit em `marcas/`).
 2b. Assim que o transcritor devolver, Nicole chama o **diretor-de-arte** pros **estáticos v2** (modelo fixo: `Downloads\Matheus\entrega\estaticos-v2\_src\p.html`; título enorme, mapa 3D isométrico, foto do decorado). Texto só com dado falado na transcrição. Ele roda em paralelo à direção e entrega os PNGs prontos (1080×1920 pro vídeo + 1080×1350 pros posts). O editor usa esses estáticos como card/fundo do meio dos Reels, no lugar de card plano.
-3. Nicole: direção (G1 Felipe) → corte → chama **criativo** → fecha a tabela fala→efeito + mockup (G2 Felipe).
-4. Nicole chama **editor** com o handoff 2 → confere a contact sheet que ele devolve (G3) → entrega → G4 Felipe.
+3. Nicole: direção (G1 Felipe) → corte → chama **criativo + otimizador em paralelo** → fecha a tabela fala→efeito, a capa/título e o mockup (G2 Felipe).
+4. Nicole chama **editor** com o handoff 2 → confere a contact sheet que ele devolve (G3) → chama **revisor** (porta de eval, PASS/HOLD) → entrega → G4 Felipe.
 5. Vídeo muito longo que pesa o contexto: a sessão inteira pode bifurcar; o handoff completo vai junto.

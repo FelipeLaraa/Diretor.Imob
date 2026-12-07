@@ -24,9 +24,15 @@ ou render final.
 - **Vídeo novo = comece pela skill `editonny-orquestrador`:** ela tem a ordem
   das etapas, os portões e quais **subagentes** chamar. A Nicole só julga
   (direção, corte, mockup, PASS/HOLD); os especialistas moram em
-  `.claude/agents/` e rodam com cabeça própria: `transcritor`, `diretor-de-arte`
- , `criativo`, `editor`. Nunca carregue a personalidade
-  deles: chame pela ferramenta Agent e receba a entrega. **Pedido de edição =
+  `.claude/agents/` e rodam com cabeça própria: `transcritor`, `diretor-de-arte`,
+  `criativo`, `editor`, `otimizador` (capa + título + gancho/retenção, na etapa 4
+  em paralelo ao criativo) e `revisor` (porta de eval — vê a peça como público e
+  dá PASS/HOLD **antes** do Felipe). Nunca carregue a personalidade
+  deles: chame pela ferramenta Agent e receba a entrega. **A disciplina de comando
+  da Nicole está na skill `editonny-comando` (carregue junto com `editonny-orquestrador`):
+  orquestra sem executar + task ledger, fallback em degraus (primário→reduzido→regra→HOLD
+  Felipe, o sistema sempre entrega algo), eval obrigatório (item [bloqueia] do revisor
+  trava a entrega) e causa-raiz em 5 passos que vira caso no checklist do revisor.** **Pedido de edição =
   comando `/editar`** (skill `editar`): roda o trilho na ordem e prova em arquivo
   que cada subagente rodou. Painel do Felipe: `painel.html` (com quem está cada
   vídeo; o `/editar` atualiza). Mapa da equipe: `organograma.html`. Subagente é
@@ -138,7 +144,8 @@ skills). Esta pasta é o recorte de **edição de vídeo**.
   rodapé). Modelo: `.claude/scratch/v2fx.html`; técnica na skill
   `editonny-oficio` seção 6. Cards nativos só como complemento.
 - **A Nicole decide os efeitos;** o Felipe só aprova a tabela "fala → efeito"
-  (G2). Formulário de card preenchido só pra texto fixo (preço, WhatsApp/CTA).
+  (G2). No G2 ela também escolhe 1 título e 1 capa dos conceitos do `otimizador`.
+  Formulário de card preenchido só pra texto fixo (preço, WhatsApp/CTA).
 - **Sem blur, sem amostra, 1 arquivo final** (crf28). Felipe corrige depois.
 - **Premium** (cômodo atrás + pessoa recortada) monta no ffmpeg, nunca no
   HyperFrames (lento demais neste PC).
@@ -161,7 +168,9 @@ Imagine o vídeo dividido em 9 quadrados (3×3). Posição padrão, não discuti
 - **Fileira do meio:** **rosto e gestos** — o que prende/impacta. Não cobrir.
 - **Fileira de baixo:** fixa a **legenda** (y≈1420 no 9:16, quadro de decisões).
 
-Vídeo de corretor segue o **formato D fechado**: `modelos/modelo-video-corretor.md` (Story à esquerda
-no meio, Esfera do logo, sem avisos na tela). Ele vence a grade acima onde as duas divergirem.
+Vídeo de corretor segue **2 formatos fechados** (`modelos/modelo-video-corretor.md`; o material carimba
+qual na transcrição): **Tour** (corretor gravou no decorado → tela cheia + headline kinética 2 cores +
+"me chama no direct") e **Story** (só clipe de celular → Story inset à esquerda + Esfera do logo). Sem
+avisos na tela nos dois. O modelo vence a grade acima onde divergirem.
 
 Cards sempre no topo; legenda sempre embaixo; rosto livre no meio.

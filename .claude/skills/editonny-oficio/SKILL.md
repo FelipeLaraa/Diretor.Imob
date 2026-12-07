@@ -1,6 +1,6 @@
 ---
 name: editonny-oficio
-description: O ofício do estúdio — trilho SEM FALHA pra produzir um Reel 9:16 com o editonny no WSL, em modo PREMIUM (cômodo em tela cheia + pessoa recortada), o único modo desde 2026-11-11. Carregar sempre que for editar um vídeo curto aqui. Tem o padrão travado (paleta dinamico + legenda Anton + grade de 9, formato D do corretor, SEM blur), o trilho de 9 etapas e, em arquivo separado, o log de armadilhas. (Antes se chamava editonny-modo-rapido.)
+description: O ofício do estúdio — trilho SEM FALHA pra produzir um Reel 9:16 com o editonny no WSL, em modo PREMIUM (cômodo em tela cheia + pessoa recortada), o único modo desde 2026-11-11. Carregar sempre que for editar um vídeo curto aqui. Tem o padrão travado (paleta dinamico + legenda Anton + grade de 9, formatos Tour/Story do corretor, SEM blur), o trilho de 9 etapas e, em arquivo separado, o log de armadilhas. (Antes se chamava editonny-modo-rapido.)
 ---
 
 # Editonny — Trilho de produção
@@ -10,7 +10,9 @@ Armadilhas que já queimaram dias: `armadilhas.md` (mesma pasta). Leia antes de 
 
 > **Premium é o único modo** (decisão do Felipe, 2026-11-11; o modo rápido foi excluído).
 > Premium = cômodo em tela cheia + pessoa recortada na frente.
-> **Vídeo de corretor** segue o formato D (`modelos/modelo-video-corretor.md`), que é decisão fechada à parte.
+> **Vídeo de corretor** tem **2 formatos** (`modelos/modelo-video-corretor.md`, decisão fechada à parte; o material carimba qual na transcrição):
+> **TOUR** (corretor gravou no decorado) = walk-and-talk full-frame + headline kinética 2 cores + legenda palavra-a-palavra + CTA "me chama no direct"; usa o premium **SEM** recorte (etapa 5) e **SEM** montagem person-sobre-cômodos (etapa 7). Ref. Floyd R2.
+> **STORY** (só há clipe de celular) = recorte do corretor + decorado atrás + Story inset −4° + ESFERA do logo. É o ex-"formato D".
 
 ---
 
@@ -24,10 +26,11 @@ Armadilhas que já queimaram dias: `armadilhas.md` (mesma pasta). Leia antes de 
 | Estilo | **dinamico** (`project.json` `"style":"dinamico"`): fundo claro + azul-marinho `#14314e` + laranja `#e85d1a`; destaque `#ff7a1a`. Travado no STYLES do build.py |
 | Legenda | **Anton** CAIXA ALTA, branca, contorno `#12243a` ~10px, palavra-chave em laranja, máx 14 car., **y≈1420** (quadro de decisões) |
 | Fontes dos cards | **Oswald 700** (números, títulos, CTA) + **Barlow Condensed** (carimbo, etiquetas, mapa) |
-| **Formato D (vídeo de corretor) — FECHADO** | **Fonte única: `modelos/modelo-video-corretor.md`** (raiz do estúdio). Resumo: rosto em tela cheia no **gancho** e no **CTA**; no **meio**: decorado/planta/gráfico/mapa de fundo + **Story do corretor** (vídeo dele 9:16 **210×373**, cantos arredondados, **−4°**, sombra, **SEM moldura de celular, barras ou ícone**, à **esquerda, y≈904–1300**). **ESFERA do logo** como fio (porta, metrô, fim). Animação por tipo de informação (estilos Lemo). Cores do **kit do empreendimento** (não a paleta dinamico). CTA único "Comenta <EMPREENDIMENTO> que eu faço a sua simulação". Script `.claude/scratch/serie/jcompst.py` |
-| Formato D: picos e decorado (Felipe, 16/11) | **Picos de rosto:** 2–3 por Reel, 2–3 s cada, rosto em tela cheia no lugar do Story (o card do topo pode ficar), na reação mais forte: resposta ("consegue sim"), piada ("meu cachorro, meu gato"), detalhe surpresa ("bicicleta elétrica"), dado-chave ("100% financiado"). **CTA final sempre de rosto em tela cheia.** **Decorado:** usa o vídeo inteiro; tremido, pessoa no espelho, aviso de papel e marca no fundo NÃO descartam trecho. Faltou imagem: repete o trecho sem disfarce (sem espelho e sem zoom) OU desacelera, no máximo 0,75x, escolhendo o que fica mais confortável de assistir |
+| **Vídeo de corretor TOUR — FECHADO (01/12)** | **Fonte única: `modelos/modelo-video-corretor.md`** (bloco Tour). Corretor em **tela cheia** caminhando pelo decorado real (sem recorte, sem Story inset, sem esfera) + **headline kinética** enorme 2 cores com contorno (Oswald 700, topo, troca por beat) + **legenda palavra-a-palavra** branca (y≈1420) + CTA **"me chama no direct"** de rosto. Cores do **kit do empreendimento**. Ref. Floyd R2. Pula etapas 5 e 7 (ver bloco "Tour", seção 3·Tour) |
+| **Vídeo de corretor STORY — FECHADO** | **Fonte única: `modelos/modelo-video-corretor.md`** (bloco Story). Resumo: rosto em tela cheia no **gancho** e no **CTA**; no **meio**: decorado/planta/gráfico/mapa de fundo + **Story do corretor** (vídeo dele 9:16 **210×373**, cantos arredondados, **−4°**, sombra, **SEM moldura de celular, barras ou ícone**, à **esquerda, y≈904–1300**). **ESFERA do logo** como fio (porta, metrô, fim). Animação por tipo de informação (estilos Lemo). Cores do **kit do empreendimento** (não a paleta dinamico). CTA único "Comenta <EMPREENDIMENTO> que eu faço a sua simulação". Script `.claude/scratch/serie/jcompst.py` |
+| Formato STORY: picos e decorado (Felipe, 16/11) | **Picos de rosto:** 2–3 por Reel, 2–3 s cada, rosto em tela cheia no lugar do Story (o card do topo pode ficar), na reação mais forte: resposta ("consegue sim"), piada ("meu cachorro, meu gato"), detalhe surpresa ("bicicleta elétrica"), dado-chave ("100% financiado"). **CTA final sempre de rosto em tela cheia.** **Decorado:** usa o vídeo inteiro; tremido, pessoa no espelho, aviso de papel e marca no fundo NÃO descartam trecho. Faltou imagem: repete o trecho sem disfarce (sem espelho e sem zoom) OU desacelera, no máximo 0,75x, escolhendo o que fica mais confortável de assistir |
 | Grade de 9 | cards no TOPO · rosto/gestos no MEIO · legenda EMBAIXO (ver CLAUDE.md) |
-| Rosto | **SEM blur** (decisão do Felipe, 2026-11-05: custo alto; ele usa app próprio depois). Pessoa ~0.72 da altura o vídeo todo, na coluna central. No vídeo de corretor, quem aparece no meio é o **Story** (linha do formato D); a bolha redonda saiu |
+| Rosto | **SEM blur** (decisão do Felipe, 2026-11-05: custo alto; ele usa app próprio depois). Pessoa ~0.72 da altura o vídeo todo, na coluna central. No vídeo de corretor **Story**, quem aparece no meio é o **Story inset**; no **Tour** o corretor ocupa a tela cheia (sem recorte). A bolha redonda saiu |
 | Áudio | loudnorm **−14 LUFS** (TP −1.0, LRA 11) |
 | Avisos na tela | **NENHUM** (IA, ilustrativa, móveis, CRECI, fontes): o Felipe resolve pessoalmente (quadro de decisões) |
 | Entrega | **1 arquivo**: crf17 preset slow (qualidade alta; tamanho livre — crf28 comprimia demais, 18/11). Sem amostra prévia: confiro frames (contact sheet 1fps) e entrego; Felipe corrige depois |
@@ -97,13 +100,30 @@ O recorte só depende do corte, então pode rodar junto com a aprovação da eta
 
 ---
 
+## 3·Tour. Vídeo de corretor TOUR (gravou no decorado)
+
+O corretor **já é a imagem** — ele está fisicamente no decorado. Então o Tour **reaproveita o trilho, mas pula**:
+- **Etapa 5 (recorte da pessoa)** — não há recorte; o bruto do decorado é o fundo.
+- **Etapa 7 (montagem person-sobre-cômodos)** — não existe; a imagem é o próprio corretor andando.
+
+Caminho do Tour:
+1. **Corte** do bruto do decorado (etapa 3), mantendo o walk-and-talk fluido. Decorado tremido/espelho/marca no fundo não descarta trecho (igual Story); mapear trechos limpos por contact sheet 2fps se precisar (ver `armadilhas.md`, Matheus/Floyd 16–19/11).
+2. **Headline kinética** no topo = **cena custom HyperFrames** (seção 6): letreiro grande, **2 cores com contorno** (cor do kit do empreendimento), uma frase-chave por beat, trocando no ritmo da fala. É o "device" do Tour (no lugar dos cards do premium).
+3. **Legenda palavra-a-palavra** embaixo (Anton/Oswald, y≈1420).
+4. **CTA** = rosto em tela cheia + "me chama no direct".
+5. Acabamento igual (loudnorm −14, crf17).
+
+Sem recorte, o Tour renderiza mais rápido que o premium (não decodifica webm com alfa). Entrega na taxa de quadros do bruto (gravou 60 → 60).
+
+---
+
 ## 4. Quality gate (reprova = HOLD, regra 3 do CLAUDE.md)
 
 - [ ] Topo limpo (1 card por vez, não invade o rosto).
 - [ ] Rosto livre na fileira do meio; legenda embaixo, sem erro de Whisper.
 - [ ] Cards sincronizados com a fala.
-- [ ] Formato D respeitado: rosto cheio no gancho e no CTA; Story −4° à esquerda no meio; nenhum aviso na tela.
-- [ ] **Transição padrão (aprovada 26/11):** só o match "Story → rosto" na entrada do CTA. A moldura do Story cresce até a tela cheia: −4°→0°, cantos 22px→0, a sombra some, 10 frames, ease in-out, fundo = último frame do meio congelado, sem SFX forte. Receita em `modelos/modelo-video-corretor.md` (seção "Transição padrão"), código em `.claude/scratch/serie/trans.py` (bloco `match`). **Punch-in e crash zoom estão proibidos** (testados e não aprovados).
+- [ ] Formato respeitado (o material carimba qual): **TOUR** = corretor em tela cheia no decorado + headline kinética 2 cores + legenda palavra-a-palavra + CTA "me chama no direct"; **STORY** = rosto cheio no gancho e no CTA + Story −4° à esquerda no meio + esfera. Nenhum aviso na tela nos dois.
+- [ ] **Transição (só STORY, aprovada 26/11):** o match "Story → rosto" na entrada do CTA. A moldura do Story cresce até a tela cheia: −4°→0°, cantos 22px→0, a sombra some, 10 frames, ease in-out, fundo = último frame do meio congelado, sem SFX forte. Receita em `modelos/modelo-video-corretor.md` (bloco Story, "Transição padrão"), código em `.claude/scratch/serie/trans.py` (bloco `match`). **Punch-in e crash zoom estão proibidos** (testados e não aprovados). No Tour não se aplica (não há Story).
 - [ ] Áudio −14 LUFS, voz nítida (áudio ruim reprova antes do mérito criativo).
 - [ ] 1 arquivo final (<30MB), conferido em contact sheet 1fps.
 - [ ] Nada publicado sem "ok" explícito do Felipe (regra 31).

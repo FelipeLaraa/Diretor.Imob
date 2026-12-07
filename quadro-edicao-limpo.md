@@ -19,7 +19,7 @@ Regras: 1 linha por decisão · decisão que muda TROCA a linha (não soma) · d
 ## Vídeo animado (sem rosto)
 - Mundo de papel com um personagem fixo (stickman) + estilos variados por peça (mapa de metrô, planta técnica, maquete branca, marcador sobre a cena). A cor de destaque e a fonte são o fio da série.
 - Voz de IA + legenda + trilha. CTA final só com letras (sem caixa): "COMENTA" / PALAVRA em destaque / "que eu te chamo".
-- Peças de 15 a 30 s, 7–8 falas, 1 fala = 1 movimento. Nada de papel/tela vazia.
+- Voz de IA sempre a 1,25x (mais dinâmica e objetiva). Peça final de 30 a 40 s já acelerada: o roteiro nasce longo pra isso (~110–130 palavras, 14–16 falas). 1 fala = 1 movimento. Nada de papel/tela vazia.
 
 ## Estáticos e posts
 - Modelo fixo: título enorme em 2 cores + sobretítulo espaçado, ilustração isométrica rica (mapa 3D, degrau, condomínio), foto real do decorado, CTA em pílula, "ARRASTA →". Nunca card plano em fundo liso.
