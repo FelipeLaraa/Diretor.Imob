@@ -1,0 +1,1 @@
+grep -n 'P" = ' ~/mt_mt_vgen.sh; head -3 ~/Downloads/editonny/2026-11-26-matheus-serie/work03/lines.txt; head -3 ~/Downloads/editonny/2026-11-26-matheus-serie/work02/lines.txt; tail -3 ~/mt_v03.log | cut -c1-200

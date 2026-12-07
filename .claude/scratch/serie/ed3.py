@@ -1,0 +1,11 @@
+p="hand2.py"; s=open(p,encoding="utf-8").read().replace("\r","")
+s=s.replace("    for a, b in segs:\n        cap = cv2.VideoCapture(PREV)","    for sg in segs:\n        src_, a, b = sg if len(sg) == 3 else (PREV,) + tuple(sg)\n        cap = cv2.VideoCapture(src_)")
+old_start=s.index('bigcard(2, "LÁ FORA"'); old_end=s.index('bigcard(3, "PARADO"')
+s=s[:old_start]+'''bigcard(2, "LÁ FORA", "sem falar nada", 3, "Etapa dois: lá fora, sem falar nada.", "h4")
+cena(2, "LÁ FORA", "sem falar nada", "fora", "GRAVE À VONTADE: 1 A 2 MINUTOS", "Chegando no prédio, a fachada, a portaria, a chave na porta. A gente escolhe o melhor pedaço.", "Aqui você grava à vontade, uns dois minutos: chegando no prédio, a fachada, a portaria e a chave na porta. A gente escolhe o melhor pedaço.", "h5", [(OUT + "/ex_fora.mp4", 0.0, 5.8)])
+'''+s[old_end:]
+open(p,"w",encoding="utf-8").write(s)
+f="folha.py"; s=open(f,encoding="utf-8").read().replace("\r","")
+s=s.replace('for t in ["10 segundos andando até o prédio", "A chave abrindo a porta do apê"]:','d.text((140, y), "Grave à vontade, 1 a 2 minutos. A gente escolhe o melhor pedaço.", font=R(42), fill=BLUE); y += 58\nfor t in ["Chegando no prédio e a fachada", "A portaria", "A chave abrindo a porta do apê"]:')
+open(f,"w",encoding="utf-8").write(s)
+print("ok")

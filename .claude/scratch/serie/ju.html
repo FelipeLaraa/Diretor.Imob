@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>ju</title></head>
+<body>
+<template id="ju-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+
+.a-bar{position:absolute;bottom:0;width:200px;border-radius:24px 24px 0 0;transform-origin:50% 100%}
+.a-blk{position:absolute;width:200px;height:34px;border-radius:10px;background:#3ec3f0}
+.a-xl{position:absolute;left:90px;width:900px;height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #e5484d}
+.a-xl .n{position:absolute;left:24px;top:14px;width:90px;height:90px;border-radius:50%;background:#e5484d;font-family:Anton;font-size:64px;text-align:center;line-height:90px}
+.a-xl .t{position:absolute;left:140px;top:0;line-height:120px;font-weight:900;font-size:40px;white-space:nowrap}
+.a-giant{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#ffc23a;text-shadow:0 14px 50px rgba(0,0,0,.6)}
+</style>
+<div id="atm-root" data-composition-id="ju" data-width="1080" data-height="1920" data-duration="61.25">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+
+ <div class="a-g" id="g1"><div id="g1t" style="position:absolute;left:80px;width:920px;text-align:center;top:230px;font-family:Montserrat;font-weight:800;font-size:44px;letter-spacing:4px;color:#3ec3f0;text-shadow:0 4px 18px rgba(0,0,0,.7)">QUEM COBRA MENOS?</div>
+  <div class="a-big" id="g1a" style="left:80px;top:310px;width:440px;font-size:210px;color:#e5484d">12%</div>
+  <div class="a-big" id="g1b" style="left:560px;top:310px;width:440px;font-size:210px;color:#33d17a">4%</div>
+  <div class="a-lbl" id="g1al" style="left:80px;top:560px;width:440px;font-size:36px;color:#fff">BANCO</div>
+  <div class="a-lbl" id="g1bl" style="left:560px;top:560px;width:440px;font-size:36px;color:#fff">AQUI</div></div>
+ <div class="a-g" id="c1"><div id="c1t" style="position:absolute;left:80px;width:920px;text-align:center;top:230px;font-family:Montserrat;font-weight:800;font-size:44px;letter-spacing:4px;color:#3ec3f0;text-shadow:0 4px 18px rgba(0,0,0,.7)">JUROS AO ANO</div>
+  <div id="c1ax" style="position:absolute;left:230px;top:690px;width:620px;height:5px;background:#cfe0f2"></div>
+  <div class="a-bar" id="c1r" style="left:270px;top:440px;bottom:auto;height:250px;width:220px;background:#e5484d"></div>
+  <div class="a-big" id="c1rn" style="left:230px;top:306px;width:300px;font-size:110px">12%</div>
+  <div class="a-bar" id="c1g" style="left:590px;top:606px;bottom:auto;height:84px;width:220px;background:#33d17a"></div>
+  <div class="a-big" id="c1gn" style="left:550px;top:472px;width:300px;font-size:110px">~4%</div>
+  <div class="a-lbl" id="c1rl" style="left:230px;top:710px;width:300px;font-size:36px;color:#fff">BANCO</div>
+  <div class="a-lbl" id="c1gl" style="left:550px;top:710px;width:300px;font-size:36px;color:#fff">PROGRAMA CAIXA</div><div class="a-pill" id="c1p" style="left:250px;top:780px;font-size:38px">pra quem ganha até 6 salários</div></div>
+ <div class="a-g" id="s1g"><div id="s1" style="position:absolute;left:170px;top:330px;width:740px;height:290px;transform:rotate(-5deg)"><div style="position:absolute;inset:0;border:12px solid #ffc23a;border-radius:30px;background:#0d1724"></div>
+  <div class="a-big a-am" style="left:0;top:38px;width:740px;font-size:140px">1/3 DO JURO</div><div class="a-lbl" style="left:0;top:200px;width:740px;font-size:38px;color:#fff">do que você pagaria no banco</div></div></div>
+ <div class="a-g" id="p1"><div id="p1t" style="position:absolute;left:80px;width:920px;text-align:center;top:230px;font-family:Montserrat;font-weight:800;font-size:44px;letter-spacing:4px;color:#3ec3f0;text-shadow:0 4px 18px rgba(0,0,0,.7)">ISSO MUDA TUDO NA</div>
+  <div class="a-big" id="p1a" style="top:300px;font-size:190px">PARCELA</div>
+  <svg id="p1s" width="160" height="200" viewBox="0 0 160 200" style="position:absolute;left:460px;top:520px"><path d="M80 10 V160 M20 110 L80 175 L140 110" fill="none" stroke="#33d17a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="a-g" id="t"><div id="tt" style="position:absolute;left:80px;width:920px;text-align:center;top:230px;font-family:Montserrat;font-weight:800;font-size:44px;letter-spacing:4px;color:#3ec3f0;text-shadow:0 4px 18px rgba(0,0,0,.7)">O QUE ESSE JURO MENOR TE DÁ</div><div class="a-pill" id="t0" style="left:150px;top:320px;font-size:42px">cozinha</div><div class="a-pill" id="t1" style="left:530px;top:320px;font-size:42px">varanda pro verde</div><div class="a-pill" id="t2" style="left:150px;top:410px;font-size:42px">quarto com beliche</div><div class="a-pill" id="t3" style="left:630px;top:410px;font-size:42px">academia</div><div class="a-pill" id="t4" style="left:150px;top:500px;font-size:42px">piscina</div><div class="a-pill" id="t5" style="left:430px;top:500px;font-size:42px">pet place</div><div class="a-pill" id="t6" style="left:350px;top:600px;font-size:42px;background:#3ec3f0;color:#fff">5 min da USP</div></div>
+ <div class="a-g" id="n"><div id="nw" style="position:absolute;left:0;top:0;width:1080px;height:800px;transform:scale(0.7);transform-origin:540px 230px">
+  <div class="a-big" id="nh" style="top:230px;font-size:110px">VENDAS <span class="a-cy">ABERTAS</span></div>
+  <svg id="ntr" width="300" height="372" viewBox="0 0 420 520" style="position:absolute;left:390px;top:380px">
+   <g id="ntree"><polygon points="210,20 330,200 90,200" fill="#1f9d55"/><polygon points="210,110 370,330 50,330" fill="#1f9d55"/><polygon points="210,220 400,470 20,470" fill="#1f9d55"/><rect x="185" y="470" width="50" height="45" fill="#7a4a21"/>
+   <circle cx="170" cy="260" r="16" fill="#ffc23a"/><circle cx="260" cy="320" r="16" fill="#e5484d"/><circle cx="200" cy="400" r="16" fill="#3ec3f0"/><circle cx="300" cy="420" r="16" fill="#ffc23a"/><circle cx="130" cy="410" r="16" fill="#e5484d"/><polygon points="210,0 222,30 252,30 228,48 236,78 210,60 184,78 192,48 168,30 198,30" fill="#ffc23a"/></g>
+   <g id="nbld"><rect x="110" y="60" width="200" height="455" rx="10" fill="#2c5a86"/><rect x="130" y="90" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="90" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="90" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="148" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="148" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="148" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="206" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="206" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="206" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="264" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="264" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="264" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="322" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="322" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="322" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="380" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="380" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="380" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="130" y="438" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="192" y="438" width="38" height="36" rx="5" fill="#ffd27a"/><rect x="254" y="438" width="38" height="36" rx="5" fill="#ffd27a"/></g></svg>
+  <div id="nc" style="position:absolute;left:310px;top:400px;width:460px;height:300px;border-radius:30px;background:#fff;color:#0d1724;text-align:center;overflow:hidden">
+   <div style="height:34px;background:#e5484d"></div>
+   <div id="nm1" style="position:absolute;left:0;top:80px;width:460px;font-family:Anton;font-size:140px;line-height:1">DEZ/26</div>
+   <div id="nm2" style="position:absolute;left:0;top:80px;width:460px;font-family:Anton;font-size:140px;line-height:1;color:#1f9d55">JAN/27</div></div>
+ </div><div class="a-pill" id="np" style="left:290px;top:660px;font-size:40px">natal com a planta na mão</div></div>
+ <div class="a-g" id="k"><div style="position:absolute;left:0;top:90px;width:1080px;height:1000px"><div class="a-big" id="ka" style="top:140px;font-size:120px">COMENTA</div>
+  <div id="kb" style="position:absolute;left:110px;top:290px;width:860px;height:190px;border-radius:50px;background:#3ec3f0;color:#0d1724;font-family:Anton;font-size:140px;text-align:center;line-height:190px">ATMOSFERA</div>
+  <div id="kt" style="position:absolute;left:180px;top:470px;width:0;height:0;border-left:50px solid transparent;border-right:20px solid transparent;border-top:60px solid #3ec3f0"></div>
+  <div class="a-lbl" id="kc" style="left:40px;top:580px;width:1000px;font-size:38px;color:#fff;white-space:normal">e garanta sua simulação antes do fim do ano</div></div></div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+show("#g1", 0, 7.6);tl.from("#g1t",{y:-40,opacity:0,duration:0.3},0.1); tl.from(["#g1a","#g1al"],{scale:0,opacity:0,duration:0.4,ease:"back.out(2)"},1.5); tl.to("#g1a",{x:10,duration:0.05,yoyo:true,repeat:9},1.9); tl.from(["#g1b","#g1bl"],{scale:0,opacity:0,duration:0.4,ease:"back.out(2.5)"},6.5);
+show("#c1", 7.6, 23.4);tl.from("#c1t",{y:-40,opacity:0,duration:0.3},9.6); tl.from("#c1ax",{scaleX:0,duration:0.4},9.7); tl.from("#c1r",{scaleY:0,transformOrigin:"50% 100%",duration:0.7,ease:"back.out(1.4)"},12.5); tl.from(["#c1rn","#c1rl"],{y:60,opacity:0,duration:0.4},12.9); tl.from("#c1g",{scaleY:0,transformOrigin:"50% 100%",duration:0.7,ease:"back.out(1.4)"},18.9); tl.from(["#c1gn","#c1gl"],{y:60,opacity:0,duration:0.4},19.3); pop("#c1p",20.9);
+show("#s1g", 23.4, 28.8);tl.fromTo("#s1",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"power4.in"},23.45);
+show("#p1", 28.8, 34.5);tl.from("#p1t",{y:-40,opacity:0,duration:0.3},28.85); tl.from("#p1a",{scale:2.2,opacity:0,duration:0.35,ease:"back.out(2)"},30.4); tl.from("#p1s",{y:-80,opacity:0,duration:0.4,ease:"bounce.out"},31.7); tl.to("#p1s",{y:30,duration:0.4,yoyo:true,repeat:3,ease:"sine.inOut"},32.2);
+show("#t", 34.5, 48.5);tl.from("#tt",{y:-40,opacity:0,duration:0.3},35.2);pop("#t0",36.7);pop("#t1",37.6);pop("#t2",40.6);pop("#t3",42.6);pop("#t4",43.4);pop("#t5",44.3);pop("#t6",45.3);
+show("#n", 48.5, 56.6);tl.from("#nh",{y:-40,opacity:0,duration:0.3},48.65); tl.set(["#nbld","#nc","#nm2","#ntr","#np"],{opacity:0},0); tl.to("#ntr",{opacity:1,duration:0.01},51.6); tl.from("#ntr",{scale:0,duration:0.5,ease:"back.out(2)"},51.6); tl.to("#np",{opacity:1,duration:0.01},51.9); tl.from("#np",{scale:0,duration:0.4,ease:"back.out(2.4)"},51.9); tl.to("#ntree",{opacity:0,duration:0.4},53.4); tl.to("#nbld",{opacity:1,duration:0.4},53.4); tl.from("#nbld",{scaleY:0,transformOrigin:"50% 100%",duration:0.5},53.4); tl.to(["#ntr","#np"],{opacity:0,duration:0.2},54.5); tl.to("#nc",{opacity:1,duration:0.2},54.6); tl.to("#nm1",{rotationX:90,opacity:0,duration:0.3},55.3); tl.to("#nm2",{opacity:1,duration:0.01},55.6); tl.from("#nm2",{rotationX:-90,duration:0.3},55.6);
+show("#k", 56.6, 61.45);tl.from("#ka", { y: -100, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 56.75);
+  tl.from(["#kb", "#kt"], { scale: 0, opacity: 0, duration: 0.45, ease: "back.out(2.6)" }, 56.75+0.45);
+  tl.to("#kb", { scale: 1.06, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, 56.75+1.1);
+  tl.from("#kc", { opacity: 0, y: 30, duration: 0.3 }, 56.75+1.2);
+  window.__timelines["ju"] = tl;
+})();
+</script>
+</template>
+</body></html>

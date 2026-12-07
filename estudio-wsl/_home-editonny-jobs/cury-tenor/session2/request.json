@@ -1,0 +1,5 @@
+{
+  "title": "Cury Villa Lobos",
+  "captions": true,
+  "color": {"mode": "convert", "target": "sdr-bt709", "conversion": "hable", "grade": null, "inputOverride": null}
+}

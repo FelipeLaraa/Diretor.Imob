@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>f3d</title></head>
+<body>
+<template id="f3d-template">
+<style>
+@font-face{font-family:Oswald;src:url("assets/fonts/Oswald.ttf") format("truetype");font-weight:200 700;font-display:block}
+@font-face{font-family:Barlow;src:url("assets/fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");font-display:block}
+#f3-root{position:absolute;inset:0;overflow:hidden;pointer-events:none;perspective:1400px;perspective-origin:50% 40%}
+.w3{position:absolute;left:0;width:1080px;text-align:center;font-family:Oswald;font-weight:700;line-height:.9;text-transform:uppercase;transform-style:preserve-3d;white-space:nowrap}
+.navy{color:#0D2238;text-shadow:1px 1px 0 #d9971f,2px 2px 0 #d9971f,3px 3px 0 #d09020,4px 4px 0 #c88a1f,5px 5px 0 #bf831e,6px 6px 0 #b67c1d,7px 7px 0 #ad751c,8px 8px 0 #a46e1b,9px 9px 0 #9b671a,10px 10px 0 #926019,12px 14px 30px rgba(0,0,0,.45)}
+.gold{color:#F2B33D;text-shadow:1px 1px 0 #0a1b2d,2px 2px 0 #0a1b2d,3px 3px 0 #0a1a2b,4px 4px 0 #091828,5px 5px 0 #081625,6px 6px 0 #071422,7px 7px 0 #06121f,8px 8px 0 #05101c,9px 9px 0 #040e19,10px 10px 0 #030c16,12px 14px 30px rgba(0,0,0,.45)}
+.lbl{position:absolute;font-family:Barlow;letter-spacing:10px;font-size:52px;color:#fff;background:#0D2238;padding:10px 30px;border-radius:10px;white-space:nowrap}
+.ch{display:inline-block;transform-style:preserve-3d}
+</style>
+<div id="f3-root" data-composition-id="f3d" data-width="1080" data-height="1920" data-duration="5.6">
+ <div class="lbl" id="l1" style="left:290px;top:560px">SEU CORRETOR</div>
+ <div class="w3 navy" id="w1" style="top:640px;font-size:330px">PAGA</div>
+ <div class="w3 gold" id="w2" style="top:600px;font-size:170px">TODAS AS</div>
+ <div class="w3 navy" id="w3" style="top:770px;font-size:205px"></div>
+ <div class="lbl" id="l2" style="left:380px;top:990px;font-size:40px;letter-spacing:6px;background:#F2B33D;color:#0D2238">POSSÍVEIS*</div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const E = "expo.out", S = "back.out(1.7)";
+  tl.set(["#l1","#w1","#w2","#w3","#l2"], { opacity: 0 }, 0);
+  tl.fromTo("#l1", { opacity: 0, x: -300, rotationY: 50 }, { opacity: 1, x: 0, rotationY: 0, duration: 0.55, ease: E }, 0.25);
+  tl.fromTo("#w1", { opacity: 0, rotationX: -95, z: -600, transformOrigin: "50% 100%" }, { opacity: 1, rotationX: 0, z: 0, duration: 0.5, ease: S }, 2.05);
+  tl.to("#f3-root", { x: 14, y: -10, duration: 0.04, yoyo: true, repeat: 5 }, 2.5);
+  tl.to("#w1", { z: 160, duration: 0.85, ease: "power1.inOut" }, 2.55);
+  tl.to(["#w1", "#l1"], { opacity: 0, rotationX: 70, z: -400, duration: 0.3, ease: "power3.in" }, 3.0);
+  tl.fromTo("#w2", { opacity: 0, rotationY: -80, x: -400 }, { opacity: 1, rotationY: 0, x: 0, duration: 0.45, ease: E }, 3.1);
+  const w3 = $("w3"); const word = "ENTRADAS";
+  [...word].forEach((c, i) => { const s = document.createElement("span"); s.className = "ch"; s.textContent = c; w3.appendChild(s);
+    tl.fromTo(s, { rotationY: 90, z: -300, opacity: 0 }, { rotationY: 0, z: 0, opacity: 1, duration: 0.42, ease: S, immediateRender: false }, 3.65 + i * 0.045); });
+  tl.set("#w3", { opacity: 1 }, 3.64);
+  tl.to(["#w2", "#w3"], { z: 120, rotationX: 6, duration: 1.8, ease: "power1.out" }, 3.9);
+  tl.fromTo("#l2", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: S }, 4.25);
+  window.__timelines["f3d"] = tl;
+})();
+</script>
+</template>
+</body></html>

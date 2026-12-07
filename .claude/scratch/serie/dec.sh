@@ -1,0 +1,1 @@
+ffmpeg -v error -y -i "/mnt/c/Users/Felipe/Downloads/Video Decorado Atmosfera Jaguaré.mp4" -vf "fps=1/2,scale=120:-1,tile=15x2" -frames:v 1 /mnt/c/Users/Felipe/AppData/Local/Temp/claude/fa4057870eb174d1/6d4381ba-1e5b-4742-9071-4cef9367bcdd/scratchpad/dec.jpg

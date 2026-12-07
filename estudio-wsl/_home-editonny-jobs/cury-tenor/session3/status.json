@@ -1,0 +1,90 @@
+{
+  "project": "/home/felipe/Downloads/editonny/2026-11-04-cury-villa-lobos-v1/project/v002/project",
+  "revision": "v002",
+  "phase": "awaiting_confirmation",
+  "confirmation": "required",
+  "reason": "Wait for explicit confirmation of the displayed settings summary",
+  "settings": {
+    "schemaVersion": 1,
+    "sourceIds": [
+      "source-001"
+    ],
+    "language": {
+      "conversation": "en-US",
+      "transcription": "auto",
+      "captions": "source",
+      "translation": null
+    },
+    "editing": {
+      "scope": "visual",
+      "intervals": [],
+      "protectedIntervals": [],
+      "cleanup": "standard"
+    },
+    "video": {
+      "width": 1080,
+      "height": 1920,
+      "frameRate": "24",
+      "timing": "cfr",
+      "fit": "preserve"
+    },
+    "color": {
+      "mode": "preserve",
+      "target": "source",
+      "grade": null,
+      "conversion": null,
+      "inputOverride": null
+    },
+    "encoding": {
+      "container": "mp4",
+      "videoCodec": "auto",
+      "bitDepth": "source",
+      "chroma": "source"
+    },
+    "audio": {
+      "mode": "normalize",
+      "targetLufs": -14.0,
+      "processingPeak": -1.5,
+      "truePeakLimit": -1.0,
+      "denoise": "off",
+      "music": false,
+      "effects": true,
+      "tracks": "source"
+    },
+    "visuals": {
+      "scenes": "requested",
+      "allowedSceneIds": [],
+      "cameraMotion": false,
+      "transitions": "off",
+      "backgroundTreatment": "none"
+    },
+    "review": {
+      "sample": "agent"
+    },
+    "delivery": {
+      "directory": "../../../exports",
+      "workspaceRoot": "/home/felipe/Downloads/editonny",
+      "executionContext": "local",
+      "basename": "cury-villa-lobos-v1",
+      "subtitleFormats": [],
+      "variants": []
+    }
+  },
+  "operationLock": false,
+  "artifacts": {},
+  "dependencies": {
+    "configurationHash": "9c1577496ce9ada40032ec2a199595aa0ee0ea0a65fe1261be11fd9a130eb36e",
+    "cut.mp4": "7cccb0439ae74cd714797cb0eef50e2bb7c9155051cd5ebec820f22a8a6b93be",
+    "cut_timeline.json": "8f23276368a802984c3df0ee7e1452da52b999d747fb3dae3f97ccaf280bfc0f",
+    "edl.json": "bb5ae4dbb65c7063072f6ad92eafd24576d692e9d2f17ed389a046282b4d493e",
+    "edit_data.json": null,
+    "source_manifest.json": "73b569f64289f0d9c7e9b55f1e478cc2cecfc9890440ade50c53999e94c61f0f",
+    "captions.json": "93971f81b889d4dc8e849c3d555b529c926dc95c8797ff627d56492cb7299e5d",
+    "transcripts/cut.json": "932e0e130f41a00c4b667a0e33e6374b4c8f318e3d08c5d2f442f732f54839c7",
+    "engineHash": "f457fccfe0787e8fd820cada5cc60d91645f734784c41afbaf9c62f759ad03fa",
+    "ffmpeg": "ffmpeg version 8.0.1-3ubuntu2 Copyright (c) 2000-2025 the FFmpeg developers",
+    "renderer": "b1ec20490e83bd6a19c16481e63067f10d0e7ff432f5af5a0244676504270cef",
+    "projectInputs": "99498798d2ca66f18d8f110871056f373d2ac0c1f8c55e46837da3ff9f4b6d9f"
+  },
+  "sampleReview": null
+}

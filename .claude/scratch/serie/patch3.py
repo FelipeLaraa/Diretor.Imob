@@ -1,0 +1,13 @@
+import re
+p='gen.py'; h=open(p,encoding='utf-8').read().replace('\r','')
+h=h.replace('return h + html + AV + "</div>','return h + html + "</div>').replace('JS0 + js + av +','JS0 + js +')
+h=h.replace('HEAD = HEAD.replace("</style>", CSS_EXTRA, 1)','''HEAD = HEAD.replace("</style>", CSS_EXTRA, 1)
+HEAD = re.sub(r'\n <div style="position:absolute;right:40px;top:36px;[^\n]*FEITO COM IA</div>', '', HEAD)
+HEAD = re.sub(r'\n <div style="position:absolute;right:36px;top:1856px;[^\n]*</div>', '', HEAD)
+HEAD = re.sub(r'\n <div style="position:absolute;left:0;top:1560px;[^\n]*</div>', '', HEAD)
+assert "FEITO COM IA" not in HEAD and "móveis" not in HEAD''')
+h=h.replace('\n  <div class="a-lbl" style="left:0;top:720px;width:1080px;font-size:26px">CRECI: (a confirmar)</div>','')
+h=re.sub(r'<div class="a-lbl"[^>]*>(\*conforme|fonte: book|\*pra quem|taxas sujeitas)[^<]*</div>','',h)
+h=h.replace('na planta, a entrada pode ser parcelada durante a obra*','na planta, a entrada pode ser parcelada durante a obra').replace('programa da Caixa*','programa da Caixa')
+open(p,'w',encoding='utf-8').write(h)
+for k in ['CRECI','*conforme','fonte: book','taxas sujeitas','*pra quem']: print(k, k in h)

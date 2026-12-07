@@ -1,0 +1,7 @@
+
+## Frase exata por trecho (Whisper isolado, beam 10)
+1. v1 9,0-11,8: "Matheus, eu tenho uma renda de R$4,708 mil." NAO confirma 4.700: com beam alto ouve de novo "4,708" (prob 0,56-0,68). So ouvido humano decide.
+2. v1 13,7-17,3: "parcelinhas iniciais de apenas R$350,00, tá?" CONFIRMADO 350 (prob 0,91).
+3. v2 0,4-4,5: "Matheus, eu ganho R$4.700, eu consigo comprar um apartamento sem do CLT?" R$4.700 confirmado (prob 1,0). Ele fala "sem do CLT" (o "ser" é engolido; "do" prob 0,64). Legenda: "sem ser do CLT" é a leitura natural.
+4. v2 9,2-12,9: "então, R$15,00 de entrada você consegue tirar o seu apartamento, beleza?" Ouve "quinze" de novo (prob 0,66). NAO confirma 500: a voz não bate com o que o dono diz. Card/legenda seguem o dono; áudio fica ambíguo.
+5. v4 0,0-1,9: "É morar na Barra Funda pagando barato, então esse vídeo é pra..." Abre com "É" (prob 0,58) no instante 0,0 (sem folga antes). Indício de que "Quer" está cortado/engolido no começo do arquivo; "Quer morar" não está inteiro. Conferir ouvindo os primeiros 0,3s.

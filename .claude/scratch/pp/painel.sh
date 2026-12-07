@@ -1,0 +1,1 @@
+python3 /mnt/c/Users/Felipe/Desktop/TUDO*/Editony*/.claude/tools/painel.py set 2026-11-11-parque-das-perdizes-corretor --etapa 4 --emp "Parque das Perdizes" --modo corretor --espera G2 --nota "voz IA Antonio + legenda; Figurinha com ? no lugar do corretor"

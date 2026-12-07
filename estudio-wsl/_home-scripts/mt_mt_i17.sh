@@ -1,0 +1,1 @@
+tail -3 ~/mt_v05.log | cut -c1-200; ls -la ~/Downloads/editonny/2026-11-26-matheus-serie/work05/vtimes.json; date; grep -c "Comenta" ~/mt_mt_vgen.sh; head -3 ~/Downloads/editonny/2026-11-26-matheus-serie/work05/lines.txt

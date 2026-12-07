@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>ju2</title></head>
+<body>
+<template id="ju2-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+
+.a-bar{position:absolute;bottom:0;width:200px;border-radius:24px 24px 0 0;transform-origin:50% 100%}
+.a-blk{position:absolute;width:200px;height:34px;border-radius:10px;background:#3ec3f0}
+.a-xl{position:absolute;left:90px;width:900px;height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #e5484d}
+.a-xl .n{position:absolute;left:24px;top:14px;width:90px;height:90px;border-radius:50%;background:#e5484d;font-family:Anton;font-size:64px;text-align:center;line-height:90px}
+.a-xl .t{position:absolute;left:140px;top:0;line-height:120px;font-weight:900;font-size:40px;white-space:nowrap}
+.a-giant{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#ffc23a;text-shadow:0 14px 50px rgba(0,0,0,.6)}
+@font-face{font-family:Oswald;src:url("assets/fonts/Oswald.ttf") format("truetype");font-weight:200 700;font-display:block}
+@font-face{font-family:Barlow;src:url("assets/fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:block}
+@font-face{font-family:Barlow;src:url("assets/fonts/BarlowCondensed-ExtraBold.ttf") format("truetype");font-weight:800;font-display:block}
+.os{font-family:Oswald;font-weight:700;line-height:1;text-transform:uppercase}
+.bc{font-family:Barlow;font-weight:800;line-height:1;text-transform:uppercase}
+.strap{position:absolute;left:80px;top:236px;background:#0d1724;color:#fff;font-family:Barlow;font-weight:800;font-size:40px;letter-spacing:2px;padding:8px 18px;text-transform:uppercase;border-left:10px solid #3ec3f0}
+.blk{position:absolute;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tag{position:absolute;background:#ffc23a;color:#0d1724;font-family:Barlow;font-weight:800;font-size:50px;border-radius:999px;padding:8px 30px;white-space:nowrap;text-transform:uppercase}
+</style>
+<div id="atm-root" data-composition-id="ju2" data-width="1080" data-height="1920" data-duration="61.25">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+
+ <div class="a-g" id="a"><div class="strap" id="a0">Quem cobra menos?</div>
+ <div class="bc" id="a1l" style="position:absolute;left:80px;top:318px;font-size:38px;color:#fff;background:#e5484d;padding:4px 14px">BANCO</div>
+ <div class="blk os" id="a1" style="left:80px;top:366px;width:440px;height:230px;background:#e5484d;color:#fff;font-size:190px">12%</div>
+ <div class="bc" id="a2l" style="position:absolute;left:560px;top:318px;font-size:38px;color:#0d1724;background:#ffc23a;padding:4px 14px">AQUI</div>
+ <div class="blk os" id="a2" style="left:560px;top:366px;width:440px;height:230px;background:#ffc23a;color:#0d1724;font-size:190px">4%</div></div>
+ <div class="a-g" id="b"><div class="strap" id="b0">Juros ao ano</div>
+ <div class="bc" style="position:absolute;left:80px;top:330px;font-size:40px;color:#fff">BANCO · FINANCIAMENTO COMUM</div>
+ <div id="b1" style="position:absolute;left:80px;top:380px;width:700px;height:90px;background:#e5484d;transform-origin:0 50%"></div>
+ <div class="os" id="b1n" style="position:absolute;left:800px;top:378px;font-size:96px;color:#fff">12%</div>
+ <div class="bc" style="position:absolute;left:80px;top:510px;font-size:40px;color:#fff">CAIXA · MINHA CASA MINHA VIDA</div>
+ <div id="b2" style="position:absolute;left:80px;top:560px;width:233px;height:90px;background:#3ec3f0;transform-origin:0 50%"></div>
+ <div class="os" id="b2n" style="position:absolute;left:333px;top:558px;font-size:96px;color:#3ec3f0">~4%</div>
+ <div class="tag" id="b3" style="left:80px;top:690px;font-size:40px">pra quem ganha até 6 salários</div></div>
+ <div class="a-g" id="c"><div id="c1" style="position:absolute;left:160px;top:320px;width:760px;height:330px;transform:rotate(-4deg)">
+  <div style="position:absolute;inset:0;border:12px solid #ffc23a;border-radius:26px;background:#0d1724"></div>
+  <div class="bc" style="position:absolute;left:0;top:20px;width:760px;text-align:center;font-size:200px;color:#ffc23a">1/3</div>
+  <div class="bc" style="position:absolute;left:0;top:225px;width:760px;text-align:center;font-size:62px;color:#fff">DO JURO DO BANCO</div></div></div>
+ <div class="a-g" id="d"><div class="strap" id="d0">Isso muda tudo na</div>
+ <div class="blk os" id="d1" style="left:140px;top:320px;width:800px;height:210px;background:#1d6fd6;color:#fff;font-size:170px">PARCELA</div>
+ <svg id="d2" width="140" height="170" viewBox="0 0 160 200" style="position:absolute;left:470px;top:560px"><path d="M80 10 V160 M20 110 L80 175 L140 110" fill="none" stroke="#ffc23a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+ <div class="a-g" id="e"><div class="strap" id="e0">O que esse juro menor te dá</div><div class="tag" id="e1" style="left:80px;top:330px">cozinha</div><div class="tag" id="e2" style="left:380px;top:330px">varanda pro verde</div><div class="tag" id="e3" style="left:80px;top:430px">quarto com beliche</div><div class="tag" id="e4" style="left:560px;top:430px">academia</div><div class="tag" id="e5" style="left:80px;top:530px">piscina</div><div class="tag" id="e6" style="left:350px;top:530px">pet place</div></div>
+ <div class="a-g" id="f"><div class="strap" id="f0">Tudo perto</div><svg width="1080" height="800" style="position:absolute;left:0;top:0"><line id="fl" x1="120" y1="470" x2="930" y2="470" stroke="#3ec3f0" stroke-width="22" stroke-linecap="round" stroke-dasharray="820" stroke-dashoffset="820"/></svg><div id="fs0" style="position:absolute;left:86px;top:436px;width:68px;height:68px;border-radius:50%;background:#fff;border:12px solid #ffc23a;box-sizing:border-box"></div><div class="bc" id="fn0" style="position:absolute;left:-30px;top:520px;width:300px;text-align:center;font-size:44px;color:#ffc23a">ATMOSFERA</div><div id="fs1" style="position:absolute;left:376px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="fn1" style="position:absolute;left:250px;top:390px;width:300px;text-align:center;font-size:40px;color:#fff">UNIP</div><div class="os" id="fm1" style="position:absolute;left:250px;top:520px;width:300px;text-align:center;font-size:56px;color:#3ec3f0">3 MIN</div><div id="fs2" style="position:absolute;left:636px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="fn2" style="position:absolute;left:510px;top:520px;width:300px;text-align:center;font-size:40px;color:#fff">USP</div><div class="os" id="fm2" style="position:absolute;left:510px;top:340px;width:300px;text-align:center;font-size:56px;color:#3ec3f0">5 MIN</div><div id="fs3" style="position:absolute;left:906px;top:446px;width:48px;height:48px;border-radius:50%;background:#fff;border:10px solid #3ec3f0;box-sizing:border-box"></div><div class="bc" id="fn3" style="position:absolute;left:780px;top:390px;width:300px;text-align:center;font-size:40px;color:#fff">PARQUE V-LOBOS</div><div class="os" id="fm3" style="position:absolute;left:780px;top:520px;width:300px;text-align:center;font-size:56px;color:#3ec3f0">9 MIN</div></div>
+ <div class="a-g" id="g"><div class="strap" id="g0">Vendas abertas</div><div id="g3" style="position:absolute;left:90px;top:640px;width:900px;height:6px;border-radius:3px;background:linear-gradient(90deg,rgba(255,194,58,0),#ffc23a,rgba(255,194,58,0))"></div><div id="g5" style="position:absolute;left:190px;top:330px;width:700px;height:400px;background:radial-gradient(ellipse at 50% 70%,rgba(255,214,120,.28),rgba(255,214,120,0) 65%)"></div><div id="g2" style="position:absolute;left:400px;top:330px;width:280px;height:190px;border-radius:22px;background:rgba(255,255,255,.96);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.35)">
+  <div style="height:22px;background:#e5484d"></div>
+  <div class="os" id="g2a" style="position:absolute;left:0;top:58px;width:280px;text-align:center;font-size:92px;color:#0d1724">DEZ/26</div>
+  <div class="os" id="g2b" style="position:absolute;left:0;top:58px;width:280px;text-align:center;font-size:92px;color:#1d6fd6">JAN/27</div></div><svg id="g4" width="300" height="140" viewBox="0 0 300 140" style="position:absolute;left:390px;top:470px;filter:drop-shadow(0 0 22px rgba(255,194,58,.85))">
+  <circle cx="60" cy="70" r="44" fill="none" stroke="#ffc23a" stroke-width="20"/><rect x="100" y="60" width="185" height="20" rx="10" fill="#ffc23a"/>
+  <rect x="245" y="60" width="18" height="48" rx="4" fill="#ffc23a"/><rect x="210" y="60" width="18" height="36" rx="4" fill="#ffc23a"/></svg></div>
+ <div class="a-g" id="h"><div class="os" id="h1" style="position:absolute;left:0;top:240px;width:1080px;text-align:center;font-size:96px;color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.6)">COMENTA</div>
+ <div class="blk os" id="h2" style="left:140px;top:350px;width:800px;height:160px;background:#1d6fd6;color:#fff;font-size:120px;border-radius:24px">ATMOSFERA</div>
+ <div class="bc" id="h3" style="position:absolute;left:60px;top:530px;width:960px;text-align:center;font-size:46px;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.7)">e garanta sua simulação antes do fim do ano</div></div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+show("#a", 0, 7.6);tl.fromTo("#a0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},0.1);tl.fromTo("#a1l",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},1.4);tl.fromTo("#a1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},1.5);tl.fromTo("#a2l",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},6.4);tl.fromTo("#a2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},6.5);
+show("#b", 7.6, 23.4);tl.fromTo("#b0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},9.6);tl.set(["#b1","#b1n","#b2","#b2n","#b3"],{opacity:0},0); tl.to("#b1",{opacity:1,duration:0.01},12.5); tl.from("#b1",{scaleX:0,duration:0.7,ease:"power3.out"},12.5); tl.to("#b1n",{opacity:1,duration:0.3},13.0); tl.to("#b2",{opacity:1,duration:0.01},18.9); tl.from("#b2",{scaleX:0,duration:0.6,ease:"power3.out"},18.9); tl.to("#b2n",{opacity:1,duration:0.3},19.3); tl.to("#b3",{opacity:1,duration:0.01},20.9); tl.from("#b3",{scale:0,duration:0.35,ease:"back.out(2.4)"},20.9);
+show("#c", 23.4, 28.8);tl.fromTo("#c1",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.3,ease:"power4.in"},23.45);
+show("#d", 28.8, 34.5);tl.fromTo("#d0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},28.85);tl.fromTo("#d1",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},30.4);tl.from("#d2",{y:-80,opacity:0,duration:0.4,ease:"bounce.out"},31.7); tl.to("#d2",{y:30,duration:0.4,yoyo:true,repeat:3,ease:"sine.inOut"},32.2);
+show("#e", 34.5, 45.1);tl.fromTo("#e0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},35.2);pop("#e1",36.7);pop("#e2",37.6);pop("#e3",40.6);pop("#e4",42.6);pop("#e5",43.4);pop("#e6",44.3);
+show("#f", 45.1, 48.5);tl.fromTo("#f0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},45.15);tl.to("#fl",{attr:{"stroke-dashoffset":0},duration:1.4,ease:"power1.inOut"},45.2);tl.from("#fs0",{scale:0,duration:0.3,ease:"back.out(3)"},45.2); tl.from("#fn0",{opacity:0,y:20,duration:0.25},45.2+0.1);tl.from("#fs1",{scale:0,duration:0.3,ease:"back.out(3)"},45.5); tl.from("#fn1",{opacity:0,y:20,duration:0.25},45.5+0.1);tl.from("#fm1",{opacity:0,y:20,duration:0.25},45.5+0.15);tl.from("#fs2",{scale:0,duration:0.3,ease:"back.out(3)"},45.9); tl.from("#fn2",{opacity:0,y:20,duration:0.25},45.9+0.1);tl.from("#fm2",{opacity:0,y:20,duration:0.25},45.9+0.15);tl.from("#fs3",{scale:0,duration:0.3,ease:"back.out(3)"},46.5); tl.from("#fn3",{opacity:0,y:20,duration:0.25},46.5+0.1);tl.from("#fm3",{opacity:0,y:20,duration:0.25},46.5+0.15);
+show("#g", 48.5, 56.6);tl.fromTo("#g0",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},48.65);tl.set(["#g2b","#g3","#g4","#g5"],{opacity:0},0);tl.fromTo("#g2",{opacity:0,y:30},{opacity:1,y:0,duration:0.5,ease:"power2.out"},51.5);tl.to("#g2a",{rotationX:90,opacity:0,duration:0.3},53.5); tl.to("#g2b",{opacity:1,duration:0.01},53.8); tl.from("#g2b",{rotationX:-90,duration:0.3},53.8);tl.to("#g2",{opacity:0,y:-30,duration:0.4},54.6);tl.to(["#g3","#g5"],{opacity:1,duration:0.6},54.7); tl.fromTo("#g3",{scaleX:0.2},{scaleX:1,duration:1.0,ease:"power2.out",immediateRender:false},54.7);tl.to("#g4",{opacity:1,duration:0.5},54.85); tl.fromTo("#g4",{y:120,rotation:-12,scale:0.8},{y:-110,rotation:6,scale:1,duration:1.8,ease:"sine.out",immediateRender:false},54.85);tl.to("#g4",{y:-130,rotation:-2,duration:0.6,yoyo:true,repeat:1,ease:"sine.inOut"},56.65);
+show("#h", 56.6, 61.45);tl.from("#h1",{y:-60,opacity:0,duration:0.35,ease:"back.out(2)"},56.75);tl.fromTo("#h2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},57.1);tl.to("#h2",{scale:1.05,duration:0.35,yoyo:true,repeat:5,ease:"sine.inOut"},57.6); tl.from("#h3",{opacity:0,y:30,duration:0.3},57.7);
+  window.__timelines["ju2"] = tl;
+})();
+</script>
+</template>
+</body></html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>se3</title></head>
+<body>
+<template id="se3-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+
+.a-bar{position:absolute;bottom:0;width:200px;border-radius:24px 24px 0 0;transform-origin:50% 100%}
+.a-blk{position:absolute;width:200px;height:34px;border-radius:10px;background:#3ec3f0}
+.a-xl{position:absolute;left:90px;width:900px;height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #e5484d}
+.a-xl .n{position:absolute;left:24px;top:14px;width:90px;height:90px;border-radius:50%;background:#e5484d;font-family:Anton;font-size:64px;text-align:center;line-height:90px}
+.a-xl .t{position:absolute;left:140px;top:0;line-height:120px;font-weight:900;font-size:40px;white-space:nowrap}
+.a-giant{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;font-size:520px;line-height:1;color:#ffc23a;text-shadow:0 14px 50px rgba(0,0,0,.6)}
+</style>
+<div id="atm-root" data-composition-id="se3" data-width="1080" data-height="1920" data-duration="56.0">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+
+ <div class="a-g" id="c1"><div class="a-big" id="c1h0" style="top:150px;font-size:120px"><span style="color:#e5484d">3 ERROS</span> QUE TE</div><div class="a-big" id="c1h1" style="top:290px;font-size:120px">PRENDEM NO <span class="a-am">ALUGUEL</span></div></div>
+ <div class="a-g" id="c2"><div class="a-xl" id="c2x" style="top:140px"><div class="n">1</div><div class="t" style="font-size:36px">Esperar juntar a entrada inteira</div></div>
+        <svg id="c2X" width="200" height="200" viewBox="0 0 200 200" style="position:absolute;left:905px;top:150px;width:110px;height:110px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg>
+        <div id="c2ok" style="position:absolute;left:90px;top:300px;width:900px;min-height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #33d17a;padding:24px 30px;box-sizing:border-box;font-weight:800;font-size:38px;line-height:1.3"><span style="color:#33d17a;font-family:Anton;font-size:44px">✓ VERDADE: </span>na planta, a entrada pode ser parcelada durante a obra</div></div>
+ <div class="a-g" id="c3"><div class="a-xl" id="c3x" style="top:140px"><div class="n">2</div><div class="t" style="font-size:36px">Achar que não cabe na renda</div></div>
+        <svg id="c3X" width="200" height="200" viewBox="0 0 200 200" style="position:absolute;left:905px;top:150px;width:110px;height:110px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg>
+        <div id="c3ok" style="position:absolute;left:90px;top:300px;width:900px;min-height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #33d17a;padding:24px 30px;box-sizing:border-box;font-weight:800;font-size:38px;line-height:1.3"><span style="color:#33d17a;font-family:Anton;font-size:44px">✓ VERDADE: </span>a parcela não pode passar de 30% da renda</div><div style="position:absolute;left:190px;top:470px;width:700px;height:70px;border-radius:35px;background:#1d3b5c;overflow:hidden"><div id="c3f" style="width:30%;height:100%;background:#33d17a;transform-origin:0 50%"></div></div>
+    <div class="a-lbl" style="left:190px;top:555px;width:700px;font-size:34px;color:#fff">parcela ≤ <span id="c3n">0</span>% da renda</div></div>
+ <div class="a-g" id="c4"><div class="a-xl" id="c4x" style="top:140px"><div class="n">3</div><div class="t" style="font-size:36px">Comprar longe de tudo</div></div>
+        <svg id="c4X" width="200" height="200" viewBox="0 0 200 200" style="position:absolute;left:905px;top:150px;width:110px;height:110px"><path d="M30 30 L170 170 M170 30 L30 170" stroke="#e5484d" stroke-width="34" stroke-linecap="round"/></svg>
+        <div id="c4ok" style="position:absolute;left:90px;top:300px;width:900px;min-height:120px;border-radius:30px;background:rgba(13,23,36,.92);border:4px solid #33d17a;padding:24px 30px;box-sizing:border-box;font-weight:800;font-size:38px;line-height:1.3"><span style="color:#33d17a;font-family:Anton;font-size:44px">✓ VERDADE: </span>aqui é tudo perto</div><div id="c4w" style="position:absolute;left:0;top:200px;width:1080px;height:1200px"><svg width="1080" height="1200" style="position:absolute;left:0;top:0"><circle cx="540" cy="620" r="240" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".6"/><circle cx="540" cy="620" r="430" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".35"/><line id="c4ml0" x1="540" y1="620" x2="230" y2="380" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/><line id="c4ml1" x1="540" y1="620" x2="850" y2="420" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/><line id="c4ml2" x1="540" y1="620" x2="780" y2="900" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/></svg><div id="c4mmc" style="position:absolute;left:390px;top:580px;width:300px;height:80px;border-radius:999px;background:#3ec3f0;color:#0d1724;font-weight:900;font-size:34px;text-align:center;line-height:80px">ATMOSFERA</div><div class="a-pin" id="c4mp0" style="left:230px;top:250px"><div class="dot"></div><div class="t"><span id="c4mn0">0</span> MIN</div><div class="s">UNIP</div></div><div class="a-pin" id="c4mp1" style="left:850px;top:290px"><div class="dot"></div><div class="t"><span id="c4mn1">0</span> MIN</div><div class="s">USP</div></div><div class="a-pin" id="c4mp2" style="left:780px;top:770px"><div class="dot"></div><div class="t"><span id="c4mn2">0</span> MIN</div><div class="s">Parque Villa-Lobos</div></div></div></div>
+ <div class="a-g" id="c5"><div class="a-big" id="c5h0" style="top:150px;font-size:120px">E O <span class="a-cy">APÊ?</span></div><div class="a-pill" id="c5a" style="left:230px;top:320px;font-size:44px">✓ varanda pro verde</div><div class="a-pill" id="c5b" style="left:170px;top:410px;font-size:44px">✓ quarto com beliche</div><div class="a-pill" id="c5c" style="left:250px;top:500px;font-size:44px">✓ lazer completo</div></div>
+ <div class="a-g" id="c6"><div id="c6cu" style="position:absolute;left:90px;top:240px;width:900px;height:560px">
+   <div class="a-card" style="left:0;top:0;width:900px;height:560px;border-color:#ffc23a"></div>
+   <div class="a-big" style="left:0;top:50px;width:900px;font-size:130px">É <span class="a-am">CURY</span></div>
+   <div class="a-lbl" style="left:0;top:220px;width:900px;font-size:44px;color:#fff"><span id="c6c1">0</span>× Prêmio Ademi</div>
+   <div class="a-lbl" style="left:0;top:300px;width:900px;font-size:44px;color:#fff"><span id="c6c2">0</span>× Top Imobiliário</div>
+   <div class="a-lbl" style="left:0;top:380px;width:900px;font-size:44px;color:#fff"><span id="c6c3">0</span>× Master Imobiliário</div>
+   </div></div>
+ <div class="a-g" id="c7"><div class="a-big" id="c7a" style="top:140px;font-size:120px">COMENTA</div>
+  <div id="c7b" style="position:absolute;left:110px;top:290px;width:860px;height:190px;border-radius:50px;background:#3ec3f0;color:#0d1724;font-family:Anton;font-size:140px;text-align:center;line-height:190px">ATMOSFERA</div>
+  <div id="c7t" style="position:absolute;left:180px;top:470px;width:0;height:0;border-left:50px solid transparent;border-right:20px solid transparent;border-top:60px solid #3ec3f0"></div>
+  <div class="a-lbl" id="c7c" style="left:40px;top:580px;width:1000px;font-size:38px;color:#fff;white-space:normal">que eu vejo se cabe pra você</div></div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+show("#c1", 0, 4.76);tl.from("#c1h0", { scale: 2.0, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 0.1);tl.from("#c1h1", { scale: 0.4, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 1.2);
+show("#c2", 4.76, 15.55);tl.from("#c2x",{x:-1000,duration:0.4,ease:"power3.out"},4.8); tl.fromTo("#c2X",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},4.8+0.9); tl.to("#c2x",{borderColor:"#555",opacity:0.75,duration:0.3},8.9); tl.from("#c2ok",{y:80,opacity:0,duration:0.4,ease:"back.out(2)"},8.9);
+show("#c3", 15.55, 27.82);tl.from("#c3x",{x:-1000,duration:0.4,ease:"power3.out"},15.6); tl.fromTo("#c3X",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},15.6+0.9); tl.to("#c3x",{borderColor:"#555",opacity:0.75,duration:0.3},19.8); tl.from("#c3ok",{y:80,opacity:0,duration:0.4,ease:"back.out(2)"},19.8);tl.from("#c3f",{scaleX:0,duration:1.0,ease:"power2.out"},21.0); count($("c3n"),30,21.0,1.0,Math.round); tl.from("#c3f",{opacity:0,duration:0.1},20.9);
+show("#c4", 27.82, 38.3);tl.from("#c4x",{x:-1000,duration:0.4,ease:"power3.out"},27.85); tl.fromTo("#c4X",{scale:3,opacity:0},{scale:1,opacity:1,duration:0.25,ease:"power4.in"},27.85+0.9); tl.to("#c4x",{borderColor:"#555",opacity:0.75,duration:0.3},31.6); tl.from("#c4ok",{y:80,opacity:0,duration:0.4,ease:"back.out(2)"},31.6);tl.set("#c4w",{opacity:0},0); tl.to(["#c4x","#c4X","#c4ok"],{opacity:0,duration:0.2},32.1); tl.to("#c4w",{opacity:1,duration:0.2},32.1);pop("#c4mmc", 32.3-0.1);tl.to("#c4ml0", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 32.3); tl.from("#c4mp0", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 32.3+0.2); count($("c4mn0"), 3, 32.3+0.3, 0.6, Math.round);tl.to("#c4ml1", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 34.2); tl.from("#c4mp1", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 34.2+0.2); count($("c4mn1"), 5, 34.2+0.3, 0.6, Math.round);tl.to("#c4ml2", { attr: { "stroke-dashoffset": 0 }, duration: 0.4 }, 35.8); tl.from("#c4mp2", { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, 35.8+0.2); count($("c4mn2"), 9, 35.8+0.3, 0.6, Math.round);
+show("#c5", 38.3, 45.24);tl.from("#c5h0", { scale: 2.0, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 38.3);pop("#c5a",40.0); pop("#c5b",41.6); pop("#c5c",43.8);
+show("#c6", 45.24, 50.2);pop("#c6cu", 45.3); count($("c6c1"), 15, 45.3+0.5, 0.8, Math.round); count($("c6c2"), 30, 45.3+0.9, 0.8, Math.round); count($("c6c3"), 14, 45.3+1.3, 0.8, Math.round);
+show("#c7", 50.2, 56.2);tl.from("#c7a", { y: -100, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 50.25);
+  tl.from(["#c7b", "#c7t"], { scale: 0, opacity: 0, duration: 0.45, ease: "back.out(2.6)" }, 50.25+0.45);
+  tl.to("#c7b", { scale: 1.06, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, 50.25+1.1);
+  tl.from("#c7c", { opacity: 0, y: 30, duration: 0.3 }, 50.25+1.2);
+  window.__timelines["se3"] = tl;
+})();
+</script>
+</template>
+</body></html>

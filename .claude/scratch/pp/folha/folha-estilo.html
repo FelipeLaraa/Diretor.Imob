@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folha de estilo · Parque das Perdizes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..900,0..100,0..1;1,9..144,300..900,0..100,0..1&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1a374d;--verde:#446434;--musgo:#2c3f22;--laranja:#e0703a;--creme:#f3eee2;--papel:#efe9dc;--tinta:#1f2a1c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Barlow Condensed",sans-serif;font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 16px 60px}
+.fr{font-family:Fraunces;font-variation-settings:"SOFT" 100,"WONK" 1,"opsz" 144;font-weight:800}
+.fri{font-family:Fraunces;font-style:italic;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:500}
+.bc{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.32em}
+h1{margin:0;font-size:52px;line-height:1}
+h2{font-size:15px;margin:42px 0 14px;opacity:.65}
+.sub{font-size:20px;opacity:.75;margin-top:8px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.box{background:var(--creme);border-radius:16px;padding:20px}
+.lbl{font-size:13px;opacity:.6}
+.spec{font-size:18px;opacity:.8;margin-top:10px;line-height:1.3}
+.big{font-size:92px;line-height:1;margin:12px 0 6px;display:flex;gap:16px}
+.sw{border-radius:16px;padding:18px;color:var(--creme);min-height:130px;display:flex;flex-direction:column;justify-content:flex-end;font-size:19px}
+.sw b{font-size:30px}
+.capdemo{border-radius:16px;overflow:hidden;height:230px;background:#222 url(g07.jpg) center/cover;display:flex;align-items:center;justify-content:center}
+.cap{font-family:Fraunces;font-variation-settings:"SOFT" 100,"opsz" 144;font-weight:800;font-size:64px;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.65),0 1px 3px rgba(0,0,0,.5)}
+.cap em{font-style:italic;font-weight:600;color:#ffb27f}
+.comps{display:flex;flex-wrap:wrap;gap:22px;align-items:center;background:#55663f url(g09.jpg) center/cover;padding:30px;border-radius:16px}
+.tag{background:var(--laranja);color:var(--creme);font-size:28px;border-radius:999px;padding:8px 24px}
+.tagv{background:var(--verde)}
+.strap{color:var(--creme);font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.stamp{transform:rotate(-4deg);border-radius:18px;background:var(--musgo);padding:14px 30px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.stamp .t{font-size:62px;color:#ffb27f;line-height:1}
+.stamp .s{font-size:16px;color:var(--creme);margin-top:6px}
+.selo{width:124px;height:124px;border-radius:50%;background:var(--verde);display:flex;align-items:center;justify-content:center;text-align:center;color:var(--creme);font-size:22px;line-height:1;box-shadow:0 8px 22px rgba(0,0,0,.35)}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;justify-items:center;margin-top:10px}
+.ph{width:324px}.ph .cap2{font-size:18px;text-align:center;margin-top:8px}
+.scr{width:324px;height:576px;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 8px 30px rgba(0,0,0,.25);background:#000}
+.c{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:scale(.3);transform-origin:0 0;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,12,.6),rgba(15,22,12,.1) 45%,rgba(15,22,12,.65))}
+.L{position:absolute;left:0;width:1080px;text-align:center;top:1380px}
+.L .cap{font-size:104px}
+.fig{position:absolute;left:10px;top:904px;width:210px;height:373px;border-radius:31px;transform:rotate(-4deg);background:#2b3326;box-shadow:4px 16px 28px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center}
+.fig span{font-size:210px;color:rgba(243,238,226,.85)}
+.cine{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.85) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 62%,rgba(0,0,0,.8) 100%),radial-gradient(ellipse at 50% 40%,transparent 40%,rgba(0,0,0,.55) 100%)}
+.it{position:absolute;left:0;width:1080px;text-align:center;color:var(--creme);text-shadow:0 6px 30px rgba(0,0,0,.6)}
+.grid9{position:absolute;inset:0;pointer-events:none;display:none;background:
+ linear-gradient(90deg,transparent 359px,rgba(255,255,255,.35) 359px 362px,transparent 362px 719px,rgba(255,255,255,.35) 719px 722px,transparent 722px),
+ linear-gradient(180deg,transparent 639px,rgba(255,255,255,.35) 639px 642px,transparent 642px 1279px,rgba(255,255,255,.35) 1279px 1282px,transparent 1282px)}
+.toggle{font-size:18px}
+.note{background:var(--creme);border-left:6px solid var(--laranja);padding:14px 18px;border-radius:8px;font-size:19px;margin-top:16px;line-height:1.4}
+</style></head><body><div class="wrap">
+
+<h1 class="fr">Parque das Perdizes</h1>
+<div class="sub">Folha de estilo v2 · serifa vintage, sem contorno · o que vai sair no render final</div>
+
+<h2 class="bc">1 · Fontes</h2>
+<div class="grid g3">
+ <div class="box"><div class="lbl bc">Títulos · números · CTA</div>
+  <div class="big fr"><span style="color:var(--musgo)">Aa</span><span style="color:var(--verde)">Rg</span><span style="color:var(--laranja)">32</span></div>
+  <div class="fr" style="font-size:34px">Barra Funda, 1 e 2 dorms</div>
+  <div class="spec">Fraunces Black, "macia" (a irmã gratuita da Briston: mesma serifa gorda e curva vintage)</div></div>
+ <div class="box"><div class="lbl bc">Realce · frase de apoio</div>
+  <div class="big fri"><span style="color:var(--musgo)">Aa</span><span style="color:var(--verde)">Pq</span><span style="color:var(--laranja)">&amp;</span></div>
+  <div class="fri" style="font-size:34px">que eu faço a sua simulação</div>
+  <div class="spec">Fraunces Itálico: a palavra-chave muda de corpo, não de caixa</div></div>
+ <div class="box"><div class="lbl bc">Rótulos pequenos</div>
+  <div class="big bc" style="letter-spacing:.12em;font-size:80px"><span style="color:var(--musgo)">AB</span><span style="color:var(--verde)">M</span><span style="color:var(--laranja)">7</span></div>
+  <div class="bc" style="font-size:24px">Metrô · Trem · Rodoviária</div>
+  <div class="spec">Barlow Condensed espaçada, só em rótulo curto (estilo crédito de filme)</div></div>
+</div>
+
+<h2 class="bc">2 · Cores</h2>
+<div class="grid g3">
+ <div class="sw" style="background:var(--musgo)"><b class="fr">#2C3F22</b>Musgo · carimbo, Figurinha, fundo de card</div>
+ <div class="sw" style="background:var(--verde)"><b class="fr">#446434</b>Verde-parque · etiquetas, selo, mapa</div>
+ <div class="sw" style="background:var(--laranja)"><b class="fr">#E0703A</b>Terracota · CTA, números, realce</div>
+</div>
+<div class="spec">Texto em creme #F3EEE2 em vez de branco puro: casa com a serifa vintage. O navy da Cury sai da tela e fica só no logo do final.</div>
+
+<h2 class="bc">3 · Legenda e realce (sem contorno)</h2>
+<div class="capdemo"><div class="cap">perto do <em>metrô</em></div></div>
+<div class="spec">Fraunces em caixa baixa, creme, só com sombra suave (sem contorno). A palavra-chave vira itálico terracota-claro. Máx. 14 caracteres, y≈1420.</div>
+
+<h2 class="bc">4 · Peças (só preenchimento, nenhuma borda)</h2>
+<div class="comps">
+ <div class="strap bc">no condomínio</div>
+ <div class="tag fr">piscina</div>
+ <div class="tag tagv fr">beach tennis</div>
+ <div class="stamp"><div class="t fr">Cury</div><div class="s bc">lançamento</div></div>
+ <div class="stamp" style="background:var(--laranja)"><div class="t fr" style="color:var(--creme)">Vendas abertas</div></div>
+ <div class="selo fr">Parque<br>das<br>Perdizes</div>
+</div>
+<div class="spec">Carimbo = bloco cheio inclinado −4° com sombra, sem moldura. Faixa de assunto virou rótulo espaçado sem fundo.</div>
+
+<h2 class="bc">5 · As telas (9:16)</h2>
+<label class="toggle"><input type="checkbox" id="g9"> mostrar grade de 9</label>
+<div class="phones">
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(g07.jpg)"></div><div class="dim"></div>
+   <div class="bc" style="position:absolute;left:0;top:250px;width:1080px;text-align:center;font-size:40px;color:var(--creme)">3 a 6 salários</div>
+   <div class="fr" style="position:absolute;left:0;top:310px;width:1080px;text-align:center;font-size:170px;line-height:.95;color:var(--creme);text-shadow:0 8px 30px rgba(0,0,0,.5)">Barra<br>Funda</div>
+   <div class="L"><div class="cap">sair do <em>aluguel?</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">GANCHO · foto cheia, sem Figurinha</div></div>
+
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(g09.jpg);filter:saturate(.85) contrast(1.08)"></div><div class="cine"></div>
+   <div class="bc it" style="top:200px;font-size:34px;opacity:.8">no condomínio</div>
+   <div class="fr it" style="top:290px;font-size:64px;opacity:.38">beach tennis</div>
+   <div class="fr it" style="top:370px;font-size:140px">a piscina</div>
+   <div class="fri it" style="top:530px;font-size:56px;opacity:.38">sauna · academia</div>
+   <div class="fig"><span class="fr">?</span></div>
+   <div class="L"><div class="cap">a <em>piscina</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">CONDOMÍNIO · lista estilo créditos de cinema: 1 item em foco, o resto esmaece, foto troca a cada item</div></div>
+
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(g05.jpg)"></div><div class="dim" style="background:rgba(15,22,12,.55)"></div>
+   <div class="fr" style="position:absolute;left:0;top:230px;width:1080px;text-align:center;font-size:100px;color:var(--creme)">Comenta</div>
+   <div class="fr" style="position:absolute;left:150px;top:360px;width:780px;height:170px;background:var(--laranja);color:var(--creme);font-size:120px;border-radius:30px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);box-shadow:0 12px 30px rgba(0,0,0,.35)">Perdizes</div>
+   <div class="fri" style="position:absolute;left:60px;top:560px;width:960px;text-align:center;font-size:54px;color:var(--creme)">que eu faço a sua simulação</div>
+   <div class="fig" style="background:var(--creme)"><span class="fr" style="font-size:50px;color:var(--musgo)">Perdizes</span></div>
+   <div class="selo fr" style="position:absolute;left:830px;top:1680px;width:190px;height:190px;font-size:34px">Parque<br>das<br>Perdizes</div>
+   <div class="L"><div class="cap">comenta <em>perdizes</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">CTA · "?" vira "Perdizes" + selo no fim</div></div>
+</div>
+
+<div class="note"><b>Muda só neste empreendimento</b> (kit do Parque das Perdizes). O padrão Oswald + Barlow do quadro continua valendo nos outros, até você dizer que a serifa vira padrão.<br>
+Briston é paga (FenoType): uso a Fraunces, gratuita (Google), que tem a mesma família visual. Se quiser a Briston de verdade, precisa comprar a licença.</div>
+</div>
+<script>document.getElementById('g9').addEventListener('change',e=>document.querySelectorAll('.grid9').forEach(g=>g.style.display=e.target.checked?'block':'none'));</script>
+</body></html>

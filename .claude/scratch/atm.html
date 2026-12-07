@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><title>ATM FX</title></head>
+<body>
+<template id="atm-template">
+<style>
+@font-face{font-family:Montserrat;src:url("assets/fonts/Montserrat.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:Anton;src:url("assets/fonts/Anton.ttf") format("truetype");font-display:block}
+#atm-root{position:absolute;inset:0;overflow:hidden;font-family:Montserrat;color:#fff;pointer-events:none}
+.a-g{position:absolute;left:0;top:0;width:1080px;height:1200px;opacity:0}
+.a-big{position:absolute;left:0;width:1080px;text-align:center;font-family:Anton;text-transform:uppercase;letter-spacing:2px;line-height:1;text-shadow:0 6px 24px rgba(0,0,0,.55)}
+.a-cy{color:#3ec3f0}.a-am{color:#ffc23a}
+.a-pill{position:absolute;background:#ffc23a;color:#0d1724;font-weight:900;border-radius:999px;padding:14px 34px;font-size:42px;white-space:nowrap}
+.a-card{position:absolute;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:34px}
+.a-lbl{position:absolute;font-weight:800;font-size:36px;color:#cfe0f2;white-space:nowrap;text-align:center}
+.a-num{position:absolute;font-family:Anton;font-size:130px;color:#fff;white-space:nowrap;text-align:center}
+.a-tile{position:absolute;width:440px;height:300px;background:rgba(13,23,36,.92);border:4px solid #3ec3f0;border-radius:36px}
+.a-tile .ic{position:absolute;left:0;top:34px;width:440px;text-align:center;font-size:120px;line-height:1}
+.a-tile .tx{position:absolute;left:0;top:200px;width:440px;text-align:center;font-family:Anton;font-size:56px;text-transform:uppercase}
+.a-pin{position:absolute;width:300px;margin-left:-150px;text-align:center}
+.a-pin .dot{margin:0 auto;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:#ffc23a;border:6px solid #fff}
+.a-pin .t{margin-top:14px;font-family:Anton;font-size:60px}
+.a-pin .s{font-weight:800;font-size:32px;color:#cfe0f2}
+.a-coin{position:absolute;width:90px;height:90px;border-radius:50%;background:#ffc23a;border:7px solid #b8860b;color:#7a5200;font-family:Anton;font-size:52px;text-align:center;line-height:78px}
+</style>
+<div id="atm-root" data-composition-id="atm" data-width="1080" data-height="1920" data-duration="60">
+ <div style="position:absolute;left:0;top:0;width:1080px;height:760px;background:linear-gradient(#0d1724 0%,rgba(13,23,36,.78) 55%,rgba(13,23,36,0) 100%)"></div>
+ <div style="position:absolute;left:0;top:1560px;width:1080px;height:360px;background:linear-gradient(rgba(13,23,36,0),rgba(13,23,36,.75))"></div>
+ <div style="position:absolute;left:40px;top:40px;font-weight:900;font-size:28px;letter-spacing:3px;color:#cfe0f2">ATMOSFERA · JAGUARÉ II</div>
+ <div style="position:absolute;right:40px;top:36px;background:#ffffff;color:#0d1724;font-weight:900;font-size:24px;border-radius:999px;padding:8px 20px">FEITO COM IA</div>
+ <div style="position:absolute;right:36px;top:1856px;font-weight:700;font-size:24px;color:#e6eef7;text-align:right">Decorado: móveis não inclusos · imagens ilustrativas</div>
+
+ <!-- g1 gancho -->
+ <div class="a-g" id="g1">
+  <div class="a-big" id="g1a" style="top:150px;font-size:150px">APÊ A <span class="a-cy">5 MIN</span></div>
+  <div class="a-big" id="g1b" style="top:310px;font-size:150px">DA USP</div>
+  <div class="a-pill" id="g1c" style="left:270px;top:500px">renda até 6 salários mín.</div>
+ </div>
+ <!-- g2 aluguel -->
+ <div class="a-g" id="g2">
+  <div class="a-big" id="g2a" style="top:130px;font-size:120px">TODO MÊS O <span class="a-am">ALUGUEL</span></div>
+  <div class="a-big" id="g2b" style="top:270px;font-size:120px">VAI EMBORA</div>
+  <div id="g2c" style="position:absolute;left:0;top:0;width:1080px;height:1200px"></div>
+ </div>
+ <!-- g3 varanda + planta -->
+ <div class="a-g" id="g3">
+  <div class="a-big" id="g3a" style="top:140px;font-size:120px">VARANDA COM</div>
+  <div class="a-big a-cy" id="g3b" style="top:270px;font-size:120px">VISTA PRO VERDE</div>
+  <div id="g3c" style="position:absolute;left:190px;top:120px;width:700px;height:440px">
+   <div class="a-card" style="left:0;top:0;width:700px;height:440px"></div>
+   <div class="a-lbl" style="left:0;top:50px;width:700px">2 dormitórios com terraço</div>
+   <div class="a-num" id="g3n" style="left:0;top:130px;width:700px">0 m²</div>
+   <div class="a-lbl" style="left:0;top:330px;width:700px;font-size:30px;color:#ffc23a">planta de até 39,31 m²</div>
+  </div>
+ </div>
+ <!-- g4 quartos -->
+ <div class="a-g" id="g4">
+  <div class="a-big" id="g4a" style="top:140px;font-size:120px">QUARTO DAS <span class="a-cy">CRIANÇAS</span></div>
+  <div class="a-pill" id="g4b" style="left:390px;top:300px">com beliche</div>
+  <div class="a-big" id="g4c" style="top:140px;font-size:120px">E O <span class="a-cy">CASAL</span></div>
+  <div class="a-pill" id="g4d" style="left:300px;top:300px">espaço de verdade</div>
+  <div id="g4e" style="position:absolute;left:140px;top:110px;width:800px;height:420px;transform:rotate(-5deg)">
+   <div style="position:absolute;inset:0;border:12px solid #ffc23a;border-radius:30px;background:rgba(13,23,36,.9)"></div>
+   <div class="a-big a-am" style="left:0;top:60px;width:800px;font-size:110px">COMPROU,</div>
+   <div class="a-big a-am" style="left:0;top:180px;width:800px;font-size:110px">GANHOU!</div>
+   <div class="a-lbl" style="left:0;top:320px;width:800px;font-size:40px;color:#fff">piso laminado no quarto</div>
+  </div>
+ </div>
+ <!-- g5 lazer -->
+ <div class="a-g" id="g5">
+  <div class="a-big" id="g5a" style="top:130px;font-size:120px">E O <span class="a-cy">CONDOMÍNIO?</span></div>
+  <div class="a-tile" id="t1" style="left:80px;top:300px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="none" stroke="#3ec3f0" stroke-width="10" stroke-linecap="round"><path d="M10 70 q15 -15 30 0 t30 0 t30 0 t30 0"/><path d="M10 100 q15 -15 30 0 t30 0 t30 0 t30 0"/></g><circle cx="95" cy="30" r="14" fill="#ffc23a"/></svg></div><div class="tx">Piscinas</div></div>
+  <div class="a-tile" id="t2" style="left:560px;top:300px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><rect x="20" y="30" width="22" height="60" rx="6"/><rect x="98" y="30" width="22" height="60" rx="6"/><rect x="4" y="42" width="16" height="36" rx="5"/><rect x="120" y="42" width="16" height="36" rx="5"/></g><rect x="42" y="54" width="56" height="12" fill="#ffc23a"/></svg></div><div class="tx">Academia</div></div>
+  <div class="a-tile" id="t3" style="left:80px;top:640px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><ellipse cx="70" cy="82" rx="30" ry="24"/><circle cx="32" cy="48" r="13"/><circle cx="56" cy="26" r="13"/><circle cx="84" cy="26" r="13"/><circle cx="108" cy="48" r="13"/></g></svg></div><div class="tx">Pet place</div></div>
+  <div class="a-tile" id="t4" style="left:560px;top:640px"><div class="ic"><svg width="140" height="120" viewBox="0 0 140 120" style="display:block;margin:0 auto"><g fill="#3ec3f0"><rect x="10" y="60" width="50" height="50" rx="8"/><rect x="80" y="60" width="50" height="50" rx="8" fill="#ffc23a"/><rect x="45" y="8" width="50" height="50" rx="8"/></g></svg></div><div class="tx">Brinquedoteca</div></div>
+  <div class="a-pill" id="g5b" style="left:330px;top:990px;font-size:50px">LAZER COMPLETO</div>
+ </div>
+ <!-- g6 mapa + cury -->
+ <div class="a-g" id="g6">
+  <svg width="1080" height="1200" style="position:absolute;left:0;top:0">
+   <circle id="m0" cx="540" cy="620" r="240" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".6"/>
+   <circle cx="540" cy="620" r="430" fill="none" stroke="#3ec3f0" stroke-width="3" stroke-dasharray="10 14" opacity=".35"/>
+   <line id="l1" x1="540" y1="620" x2="230" y2="380" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/>
+   <line id="l2" x1="540" y1="620" x2="850" y2="420" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/>
+   <line id="l3" x1="540" y1="620" x2="780" y2="900" stroke="#ffc23a" stroke-width="8" stroke-dasharray="400" stroke-dashoffset="400"/>
+  </svg>
+  <div id="mc" style="position:absolute;left:390px;top:580px;width:300px;height:80px;border-radius:999px;background:#3ec3f0;color:#0d1724;font-weight:900;font-size:34px;text-align:center;line-height:80px">ATMOSFERA</div>
+  <div class="a-pin" id="p1" style="left:230px;top:250px"><div class="dot"></div><div class="t"><span id="p1n">0</span> MIN</div><div class="s">UNIP</div></div>
+  <div class="a-pin" id="p2" style="left:850px;top:290px"><div class="dot"></div><div class="t"><span id="p2n">0</span> MIN</div><div class="s">USP</div></div>
+  <div class="a-pin" id="p3" style="left:780px;top:770px"><div class="dot"></div><div class="t"><span id="p3n">0</span> MIN</div><div class="s">Parque Villa-Lobos</div></div>
+  <div id="cury" style="position:absolute;left:90px;top:240px;width:900px;height:560px">
+   <div class="a-card" style="left:0;top:0;width:900px;height:560px;border-color:#ffc23a"></div>
+   <div class="a-big" style="left:0;top:50px;width:900px;font-size:130px">É <span class="a-am">CURY</span></div>
+   <div class="a-lbl" style="left:0;top:220px;width:900px;font-size:44px;color:#fff"><span id="c1">0</span>× Prêmio Ademi</div>
+   <div class="a-lbl" style="left:0;top:300px;width:900px;font-size:44px;color:#fff"><span id="c2">0</span>× Top Imobiliário</div>
+   <div class="a-lbl" style="left:0;top:380px;width:900px;font-size:44px;color:#fff"><span id="c3">0</span>× Master Imobiliário</div>
+   <div class="a-lbl" style="left:0;top:470px;width:900px;font-size:28px;color:#ffc23a">fonte: book do empreendimento</div>
+  </div>
+ </div>
+ <!-- g7 quem pode -->
+ <div class="a-g" id="g7">
+  <div class="a-big" id="g7a" style="top:130px;font-size:110px">RENDA FAMILIAR</div>
+  <div class="a-big a-cy" id="g7b" style="top:250px;font-size:110px">ATÉ 6 SALÁRIOS</div>
+  <div id="g7c" style="position:absolute;left:190px;top:130px;width:700px;height:400px">
+   <div class="a-card" style="left:0;top:0;width:700px;height:400px;border-color:#ffc23a"></div>
+   <div class="a-lbl" style="left:0;top:50px;width:700px">valores de até</div>
+   <div class="a-num" id="g7n" style="left:0;top:120px;width:700px">R$ 0</div>
+   <div class="a-lbl" style="left:0;top:300px;width:700px;font-size:28px">HIS-2 · teto legal corrigido pelo INCC</div>
+  </div>
+  <div class="a-pill" id="g7d" style="left:250px;top:570px;font-size:46px">VENDAS ABERTAS · NOV/26</div>
+ </div>
+ <!-- g8 cta -->
+ <div class="a-g" id="g8">
+  <div class="a-big" id="g8a" style="top:140px;font-size:120px">COMENTA</div>
+  <div id="g8b" style="position:absolute;left:110px;top:290px;width:860px;height:190px;border-radius:50px;background:#3ec3f0;color:#0d1724;font-family:Anton;font-size:140px;text-align:center;line-height:190px">ATMOSFERA</div>
+  <div id="g8t" style="position:absolute;left:180px;top:470px;width:0;height:0;border-left:50px solid transparent;border-right:20px solid transparent;border-top:60px solid #3ec3f0"></div>
+  <div class="a-lbl" id="g8c" style="left:0;top:580px;width:1080px;font-size:42px;color:#fff">que eu te mando a simulação no direct</div>
+  <div class="a-lbl" style="left:0;top:650px;width:1080px;font-size:26px">CRECI: (a confirmar)</div>
+ </div>
+
+ <!-- AVATAR 2D -->
+ <div id="av" style="position:absolute;left:0;top:1380px;width:460px;height:540px">
+  <svg id="avs" width="460" height="540" viewBox="0 0 460 540" style="position:absolute;left:0;top:0;overflow:visible">
+   <g id="body">
+    <path d="M40 540 C50 440 120 410 230 405 C340 410 410 440 420 540 Z" fill="#c4a57c"/>
+    <path d="M170 410 L230 480 L290 410 Z" fill="#f4f1ea"/>
+    <path d="M150 415 L230 520 L200 540 L120 540 Z" fill="#b08f66"/>
+    <path d="M310 415 L230 520 L260 540 L340 540 Z" fill="#b08f66"/>
+    <rect x="200" y="350" width="60" height="70" rx="20" fill="#d99f78"/>
+   </g>
+   <g id="arm" transform="translate(370 450)">
+    <g id="armr"><rect x="-22" y="-10" width="44" height="170" rx="22" fill="#c4a57c"/><circle cx="0" cy="170" r="26" fill="#e8b48f"/><rect x="-6" y="180" width="12" height="40" rx="6" fill="#e8b48f"/></g>
+   </g>
+   <g id="head">
+    <ellipse cx="128" cy="245" rx="20" ry="30" fill="#d99f78"/><ellipse cx="332" cy="245" rx="20" ry="30" fill="#d99f78"/>
+    <ellipse cx="230" cy="240" rx="105" ry="128" fill="#e8b48f"/>
+    <path d="M128 280 C135 360 175 385 230 388 C285 385 325 360 332 280 C320 320 300 335 230 338 C160 335 140 320 128 280 Z" fill="#3a2a22"/>
+    <path d="M190 312 C205 300 255 300 270 312 C255 318 205 318 190 312 Z" fill="#3a2a22"/>
+    <g fill="#2a1d17"><circle cx="150" cy="150" r="44"/><circle cx="200" cy="118" r="50"/><circle cx="262" cy="116" r="50"/><circle cx="314" cy="150" r="44"/><circle cx="125" cy="200" r="30"/><circle cx="337" cy="200" r="30"/><circle cx="230" cy="105" r="40"/></g>
+    <rect id="brL" x="165" y="196" width="50" height="12" rx="6" fill="#2a1d17"/>
+    <rect id="brR" x="245" y="196" width="50" height="12" rx="6" fill="#2a1d17"/>
+    <ellipse cx="190" cy="235" rx="22" ry="15" fill="#fff"/><ellipse cx="270" cy="235" rx="22" ry="15" fill="#fff"/>
+    <g id="pup"><circle cx="190" cy="235" r="10" fill="#2a1d17"/><circle cx="270" cy="235" r="10" fill="#2a1d17"/></g>
+    <rect id="lidL" x="166" y="218" width="48" height="34" fill="#e8b48f" transform="scale(1 0)" style="transform-box:fill-box;transform-origin:50% 0"/>
+    <rect id="lidR" x="246" y="218" width="48" height="34" fill="#e8b48f" transform="scale(1 0)" style="transform-box:fill-box;transform-origin:50% 0"/>
+    <path d="M222 245 C218 270 214 280 230 284 C238 284 242 280 240 276" fill="none" stroke="#c98a63" stroke-width="5" stroke-linecap="round"/>
+    <ellipse id="mouth" cx="230" cy="320" rx="26" ry="4" fill="#5b1f1f"/>
+    <path id="smile" d="M200 314 C215 336 245 336 260 314" fill="none" stroke="#5b1f1f" stroke-width="7" stroke-linecap="round" opacity="0"/>
+   </g>
+  </svg>
+ </div>
+</div>
+<script>
+(function () {
+  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: 0.2 }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+  const out = (el, t) => tl.to(el, { opacity: 0, duration: 0.2 }, t);
+  const pop = (el, t) => tl.fromTo(el, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(2.4)" }, t);
+  const count = (el, to, a, d, fmt) => { const o = { v: 0 }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: () => { el.textContent = fmt(o.v); } }, a); };
+  let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+
+  show("#g1", 0, 6.5);
+  tl.from("#g1a", { scale: 2.2, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+  tl.from("#g1b", { y: 120, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 1.4);
+  pop("#g1c", 2.9);
+
+  show("#g2", 6.5, 13.7);
+  tl.from("#g2a", { x: -900, duration: 0.4, ease: "power3.out" }, 7.4);
+  tl.from("#g2b", { x: 900, duration: 0.4, ease: "power3.out" }, 10.9);
+  const cz = $("g2c");
+  for (let i = 0; i < 14; i++) { const c = document.createElement("div"); c.className = "a-coin"; c.textContent = "$"; c.style.left = (120 + rnd() * 800) + "px"; c.style.top = "430px"; c.style.opacity = "0"; cz.appendChild(c);
+    tl.fromTo(c, { y: -80, opacity: 1, rotation: 0 }, { y: 700 + rnd() * 200, rotation: rnd() * 540 - 270, opacity: 0, duration: 1.3, ease: "power2.in", immediateRender: false }, 10.6 + i * 0.12); }
+
+  show("#g3", 13.7, 20.8);
+  tl.from("#g3a", { y: -100, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 15.1);
+  tl.from("#g3b", { scale: 0.3, opacity: 0, duration: 0.4, ease: "back.out(2.4)" }, 15.8);
+  out(["#g3a", "#g3b"], 17.4);
+  pop("#g3c", 17.55);
+  count($("g3n"), 39.31, 18.0, 1.4, (v) => v.toFixed(2).replace(".", ",") + " m²");
+
+  show("#g4", 20.8, 29.5);
+  tl.from("#g4a", { x: -900, duration: 0.4, ease: "power3.out" }, 20.95); pop("#g4b", 22.5);
+  out(["#g4a", "#g4b"], 23.7);
+  tl.fromTo("#g4c", { opacity: 0, x: 900 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out" }, 23.85); tl.fromTo("#g4d", { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2.4)" }, 24.85);
+  out(["#g4c", "#g4d"], 26.7);
+  tl.fromTo("#g4e", { scale: 3, opacity: 0, rotation: 12 }, { scale: 1, opacity: 1, rotation: -5, duration: 0.3, ease: "power4.in" }, 26.85);
+
+  show("#g5", 29.5, 37.2);
+  tl.from("#g5a", { y: -120, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 29.6);
+  [["#t1", 31.2], ["#t2", 32.8], ["#t3", 33.65], ["#t4", 34.6]].forEach(([t, a]) => pop(t, a));
+  pop("#g5b", 35.55);
+
+  show("#g6", 37.2, 45.5);
+  pop("#mc", 37.25);
+  [["1", 3, 37.3], ["2", 5, 38.7], ["3", 9, 39.65]].forEach(([n, v, a]) => {
+    tl.to("#l" + n, { attr: { "stroke-dashoffset": 0 }, duration: 0.4, ease: "power2.out" }, a);
+    tl.from("#p" + n, { y: -200, opacity: 0, duration: 0.45, ease: "bounce.out" }, a + 0.2);
+    count($("p" + n + "n"), v, a + 0.3, 0.6, (x) => Math.round(x)); });
+  out(["#m0", "#mc", "#p1", "#p2", "#p3", "#l1", "#l2", "#l3"], 41.4);
+  tl.set("#cury", { opacity: 0 }, 0); tl.fromTo("#cury", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)" }, 41.6);
+  count($("c1"), 15, 42.2, 0.8, Math.round); count($("c2"), 30, 42.6, 0.8, Math.round); count($("c3"), 14, 43.0, 0.8, Math.round);
+
+  show("#g7", 45.5, 55.0);
+  tl.from("#g7a", { x: -900, duration: 0.4, ease: "power3.out" }, 46.5);
+  tl.from("#g7b", { x: 900, duration: 0.4, ease: "power3.out" }, 47.6);
+  out(["#g7a", "#g7b"], 48.9);
+  pop("#g7c", 49.1);
+  count($("g7n"), 383, 49.8, 1.4, (v) => "R$ " + Math.round(v) + " MIL");
+  tl.fromTo("#g7d", { opacity: 0, y: 80 }, { opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }, 52.4);
+
+  show("#g8", 55.0, 60.2);
+  tl.from("#g8a", { y: -100, opacity: 0, duration: 0.35, ease: "back.out(2)" }, 55.1);
+  tl.from(["#g8b", "#g8t"], { scale: 0, opacity: 0, duration: 0.45, ease: "back.out(2.6)" }, 55.55);
+  tl.to("#g8b", { scale: 1.06, duration: 0.35, yoyo: true, repeat: 5, ease: "sine.inOut" }, 56.2);
+  tl.from("#g8c", { opacity: 0, y: 30, duration: 0.3 }, 56.3);
+
+  // ---- avatar ----
+  const AMP = "__AMP__";
+  tl.from("#av", { y: 600, duration: 0.5, ease: "back.out(1.6)" }, 0.0);
+  const mouth = $("mouth"), head = $("head"), body = $("body");
+  const st = { t: 0 };
+  tl.to(st, { t: 60, duration: 60, ease: "none", onUpdate: () => {
+    const i = Math.min(AMP.length - 1, Math.floor(st.t * 30)), a = +AMP[i] || 0;
+    mouth.setAttribute("ry", 3 + a * 2.4);
+    head.setAttribute("transform", `rotate(${Math.sin(st.t * 2.1) * 2 + a * 0.35} 230 380)`);
+    body.setAttribute("transform", `translate(0 ${Math.sin(st.t * 1.7) * 3})`);
+  } }, 0);
+  // gaze up-right toward the house
+  tl.set("#pup", { x: 6, y: -4 }, 0);
+  [2.4, 5.9, 9.3, 12.9, 16.7, 19.9, 23.3, 27.6, 31.0, 34.2, 38.4, 42.0, 46.2, 50.6, 54.4, 58.2].forEach((t) => {
+    tl.to(["#lidL", "#lidR"], { scaleY: 1, duration: 0.06 }, t); tl.to(["#lidL", "#lidR"], { scaleY: 0, duration: 0.08 }, t + 0.1); });
+  const ar = $("armr"); ar.setAttribute("transform", "rotate(0)");
+  const point = (a, z) => { tl.to("#armr", { rotation: -150, transformOrigin: "50% 0%", svgOrigin: "0 0", duration: 0.3, ease: "back.out(2)" }, a); tl.to("#armr", { rotation: 0, svgOrigin: "0 0", duration: 0.35, ease: "power2.inOut" }, z); };
+  point(5.0, 6.4); point(13.75, 16.9); point(20.9, 22.9); point(37.25, 40.9); point(55.1, 57.5);
+  const wow = (a, z) => { tl.to(["#brL", "#brR"], { y: -16, duration: 0.15 }, a); tl.to(["#brL", "#brR"], { y: 0, duration: 0.2 }, z); tl.fromTo("#av", { scale: 1 }, { scale: 1.08, transformOrigin: "50% 100%", duration: 0.15, yoyo: true, repeat: 1 }, a); };
+  wow(0.85, 1.9); wow(15.2, 16.4); wow(26.9, 28.4); wow(35.5, 36.6); wow(49.95, 51.3);
+  tl.to("#brL", { rotation: 10, svgOrigin: "190 202", duration: 0.2 }, 6.6); tl.to("#brR", { rotation: -10, svgOrigin: "270 202", duration: 0.2 }, 6.6);
+  tl.to(["#brL", "#brR"], { rotation: 0, duration: 0.2 }, 13.4);
+  tl.to("#smile", { opacity: 1, duration: 0.2 }, 58.0); tl.to("#mouth", { opacity: 0, duration: 0.1 }, 58.0);
+  tl.to("#smile", { opacity: 1, duration: 0.2 }, 0.01); tl.to("#smile", { opacity: 0, duration: 0.1 }, 0.3);
+
+  window.__timelines["atm"] = tl;
+})();
+</script>
+</template>
+</body></html>

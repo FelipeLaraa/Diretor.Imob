@@ -3,4 +3,7 @@ node_modules/
 .venv/
 __pycache__/
 *.Zone.Identifier
-.claude/scratch/
+*.mov
+*.MOV
+*.wav
+*.mp3

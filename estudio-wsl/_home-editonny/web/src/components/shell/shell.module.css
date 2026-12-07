@@ -1,0 +1,45 @@
+/* Site shell: skip link, header slots, mobile menu, and footer. Tokens only. */
+.skip {
+  position: fixed; top: var(--space-2-5); left: var(--space-4); z-index: 300; transform: translateY(calc(-100% - var(--space-6)));
+  padding: var(--space-2-5) var(--space-4); font-weight: var(--weight-bold); color: var(--text-on-accent); background: var(--accent); border-radius: var(--radius-pill); text-decoration: none;
+}
+.skip:focus-visible { transform: none; outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+.main { display: block; min-height: 60vh; padding-top: var(--space-20); outline: none; }
+
+.headerCta { white-space: nowrap; }
+.mobileOnly { display: none; }
+@media (max-width: 1100px) {
+  .mobileOnly { display: block; }
+}
+@media (max-width: 560px) {
+  .headerCta { display: none; }
+}
+
+.menuList { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+.menuLink {
+  display: block; padding: var(--space-3) var(--space-4); font-weight: var(--weight-bold); font-size: var(--size-lg); color: var(--text-1); text-decoration: none; border-radius: var(--radius-lg);
+}
+.menuLink:hover, .menuLink[aria-current="page"] { background: var(--surface-overlay); }
+.menuLink[aria-current="page"] { color: var(--text-accent); }
+.menuLink:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+.menuGroup { margin: var(--space-5) 0 var(--space-2); padding: 0 var(--space-4); font-family: var(--font-mono); font-weight: var(--weight-bold); font-size: var(--size-eyebrow); letter-spacing: var(--tracking-eyebrow); text-transform: uppercase; color: var(--text-3); }
+.menuPage { display: block; padding: var(--space-2-5) var(--space-4); font-weight: var(--weight-semibold); font-size: var(--size-md); color: var(--text-2); text-decoration: none; border-radius: var(--radius-md); }
+.menuPage:hover, .menuPage[aria-current="page"] { color: var(--text-1); background: var(--surface-overlay); }
+.menuPage:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+
+/* Footer: brand and creator, links, and the legal note. The bottom padding clears the home page's phone action bar. */
+.footer { margin-top: var(--space-5); padding: var(--space-12) clamp(var(--space-4), 4vw, var(--space-14)) calc(var(--space-28) + env(safe-area-inset-bottom)); border-top: 1px solid var(--line-1); }
+.footerInner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-6) var(--space-12); max-width: var(--container-content); margin: 0 auto; }
+.footerBrand { display: flex; flex-direction: column; gap: var(--space-2-5); }
+.footerBrand p { margin: 0; font-size: var(--size-ui); color: var(--text-2); }
+.footerCreator { display: flex; align-items: center; gap: var(--space-2-5); min-height: 40px; margin-top: var(--space-1-5); font-size: var(--size-small); color: var(--text-1); text-decoration: none; border-radius: var(--radius-sm); }
+.footerCreator:hover strong { color: var(--text-accent); }
+.footerCreator:focus-visible, .footerNav a:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
+.footerPhoto { flex: none; width: 32px; height: 32px; border-radius: 50%; object-fit: cover; }
+.footerOpen { color: var(--accent-2-text); }
+.footerNav { display: flex; flex-wrap: wrap; gap: 0 var(--space-5); }
+.footerNav a { display: inline-flex; align-items: center; gap: var(--space-1-5); min-height: 40px; font-weight: var(--weight-semibold); font-size: var(--size-ui); color: var(--text-1); text-decoration: none; border-radius: var(--radius-2xs); overflow-wrap: anywhere; }
+.footerNav a:hover { color: var(--text-accent); }
+.footerNote { width: 100%; margin: 0; font-size: var(--size-caption); line-height: 1.5; color: var(--text-3); }

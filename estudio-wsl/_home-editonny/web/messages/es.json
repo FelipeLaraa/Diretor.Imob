@@ -1,0 +1,564 @@
+{
+  "Metadata": {
+    "siteName": "editonny",
+    "tagline": "Tú tienes la historia. Nosotros le damos ritmo.",
+    "ogAlt": "editonny: Tú pides. El video gana ritmo. Skill de edición de video gratis y open source para Claude Code y Codex.",
+    "home": {
+      "title": "editonny — edición de video con IA en Claude Code y Codex",
+      "description": "Skill de edición de video gratis y open source para Claude Code y Codex. Corta pausas, subtitula, trata el audio, reencuadra y crea motion solo pidiéndolo."
+    },
+    "create": {
+      "title": "Crear pedido — editonny",
+      "description": "Completa un brief corto y lleva un pedido de edición listo a Claude Code o Codex. Ningún archivo sale de tu computadora."
+    },
+    "catalog": {
+      "title": "Catálogo de escenas de motion — editonny",
+      "description": "Explora 145 escenas de motion que explican, destacan y marcan el ritmo, y agrega una a tu pedido de edición."
+    },
+    "examples": {
+      "title": "Ejemplos y pedidos — editonny",
+      "description": "Encuentra un pedido de edición listo para tu objetivo y adáptalo a tu material."
+    },
+    "install": {
+      "title": "Instalación — editonny",
+      "description": "Instala la skill editonny en Codex y Claude Code y revisa tu entorno antes de la primera edición."
+    }
+  },
+  "Nav": {
+    "label": "Principal",
+    "home": "Inicio",
+    "create": "Crear pedido",
+    "catalog": "Catálogo",
+    "examples": "Ejemplos",
+    "install": "Instalar",
+    "demo": "Demostración",
+    "features": "Recursos",
+    "lab": "Laboratorio",
+    "library": "Biblioteca",
+    "guide": "Guía",
+    "openSource": "Open source",
+    "pages": "Páginas",
+    "getSkill": "Acceder a la skill"
+  },
+  "Header": {
+    "homeLabel": "página de inicio",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menuTitle": "Menú"
+  },
+  "Footer": {
+    "tagline": "Tú tienes la historia. Nosotros le damos ritmo.",
+    "label": "Pie de página",
+    "madeBy": "Hecho por",
+    "requests": "Pedidos",
+    "scenes": "Escenas de motion",
+    "install": "Guía de instalación",
+    "requirements": "Requisitos y costos",
+    "note": "Las demostraciones de esta página son ilustrativas. Editonny es open source y funciona en tu computadora, con tu agente de IA.",
+    "credits": "Creado por {name}.",
+    "license": "Código abierto bajo la licencia MIT."
+  },
+  "Language": {
+    "label": "Idioma",
+    "search": "Buscar idiomas…",
+    "empty": "No se encontró ningún idioma"
+  },
+  "Theme": {
+    "toDark": "Cambiar al tema oscuro",
+    "toLight": "Cambiar al tema claro"
+  },
+  "Common": {
+    "skip": "Saltar al contenido",
+    "newTab": "(se abre en una pestaña nueva)",
+    "creatorName": "Matheus Gomes"
+  },
+  "NotFound": {
+    "title": "Esta página no está aquí.",
+    "body": "Puede que el enlace sea antiguo o esté mal escrito. Vuelve a empezar desde el inicio.",
+    "home": "Volver al inicio"
+  },
+  "Home": {
+    "hero": {
+      "creatorRole": "Creador de Editonny",
+      "creatorStatus": "100% gratis para siempre · open source",
+      "eyebrow": "Skill de edición de video por conversación",
+      "line1": "Tú pides.",
+      "line2": "El video gana",
+      "words": "ritmo.|cortes.|subtítulos.|motion.",
+      "leadA": "Describe la edición en lenguaje natural — ",
+      "leadHighlight": "cortar pausas, subtitular, mejorar el audio, reencuadrar, crear escenas de motion",
+      "leadB": " — y tu agente de IA lo hace en tu computadora.",
+      "explore": "Explorar recursos",
+      "metaFree": "100% gratis",
+      "metaOpen": "Open source",
+      "metaAgents": "Codex y Claude Code"
+    },
+    "bench": {
+      "title": "MESA / PROYECTO-DEMO",
+      "badge": "Demostración ilustrativa",
+      "request": "TU PEDIDO",
+      "req1": "Corta las pausas",
+      "req2": ", ",
+      "req3": "pon subtítulos",
+      "req4": " y ",
+      "req5": "destaca estos tres pasos con motion",
+      "req6": ".",
+      "check1": "Pausas y errores eliminados",
+      "check2": "Subtítulos sincronizados con el habla",
+      "check3": "Escena “Tres pasos apilados” aplicada",
+      "check4": "Muestra lista para tu revisión",
+      "chapterRaw": "Bruto",
+      "chapterPauses": "01 Pausas",
+      "chapterCaptions": "02 Subtítulos",
+      "chapterMotion": "03 Motion",
+      "chapterResult": "04 Resultado",
+      "chapters": "Etapas de la demostración",
+      "replay": "Repetir",
+      "replayLabel": "Repetir la secuencia",
+      "marked": "3 pausas · 1 error",
+      "badgeRaw": "BRUTO",
+      "badgeEditing": "EDITANDO",
+      "badgeFinal": "FINAL",
+      "caption": "para editar un video necesitas tres pasos",
+      "method": "MÉTODO EN 3 PASOS",
+      "step1": "Graba",
+      "step2": "Corta",
+      "step3": "Publica",
+      "sampleReady": "Muestra para revisar",
+      "trackVideo": "VIDEO",
+      "trackVoice": "VOZ",
+      "trackCaption": "SUBTÍTULO",
+      "trackMotion": "MOTION",
+      "motionChip": "✦ Tres pasos apilados",
+      "note": "Animación de interfaz para explicar el flujo. Su ritmo no indica el tiempo real de procesamiento."
+    },
+    "marquee": "Corte de pausas|Subtítulos|Audio|Reencuadre|Motion|{scenes} escenas|{requests} pedidos",
+    "anatomy": {
+      "eyebrow": "Anatomía de una edición",
+      "titleA": "Cada pedido es ",
+      "highlight": "una capa.",
+      "lead": "Separa la edición y mira qué hace cada parte del pedido. Júntala de nuevo y se convierte en el video.",
+      "plate1Title": "Video bruto",
+      "plate2Title": "Corte",
+      "plate3Title": "Subtítulo",
+      "plate4Title": "Motion",
+      "plate1Text": "El material tal como se grabó: tomas, respiros, pausas y repeticiones.",
+      "plate2Text": "Los marcadores delimitan lo que sale. Los fragmentos se acercan y aparece el ritmo.",
+      "plate3Text": "El texto acompaña el habla palabra por palabra, destacando lo importante.",
+      "plate4Text": "Un fragmento del habla se vuelve escena: lista, comparación, número o diagrama.",
+      "tagRaw": "01 · BRUTO",
+      "tagCut": "02 · CORTE",
+      "tagCaption": "03 · SUBTÍTULO",
+      "captionA": "NECESITAS ",
+      "captionB": "TRES",
+      "captionC": " PASOS",
+      "assemble": "Montar la edición",
+      "separate": "Separar las capas"
+    },
+    "features": {
+      "eyebrow": "Dos servicios, un flujo",
+      "titleA": "Menos operaciones. ",
+      "highlight": "Más dirección.",
+      "lead": "Tú cuentas lo que quieres decir. Editor se encarga del corte y el acabado; Motion convierte fragmentos del habla en escenas.",
+      "editorTag": "SERVICIO / EDITOR",
+      "editorTitle": "Narrativa, corte y acabado.",
+      "editorLink": "Ver pedidos de edición",
+      "motionTag": "SERVICIO / MOTION",
+      "motionTitle": "El habla se vuelve escena.",
+      "motionLink": "Explorar las {scenes} escenas",
+      "editor": {
+        "cuts": {
+          "title": "Corte de pausas y errores",
+          "text": "Quita titubeos y repeticiones sin comerse palabras."
+        },
+        "story": {
+          "title": "Narrativa",
+          "text": "Elige las tomas más claras y organiza inicio, desarrollo y cierre."
+        },
+        "captions": {
+          "title": "Subtítulos",
+          "text": "Sincronizados con el habla, destacando las palabras importantes."
+        },
+        "audio": {
+          "title": "Ajustes de audio",
+          "text": "Volumen, voz y música equilibrados para escuchar bien en el celular."
+        },
+        "reframe": {
+          "title": "Reencuadre",
+          "text": "Vertical, horizontal, cuadrado o feed — el sujeto sigue en el cuadro."
+        }
+      },
+      "motion": {
+        "lists": {
+          "title": "Listas animadas",
+          "text": "Pasos y etapas que entran al ritmo del habla."
+        },
+        "comparisons": {
+          "title": "Comparaciones",
+          "text": "Antes y después, esto o aquello, lado a lado."
+        },
+        "numbers": {
+          "title": "Números",
+          "text": "Los valores y resultados que mencionas ganan protagonismo."
+        },
+        "diagrams": {
+          "title": "Diagramas",
+          "text": "Las ideas abstractas se vuelven esquemas fáciles de seguir."
+        },
+        "catalog": {
+          "title": "{scenes} escenas de catálogo",
+          "text": "Transiciones, señaladores, tarjetas de prueba, títulos y más."
+        }
+      }
+    },
+    "lab": {
+      "eyebrow": "Laboratorio",
+      "titleA": "Entrada, pedido, ",
+      "highlight": "resultado.",
+      "lead": "Mueve los controles y mira cada pedido en acción. Usa las mismas frases en tus Reels, anuncios y clases.",
+      "tabCut": "Bruto × editado",
+      "tabCaptions": "Subtítulos",
+      "tabMotion": "Motion",
+      "tabFormat": "Encuadre",
+      "tabsLabel": "Laboratorio",
+      "schematic": "ESQUEMA ILUSTRATIVO",
+      "tokens": "Entonces…|pausa 1,2 s|para editar un video|necesitas|eh,|tres pasos.|pausa 0,8 s|Primero, graba.|Después corta…|Después corta.|Y publica.",
+      "cutRaw": "Bruto",
+      "cutEdited": "Editado",
+      "cutInfoRaw": "2 pausas · 2 errores marcados",
+      "cutInfoEdited": "2 pausas y 2 errores eliminados",
+      "captionsLabel": "Subtítulos",
+      "fontImpact": "Impacto",
+      "fontClean": "Limpia",
+      "fontHand": "Manuscrita",
+      "fontMarker": "Marcador",
+      "captionSample": "cada palabra a su tiempo destacando lo importante",
+      "before": "ANTES",
+      "after": "DESPUÉS",
+      "question": "¿La duda que el público siempre tiene?",
+      "answer": "LA RESPUESTA, DIRECTO AL GRANO.",
+      "input": "ENTRADA",
+      "request": "PEDIDO",
+      "output": "RESULTADO",
+      "copy": "Copiar pedido",
+      "copied": "Pedido copiado ✓",
+      "catalogScene": "Escena del catálogo:",
+      "footnote": "Esquema ilustrativo. La composición real la renderiza el agente a partir de tu material.",
+      "cta": "Todo esto es gratis y open source.",
+      "cut": {
+        "input": "Una grabación de habla con pausas largas, un titubeo y una frase repetida.",
+        "request": "Corta las pausas y los errores sin comerte palabras, conservando las pausas expresivas.",
+        "output": "Habla continua y con ritmo. Las palabras y el sentido quedan como se dijeron."
+      },
+      "captions": {
+        "input": "El mismo fragmento, ya cortado, sin texto en pantalla.",
+        "request": "Pon subtítulos legibles, destacando la palabra hablada.",
+        "output": "Subtítulos sincronizados palabra por palabra. Tú eliges el estilo de letra."
+      },
+      "format": {
+        "input": "Un video grabado en vertical, con el sujeto al centro.",
+        "request": "Adapta el video a {format} manteniendo el rostro y el sujeto en el cuadro.",
+        "output": "Reencuadre que conserva el sujeto. La IA revisa el encuadre en el formato elegido."
+      },
+      "motionOutput": "El fragmento se vuelve una escena a pantalla completa con las palabras de tu habla. El subtítulo sale durante la escena.",
+      "picks": {
+        "steps": {
+          "label": "Tres pasos",
+          "request": "Cuando enumere el método, convierte los tres pasos en una composición animada.",
+          "input": "Un fragmento en el que el habla resume un método en tres etapas."
+        },
+        "beforeAfter": {
+          "label": "Antes y después",
+          "request": "En la comparación, muestra cómo era y cómo quedó, con los dos números que menciono.",
+          "input": "Un fragmento en el que el habla compara cómo era y cómo quedó."
+        },
+        "number": {
+          "label": "Número destacado",
+          "request": "Cuando mencione la facturación, destaca el valor con una escena de número.",
+          "input": "Un fragmento en el que el habla menciona facturación o un resultado en dinero."
+        },
+        "question": {
+          "label": "Pregunta y respuesta",
+          "request": "Cuando responda la duda del público, muestra la pregunta y la respuesta en pantalla.",
+          "input": "Un fragmento en el que el habla responde una duda frecuente del público."
+        }
+      }
+    },
+    "how": {
+      "eyebrow": "Cómo funciona",
+      "titleA": "El sitio enseña. ",
+      "highlight": "Tu computadora edita.",
+      "lead": "Editonny es una skill instalada en tu computadora. Esta página no recibe ni edita videos — es la referencia para descubrir recursos, aprender el flujo y armar pedidos.",
+      "step1Title": "Copia el pedido de instalación",
+      "step2Title": "Pégalo en tu agente",
+      "step3Title": "Conversa con tu agente",
+      "step1Text": "Apunta tu agente al repositorio abierto y gratuito en GitHub. Nada que descargar a mano.",
+      "step2Text": "En Claude Code o Codex. El agente clona, instala y verifica todo, y luego te pide reiniciar.",
+      "step3Text": "Llama a $editonny o /editonny, indica la carpeta de videos y pide. Revisas una muestra antes del video completo.",
+      "needTitle": "Vas a necesitar",
+      "needAgent": "Agente de IA compatible",
+      "needAgentValue": "Codex o Claude Code",
+      "needPythonValue": "3.9 o superior",
+      "needUvValue": "gestor de Python",
+      "needFfmpeg": "FFmpeg y ffprobe",
+      "needFfmpegValue": "en la terminal",
+      "needNode": "Node.js y npx",
+      "needNodeValue": "22.13+ o 24+",
+      "needNote": "El instalador configura las dependencias del motor. Las herramientas del sistema deben estar disponibles en la terminal.",
+      "costTitle": "Costos de terceros",
+      "cost1Title": "Editonny",
+      "cost2Title": "Tu agente de IA",
+      "cost3Title": "Transcripción y render",
+      "cost1Text": "es gratis y open source. Sin suscripción, sin plan de pago.",
+      "cost2Text": "puede requerir su propia suscripción, contratada aparte.",
+      "cost3Text": "funcionan en tu máquina. Ningún video se envía por este sitio."
+    },
+    "library": {
+      "eyebrow": "Biblioteca abierta",
+      "titleA": "Una idea. ",
+      "highlight": "Muchas formas.",
+      "lead": "{requests} pedidos listos y {scenes} escenas de motion. Explora libremente.",
+      "tabPrompts": "Pedidos",
+      "tabScenes": "Escenas de motion",
+      "tabsLabel": "Biblioteca abierta",
+      "search": "Buscar en la biblioteca",
+      "placeholderPrompts": "Prueba: clase, audio, anuncio, subtítulos…",
+      "placeholderScenes": "Prueba: comparación, título, pasos, flecha…",
+      "agent": "AGENTE",
+      "allObjectives": "Todos los objetivos",
+      "allFamilies": "Todas las familias",
+      "filters": "Filtros",
+      "promptsCount": "{count, plural, one {# pedido} other {# pedidos}}",
+      "scenesCount": "{count, plural, one {# escena} other {# escenas}}",
+      "resultsFor": "para “{query}”",
+      "action": "Ver y copiar",
+      "thumbsNote": "Las miniaturas son esquemas explicativos, no renders de las escenas.",
+      "emptyA": "Nada encontrado para",
+      "emptyB": "Prueba otro término o limpia los filtros.",
+      "more": "Mostrar más ({count})",
+      "professions": "Profesiones",
+      "catalogLink": "Abrir el catálogo completo",
+      "examplesLink": "Abrir la biblioteca completa de pedidos"
+    },
+    "guide": {
+      "eyebrow": "Guía de instalación",
+      "titleA": "De cero a tu ",
+      "highlight": "primer pedido.",
+      "step1Title": "Abre tu agente",
+      "step2Title": "Pega el pedido de instalación",
+      "step3Title": "Reinicia tu agente",
+      "step4Title": "Haz tu primer pedido",
+      "step1Text": "Abre Claude Code o Codex en cualquier carpeta. No hace falta descargar ni descomprimir nada.",
+      "step2Text": "El agente busca la skill en GitHub, la instala o actualiza de forma global, prepara el entorno y la valida en Claude Code y Codex. De principio a fin, solo.",
+      "step3Text": "Ciérralo y ábrelo de nuevo para que descubra la skill. Pega el mismo pedido cuando quieras actualizar.",
+      "step4Text": "Abre una conversación nueva y llama a /editonny en Claude Code o $editonny en Codex. Indica la carpeta de videos y pide una muestra.",
+      "restart": "Cierra y abre tu agente después de instalar para que descubra la skill.",
+      "askKicker": "PEDIDO DE INSTALACIÓN Y ACTUALIZACIÓN",
+      "askLead": "Sirve para instalar por primera vez y para actualizar. Pégalo en Claude Code o Codex; el enlace del pedido lleva al agente al repositorio:",
+      "copyInstall": "Copiar pedido de instalación",
+      "installNote": "Sin comandos en la terminal. Si el agente necesita algo, pregunta antes.",
+      "installCopied": "Pedido de instalación copiado ✓",
+      "firstVideo": "Usar “{title}”",
+      "terminal": "¿Prefieres la terminal? Mira los comandos de instalación",
+      "faqFreeTitle": "¿De verdad es gratis? ¿Qué funciona localmente?",
+      "faqFreeBody": "Sí. Editonny es 100% gratis y open source, sin plan de pago. Este sitio arma pedidos y consulta el catálogo; no sube ni edita nada en el navegador. La transcripción y el render funcionan en tu máquina; tu agente de IA sigue los términos de su proveedor y puede requerir su propia suscripción.",
+      "faqCatalogTitle": "¿El catálogo funciona en cualquier formato?",
+      "faqCatalogBody": "Las escenas muestran su formato de origen, en general vertical. La IA adapta y verifica el encuadre cuando el video tiene otra proporción. Una referencia visual no garantiza un render idéntico sin revisión."
+    },
+    "offer": {
+      "eyebrow": "Haz las cuentas",
+      "titleA": "Un editor cuesta ",
+      "highlight": "R$ 42 mil al año.",
+      "titleB": " Editonny cuesta cero. Para siempre.",
+      "lead": "No es una pelea justa. Y encima es gratis.",
+      "raceTitle": "EN UN DÍA DE TRABAJO",
+      "editorName": "Editor contratado",
+      "editorCost": "R$ 3.500 a 10.000/mes",
+      "editonnyName": "Editonny",
+      "editonnyCost": "R$ 0 · open source",
+      "editing": "editando…",
+      "delivered": "1 entregado",
+      "videoWord": "video",
+      "videosWord": "videos",
+      "barLabel": "1 video cada ~5 min",
+      "result": "más videos que un editor, el mismo día. Gratis.",
+      "raceReplay": "Repetir",
+      "raceSkip": "Ver el resultado",
+      "tag": "OPEN SOURCE",
+      "oldPrice": "R$ 3.500",
+      "price": "R$ 0",
+      "promo": "UN MES DE EDITOR*",
+      "forever": "PARA SIEMPRE.",
+      "title": "Gratis. Abierto. Para siempre.",
+      "repo": "Acceder a la skill en GitHub",
+      "guide": "Ver guía de instalación",
+      "included1": "Skill Editonny: Editor + Motion",
+      "included2": "{scenes} escenas de motion",
+      "included3": "Instalador y diagnóstico",
+      "included4": "Preview local de revisión",
+      "included5": "{requests} pedidos listos",
+      "creatorNote": "Código abierto, sin suscripción y sin trampa. Úsalo, estúdialo y contribuye.",
+      "promoNote": "*Sí, tachamos el precio de un mes de editor. Editonny no cuesta nada.",
+      "procrast": "Cada mes sin Editonny cuesta R$ 3.500 de editor. Y es gratis.",
+      "footnote": "Comparación ilustrativa: editor a 1 video por día de trabajo; Editonny con un promedio de 5 minutos por video, que varía según la duración y el material. Tu agente de IA puede tener su propia suscripción."
+    },
+    "bar": {
+      "label": "Demostración",
+      "resources": "Recursos"
+    }
+  },
+  "Create": {
+    "eyebrow": "Dirección creativa / Crear pedido",
+    "titleA": "De tu idea",
+    "titleB": "al",
+    "highlight": "primer corte.",
+    "lead": "Completa el brief y lleva el pedido a tu IA. No se envía ningún archivo desde aquí.",
+    "story": "La historia",
+    "goalLabel": "¿Qué quieres crear?",
+    "goalPlaceholder": "Por ejemplo: un tutorial de 45 segundos que enseñe a preparar café, con pasos claros.",
+    "folderLabel": "Carpeta de los videos en tu computadora",
+    "folderPlaceholder": "Por ejemplo: /Users/tu/Videos/cafe",
+    "folderHelp": "Pega la ruta de la carpeta. La guía no accede a los archivos ni los sube.",
+    "telling": "Cómo contarlo",
+    "format": "Formato",
+    "pace": "Ritmo",
+    "captions": "Subtítulos",
+    "effects": "Escenas visuales y efectos",
+    "tool": "Tu herramienta",
+    "outputEyebrow": "Tu pedido, listo para llevar",
+    "outputLabel": "Pedido de edición generado",
+    "copy": "Copiar pedido",
+    "hint": "Abre tu agente en la carpeta del proyecto y pega el pedido.",
+    "reset": "Empezar de nuevo",
+    "saved": "Tu brief se guarda solo en este navegador.",
+    "sceneLabel": "Escena: {name}",
+    "removeScene": "Quitar la escena {name}",
+    "copied": "Pedido copiado. Abre tu agente en la carpeta y pégalo.",
+    "copyFallback": "No se puede copiar aquí. El texto está seleccionado: usa Ctrl+C o ⌘C.",
+    "cleared": "Brief borrado.",
+    "exampleApplied": "“{title}” aplicado. Adapta el pedido a tu material.",
+    "sceneAdded": "Escena agregada a tu pedido."
+  },
+  "Options": {
+    "formats": {
+      "vertical": "Vertical",
+      "horizontal": "Horizontal",
+      "square": "Cuadrado",
+      "portrait": "Feed vertical",
+      "source": "Formato original"
+    },
+    "paces": {
+      "natural": "Natural y fluido",
+      "dynamic": "Dinámico y directo",
+      "calm": "Tranquilo y reflexivo"
+    },
+    "captions": {
+      "readable": "Claros, con énfasis",
+      "subtle": "Discretos y estáticos",
+      "none": "Sin subtítulos"
+    },
+    "effects": {
+      "subtle": "Sutil · solo lo que ayuda",
+      "educational": "Didáctico · ideas visuales",
+      "expressive": "Expresivo · más movimiento",
+      "none": "Solo edición · sin visuales extra"
+    }
+  },
+  "Library": {
+    "category": "Categoría",
+    "all": "Todas",
+    "copy": "Copiar pedido",
+    "close": "Cerrar",
+    "when": "Cuándo usar",
+    "copied": "Pedido copiado. Pégalo en tu agente.",
+    "copyFallback": "No se puede copiar aquí. El texto está seleccionado: usa Ctrl+C o ⌘C.",
+    "preview": "Vista previa del pedido"
+  },
+  "Catalog": {
+    "eyebrow": "Biblioteca visual / Motion",
+    "titleA": "Una idea.",
+    "highlight": "Muchas formas.",
+    "lead": "Escenas para explicar, destacar y marcar el ritmo. Pasa el mouse o enfoca una tarjeta para verla moverse.",
+    "search": "Buscar escenas",
+    "searchPlaceholder": "Prueba: comparación, título, pasos…",
+    "count": "{count, plural, one {# escena} other {# escenas}}",
+    "empty": "No se encontraron escenas. Prueba otra palabra o elige todas las categorías.",
+    "note": "Las vistas previas son esquemáticas. La composición real la renderiza el agente.",
+    "duration": "Duración de referencia",
+    "durationValue": "{seconds} s",
+    "format": "Formato de origen",
+    "layout": "Composición",
+    "captions": "Subtítulos durante la escena",
+    "hidden": "Ocultos",
+    "kept": "Se mantienen",
+    "unknown": "Sin especificar",
+    "use": "Usar en mi pedido",
+    "layouts": {
+      "overlay": "Sobre el video",
+      "fullscreen": "Pantalla completa",
+      "frame": "En marco"
+    },
+    "motif": {
+      "before": "ANTES",
+      "after": "DESPUÉS",
+      "cta": "Toca aquí",
+      "cheer": "¡LO LOGRASTE!",
+      "zoom": "ZOOM",
+      "chat1": "¿Cómo edito esto?",
+      "chat2": "Corto las pausas y agrego subtítulos.",
+      "chat3": "¡Perfecto!",
+      "hint": "▶ VISTA PREVIA"
+    }
+  },
+  "Examples": {
+    "eyebrow": "Biblioteca de pedidos / Ejemplos",
+    "titleA": "Tu intención.",
+    "highlight": "Un buen comienzo.",
+    "lead": "Del material en bruto al acabado. Encuentra un ejemplo y adapta el pedido a tu historia.",
+    "search": "Buscar ejemplos",
+    "searchPlaceholder": "Prueba: clase, audio, subtítulos…",
+    "count": "{count, plural, one {# pedido} other {# pedidos}}",
+    "empty": "No se encontraron pedidos. Prueba otras palabras o elige todas las categorías.",
+    "action": "Ver pedido y consejos",
+    "tips": "Consejos",
+    "customize": "Personalizar pedido"
+  },
+  "Install": {
+    "eyebrow": "Prepara tu estudio / Instalación",
+    "titleA": "Una skill.",
+    "highlight": "Tu forma de crear.",
+    "lead": "Edición y escenas visuales juntas. Una skill portátil para Codex y Claude Code, que se ejecuta en tu computadora.",
+    "step1Title": "Abre la carpeta del proyecto",
+    "step1Text": "Descarga el repositorio y abre una terminal en la carpeta que contiene install.py. Pide a tu IA que lea skills/editonny/SKILL.md y su referencia de preparación con los requisitos actuales del paquete.",
+    "step2Title": "Registra la skill",
+    "step2Text": "El instalador comparte un único paquete entre los dos agentes. Para usar solo uno, cambia both por codex o claude. Después, reinicia el agente para que encuentre la skill.",
+    "step3Title": "Revisa antes de editar",
+    "step3Text": "La preparación completa incluye herramientas locales, renderizador, navegador, modelo predeterminado de transcripción, OCR local para comprobar subtítulos y recursos incluidos. Comprueba todo con diagnósticos y una muestra sintética; informa pendientes antes de editar.",
+    "step4Title": "Haz tu primer pedido",
+    "step4Text": "Usa $editonny en Codex o /editonny en Claude Code. Pide una muestra antes del proyecto completo.",
+    "cta": "Armar mi pedido",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "commandCopied": "Comando copiado.",
+    "askKicker": "¿PREFIERES PEDÍRSELO A TU IA?",
+    "askTitle": "La instalación también empieza con un pedido.",
+    "askRequest": "Instala o actualiza la skill editonny para Codex y Claude Code desde https://github.com/soumatheusgomes/editonny. Clona la versión más reciente en una carpeta temporal; yo no voy a descargar nada manualmente. Lee skills/editonny/SKILL.md y sigue su procedimiento de preparación completa. Si editonny ya está instalado, compara las versiones, resume qué cambia y actualízalo con su método de instalación actual: el instalador del repositorio para la instalación compartida (conserva mi configuración y guarda una copia de seguridad de la versión anterior) o el actualizador del host para un plugin gestionado. Prepara herramientas locales compatibles, el motor con dependencias fijadas, el renderizador y navegador en las versiones fijadas, el modelo predeterminado de transcripción, OCR local para comprobar subtítulos y los recursos incluidos antes de la primera edición. Comprueba todo con diagnósticos y una muestra sintética, informa pendientes, elimina el clon temporal y avísame cuándo reiniciar el agente. Pide autorización antes de servicios de pago o de enviar mis archivos.",
+    "askCopy": "Copiar pedido de instalación",
+    "askCopied": "Pedido de instalación copiado.",
+    "copyFallback": "No se puede copiar aquí. El texto está seleccionado: usa Ctrl+C o ⌘C.",
+    "faq1Title": "¿Skill global o plugin?",
+    "faq1Body": "El instalador registra una copia en ~/.local/share/editonny, con enlaces en ~/.agents/skills/editonny para Codex y en ~/.claude/skills/editonny para Claude Code. Elige un solo método de instalación.",
+    "faq2Title": "Usar solo un agente",
+    "faq2Body": "Ejecuta python3 install.py --target codex o python3 install.py --target claude y empieza una conversación nueva. El registro es local: no sincroniza herramientas ni archivos con sesiones en la nube ni con el celular.",
+    "faq3Title": "Actualizar con seguridad",
+    "faq3Body": "La skill consulta GitHub en cada uso y pregunta antes de actualizar. Tras tu aceptación, ejecuta el instalador desde la nueva copia del repositorio y repite las comprobaciones de preparación completa. La versión anterior pasa a ~/.local/share/editonny-backups/ y se conservan los archivos .env de la instalación. Los plugins gestionados usan el actualizador del agente. Si falla la consulta, una instalación local preparada sigue siendo utilizable. Mantén los videos y proyectos fuera de la carpeta de la skill y revisa la actualización antes de borrar cualquier copia de seguridad.",
+    "faq4Title": "Quitar los registros de los agentes",
+    "faq4Body": "Ejecuta python3 install.py --target both --uninstall. Agrega --dry-run para ver primero los destinos. Solo se quitan los enlaces de los agentes; el paquete compartido, la configuración, las copias de seguridad, los videos y los proyectos se conservan.",
+    "faq5Title": "Cargar como plugin de Claude Code",
+    "faq5Body": "Ejecuta claude --plugin-dir \"/ruta/a/editonny\" para cargar este checkout en una sesión y llama a /editonny:editonny. La skill independiente usa /editonny; no cargues ambas formas a la vez. Las herramientas de video y el entorno de Python siguen siendo necesarios.",
+    "faq6Title": "¿Qué se ejecuta en local? ¿Qué tiene costo?",
+    "faq6Body": "Esta guía arma pedidos y muestra ejemplos y escenas. No sube ni edita videos en el navegador. Tu agente puede requerir una suscripción. Los generadores externos opcionales pueden cobrar; el pedido predeterminado pide tu autorización antes de usarlos o de enviar archivos multimedia.",
+    "faq7Title": "¿Cómo reviso la primera muestra?",
+    "faq7Body": "Escucha si hay palabras cortadas, revisa que los subtítulos sean correctos y mira si el encuadre mantiene a la persona. Pide cambios antes de terminar todo."
+  }
+}

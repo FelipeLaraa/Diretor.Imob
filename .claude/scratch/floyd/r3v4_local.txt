@@ -1,0 +1,61 @@
+# ---------- ENTRA COMIGO (4.78) ----------
+grp("g2", 4.75, 5.42,
+    '<div class="ctr" style="top:230px"><div id="s1" class="os" style="display:inline-flex;align-items:center;gap:22px;transform:rotate(-4deg);border-radius:20px;background:#F2B33D;color:#0D2238;padding:14px 48px 20px;font-size:92px;box-shadow:0 14px 36px rgba(0,0,0,.45)">entra comigo'
+    '<svg width="90" height="60" viewBox="0 0 90 60"><path d="M6 30 H72" stroke="#0D2238" stroke-width="12" stroke-linecap="round"/><path d="M52 8 L76 30 L52 52" stroke="#0D2238" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></div></div>',
+    'tl.fromTo("#s1",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.35,ease:"back.out(2.2)"},4.78);')
+
+# ---------- MAPA compacto (5.4-8.2), ja preenchido ----------
+def pinsvg(i, x, y):
+    return (f'<svg id="{i}" width="56" height="74" viewBox="0 0 56 74" style="position:absolute;left:{x-28}px;top:{y-74}px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));opacity:0">'
+            f'<path d="M28 74 C8 46 0 36 0 28 A28 28 0 1 1 56 28 C56 36 48 46 28 74Z" fill="#F2B33D"/><circle cx="28" cy="28" r="11" fill="#0D2238"/></svg>')
+def line(i, x1, y1, x2, y2):
+    return f'<line id="{i}" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round" opacity="0"/>'
+def ghost(x, y):
+    return f'<circle cx="{x}" cy="{y}" r="11" fill="#fff" fill-opacity=".35"/>'
+PIN1, PIN2, PIN3 = (130, 125), (470, 110), (775, 175)
+LN = {"l1": (250, 205) + PIN1, "l2": (350, 205) + PIN2, "l3": (410, 236) + PIN3}
+panel = (
+ '<div id="mp" style="position:absolute;left:60px;top:140px;width:960px;height:300px;border-radius:36px;background:#0D2238;box-shadow:0 18px 44px rgba(0,0,0,.5);overflow:hidden">'
+ '<svg width="960" height="300" style="position:absolute;left:0;top:0">'
+ '<g stroke="#2F6FA8" stroke-opacity=".28" stroke-width="3"><line x1="0" y1="70" x2="960" y2="70"/><line x1="0" y1="160" x2="740" y2="160"/><line x1="0" y1="250" x2="960" y2="250"/><line x1="90" y1="0" x2="90" y2="300"/><line x1="300" y1="0" x2="300" y2="300"/><line x1="560" y1="0" x2="560" y2="300"/></g>'
+ '<ellipse cx="120" cy="85" rx="140" ry="65" fill="#1E5B3A" fill-opacity=".85"/>'
+ '<rect x="740" y="0" width="76" height="300" fill="#2F6FA8" fill-opacity=".75"/>'
+ '<line x1="778" y1="0" x2="778" y2="300" stroke="#0D2238" stroke-opacity=".55" stroke-width="4" stroke-dasharray="22 18"/>'
+ '<g stroke="#fff" stroke-opacity=".18" stroke-width="4" stroke-dasharray="14 12">' + "".join(f'<line x1="{a}" y1="{b}" x2="{c}" y2="{d}"/>' for a, b, c, d in LN.values()) + '</g>'
+ + ghost(*PIN1) + ghost(*PIN2) + ghost(*PIN3)
+ + "".join(line(k, *v) for k, v in LN.items()) +
+ '</svg>'
+ '<div class="pill os" id="mj" style="left:190px;top:205px;width:220px;height:62px;font-size:36px;gap:10px;background:#2F6FA8"><i style="width:34px;height:34px"></i>Jaguaré</div>'
+ + pinsvg("pn1", *PIN1) + pinsvg("pn2", *PIN2) + pinsvg("pn3", *PIN3) +
+ '<div class="lbl bc" id="lb1" style="left:175px;top:34px;opacity:0">Parque<br>Villa-Lobos</div>'
+ '<div class="lbl bc" id="lb2" style="left:506px;top:30px;opacity:0">Estação<br>Villa-Lobos</div>'
+ '<div class="lbl bc" id="lb3" style="left:395px;top:246px;width:330px;white-space:nowrap;opacity:0;text-align:right;color:#fff">Marginal Pinheiros</div>'
+ '</div>')
+def drop(i, lab, t, ln):
+    x1, y1, x2, y2 = LN[ln]
+    return (f'tl.fromTo("#{i}",{{y:-200,opacity:0}},{{y:0,opacity:1,duration:0.4,ease:"bounce.out"}},{t-0.1:.2f});'
+            f'tl.fromTo("#{lab}",{{opacity:0,y:8}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{t+0.2:.2f});'
+            f'tl.set("#{ln}",{{opacity:1}},{t-0.1:.2f});'
+            f'tl.fromTo("#{ln}",{{attr:{{x2:{x1},y2:{y1}}}}},{{attr:{{x2:{x2},y2:{y2}}},duration:0.4,ease:"power2.out",immediateRender:false}},{t-0.1:.2f});')
+grp("g4", 5.4, 8.2, panel,
+    'tl.fromTo("#mp",{y:-50,opacity:0,scale:0.94},{y:0,opacity:1,scale:1,duration:0.35,ease:"power3.out"},5.42);'
+    'tl.fromTo("#mj",{scale:0},{scale:1,duration:0.3,ease:"back.out(2.4)"},5.5);'
+    + drop("pn1", "lb1", 5.58, "l1") + drop("pn3", "lb3", 6.60, "l3") + drop("pn2", "lb2", 7.56, "l2"))
+
+# ---------- rotulos de comodo (estilo Reel 2) ----------
+def room(i, a, z, html, t0):
+    grp(i, a, z, f'<div class="lab" style="top:480px"><div class="t" id="{i}t">{html}</div><div class="u" id="{i}u"></div></div>',
+        f'tl.fromTo("#{i}t",{{x:-70,opacity:0}},{{x:0,opacity:1,duration:0.35,ease:"power3.out"}},{t0});'
+        f'tl.fromTo("#{i}u",{{scaleX:0}},{{scaleX:1,duration:0.4,ease:"power3.out"}},{t0+0.15});')
+room("rm1", 6.78, 8.62, "sala", 6.8)
+room("rm2", 8.68, 10.82, "cozinha <b>+</b> lavanderia", 8.7)
+room("rm3", 10.88, 12.45, "quarto", 10.9)
+
+# ---------- chip NORTE / SUL ----------
+grp("g6", 10.64, 12.45,
+    '<div id="chip" style="position:absolute;left:40px;top:150px;display:flex;align-items:center;gap:14px;background:#0D2238;border-radius:999px;padding:14px 34px;box-shadow:0 8px 22px rgba(0,0,0,.45)">'
+    '<span id="cn" class="bc" style="display:flex;align-items:center;gap:12px;font-size:46px;letter-spacing:.14em;color:#fff"><svg width="34" height="44" viewBox="0 0 34 44"><path d="M17 42 V8" stroke="#F2B33D" stroke-width="8" stroke-linecap="round"/><path d="M4 20 L17 6 L30 20" stroke="#F2B33D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>norte</span>'
+    '<span id="cs" class="bc" style="display:flex;align-items:center;gap:12px;font-size:46px;letter-spacing:.14em;color:#fff;opacity:0"><span style="color:#F2B33D">·</span>sul<svg width="34" height="44" viewBox="0 0 34 44"><path d="M17 2 V36" stroke="#F2B33D" stroke-width="8" stroke-linecap="round"/><path d="M4 24 L17 38 L30 24" stroke="#F2B33D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg></span></div>',
+    'tl.fromTo("#chip",{x:-40,opacity:0},{x:0,opacity:1,duration:0.35,ease:"power3.out"},10.64);'
+    'tl.fromTo("#cs",{opacity:0,x:-10},{opacity:1,x:0,duration:0.3,ease:"power3.out"},12.02);')
+

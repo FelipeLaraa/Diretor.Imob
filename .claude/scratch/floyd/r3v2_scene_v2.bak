@@ -1,0 +1,163 @@
+import json, os, re
+H = os.path.expanduser("~")
+J = H + "/Downloads/editonny/2026-11-12-floyd-jaguare/r3v2"
+D = 16.4; VID = "r3v2"
+words = json.load(open(J + "/edit/transcripts/fala.json", encoding="utf-8"))["words"]
+
+CSS = """
+@font-face{font-family:OswaldF;src:url("assets/fonts/Oswald.ttf") format("truetype");font-weight:100 900;font-display:block}
+@font-face{font-family:BarlowF;src:url("assets/fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-display:block}
+#r3v2-root{position:absolute;inset:0;overflow:hidden;color:#fff;pointer-events:none}
+#r3v2-root div,#r3v2-root span,#r3v2-root svg{box-sizing:border-box}
+.os{font-family:OswaldF;font-weight:700;line-height:1;text-transform:uppercase}
+.bc{font-family:BarlowF;font-weight:700;text-transform:uppercase;letter-spacing:.22em;line-height:1}
+.g{position:absolute;left:0;top:0;width:1080px;height:1920px;opacity:0}
+.ctr{position:absolute;left:0;width:1080px;text-align:center}
+.sh{text-shadow:0 4px 18px rgba(0,0,0,.7)}
+.dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,34,.7),rgba(8,20,34,.5) 24%,rgba(8,20,34,0) 42%,rgba(8,20,34,0) 56%,rgba(8,20,34,.6) 76%,rgba(8,20,34,.82) 100%)}
+.pill{position:absolute;display:flex;align-items:center;justify-content:center;gap:16px;background:#0D2238;color:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.4)}
+.pill i{display:block;width:56px;height:56px;border-radius:50%;background:#F2B33D}
+.lg{font-family:OswaldF;font-weight:700;text-transform:uppercase;font-size:96px;line-height:128px;height:128px;white-space:nowrap;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.8),0 2px 5px rgba(0,0,0,.55);text-align:center}
+.lg em{font-style:normal;color:#F2B33D}
+.L{position:absolute;left:0;top:1356px;width:1080px;height:128px;opacity:0}
+.lbl{position:absolute;text-align:left;color:#fff;font-size:42px;letter-spacing:.06em;line-height:1.05;text-shadow:0 3px 10px rgba(0,0,0,.7);width:260px}
+</style>"""
+
+H_, J_ = "", ""
+def add(h, j=""):
+    global H_, J_
+    H_ += h + "\n"; J_ += j + "\n"
+def grp(i, a, z, inner, js):
+    add(f'<div class="g" id="{i}">{inner}</div>', f'show("#{i}",{a},{z});' + js)
+
+add('<div class="dim"></div>')
+
+# ---------- pino Jaguare: grande no gancho -> canto sup esq (fica pequeno no meio e no CTA) ----------
+add('<div class="pill os" id="pino" style="left:375px;top:120px;width:330px;height:96px;font-size:46px;transform-origin:0 0;opacity:0"><i style="width:54px;height:54px"></i>Jaguaré</div>',
+    'tl.fromTo("#pino",{y:-60,opacity:0},{y:0,opacity:1,duration:0.45,ease:"back.out(2)"},0.1);'
+    'tl.to("#pino",{x:-335,y:-60,scale:0.65,duration:0.5,ease:"power3.inOut"},5.2);')
+
+# ---------- GANCHO: INVESTIR / NO JAGUARE? (0.0) e etiqueta RENTABILIDADE (3.86) ----------
+grp("g1", 0, 3.8,
+    '<div class="os ctr sh" id="h1" style="top:236px;font-size:108px;letter-spacing:.04em">Investir</div>'
+    '<div class="ctr" style="top:366px"><div id="h2" class="os" style="display:inline-block;transform:rotate(-3deg);border-radius:20px;background:#F2B33D;color:#0D2238;padding:12px 48px 18px;font-size:104px;box-shadow:0 14px 36px rgba(0,0,0,.45)">no Jaguaré?</div></div>',
+    'tl.fromTo("#h1",{y:-50,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(2)"},0.0);'
+    'tl.fromTo("#h2",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(2.2)"},0.22);')
+grp("g1b", 3.86, 5.2,
+    '<div class="ctr" style="top:300px"><div id="e1" class="os" style="display:inline-block;transform:rotate(-4deg);border-radius:20px;background:#F2B33D;color:#0D2238;padding:14px 50px 20px;font-size:100px;box-shadow:0 14px 36px rgba(0,0,0,.45)">rentabilidade</div></div>',
+    'tl.fromTo("#e1",{scale:0,opacity:0},{scale:1,opacity:1,duration:0.4,ease:"back.out(2.4)"},3.86);')
+
+# ---------- LOCAL: mapa navy (igual ao Reel 1), ja preenchido ----------
+def pinsvg(i, x, y):
+    return (f'<svg id="{i}" width="56" height="74" viewBox="0 0 56 74" style="position:absolute;left:{x-28}px;top:{y-74}px;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));opacity:0">'
+            f'<path d="M28 74 C8 46 0 36 0 28 A28 28 0 1 1 56 28 C56 36 48 46 28 74Z" fill="#F2B33D"/><circle cx="28" cy="28" r="11" fill="#0D2238"/></svg>')
+def line(i, x1, y1, x2, y2):
+    return f'<line id="{i}" x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#fff" stroke-opacity=".75" stroke-width="5" stroke-dasharray="14 12" stroke-linecap="round" opacity="0"/>'
+def ghost(x, y):  # marcador apagado: painel ja nasce com os 3 pontos
+    return f'<circle cx="{x}" cy="{y}" r="11" fill="#fff" fill-opacity=".35"/>'
+panel = (
+ '<div id="mp" style="position:absolute;left:60px;top:180px;width:960px;height:460px;border-radius:40px;background:#0D2238;box-shadow:0 18px 44px rgba(0,0,0,.5);overflow:hidden">'
+ '<svg width="960" height="460" style="position:absolute;left:0;top:0">'
+ '<g stroke="#2F6FA8" stroke-opacity=".28" stroke-width="3"><line x1="0" y1="90" x2="960" y2="90"/><line x1="0" y1="230" x2="740" y2="230"/><line x1="0" y1="370" x2="960" y2="370"/><line x1="90" y1="0" x2="90" y2="460"/><line x1="300" y1="0" x2="300" y2="460"/><line x1="560" y1="0" x2="560" y2="460"/></g>'
+ '<ellipse cx="130" cy="110" rx="150" ry="85" fill="#1E5B3A" fill-opacity=".85"/>'
+ '<rect x="740" y="0" width="76" height="460" fill="#2F6FA8" fill-opacity=".75"/>'
+ '<line x1="778" y1="0" x2="778" y2="460" stroke="#0D2238" stroke-opacity=".55" stroke-width="4" stroke-dasharray="22 18"/>'
+ '<g stroke="#fff" stroke-opacity=".18" stroke-width="4" stroke-dasharray="14 12"><line x1="330" y1="262" x2="130" y2="150"/><line x1="330" y1="262" x2="470" y2="150"/><line x1="445" y1="290" x2="778" y2="232"/></g>'
+ + ghost(130, 150) + ghost(470, 150) + ghost(778, 232)
+ + line("l1", 330, 262, 130, 150) + line("l2", 330, 262, 470, 150) + line("l3", 445, 290, 778, 232) +
+ '</svg>'
+ '<div class="pill os" id="mj" style="left:200px;top:252px;width:260px;height:76px;font-size:42px;gap:12px;background:#2F6FA8"><i style="width:40px;height:40px"></i>Jaguaré</div>'
+ + pinsvg("pn1", 130, 150) + pinsvg("pn2", 470, 150) + pinsvg("pn3", 778, 232) +
+ '<div class="lbl bc" id="lb1" style="left:170px;top:88px;opacity:0">Parque<br>Villa-Lobos</div>'
+ '<div class="lbl bc" id="lb2" style="left:506px;top:88px;opacity:0">Estação<br>Villa-Lobos</div>'
+ '<div class="lbl bc" id="lb3" style="left:470px;top:345px;width:240px;opacity:0;text-align:right;color:#fff">Marginal<br>Pinheiros</div>'
+ '<svg id="an" width="70" height="110" viewBox="0 0 70 110" style="position:absolute;left:743px;top:40px;opacity:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))"><path d="M35 106 V24" stroke="#F2B33D" stroke-width="16" stroke-linecap="round" fill="none"/><path d="M8 44 L35 8 L62 44" stroke="#F2B33D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'
+ '<svg id="as" width="70" height="110" viewBox="0 0 70 110" style="position:absolute;left:743px;top:270px;opacity:0;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))"><path d="M35 4 V86" stroke="#F2B33D" stroke-width="16" stroke-linecap="round" fill="none"/><path d="M8 66 L35 102 L62 66" stroke="#F2B33D" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'
+ '<div class="os" id="tn" style="position:absolute;left:826px;top:70px;font-size:54px;color:#F2B33D;opacity:0">norte</div>'
+ '<div class="os" id="ts" style="position:absolute;left:830px;top:310px;font-size:54px;color:#F2B33D;opacity:0">sul</div>'
+ '</div>')
+LN = {"l1": (330, 262, 130, 150), "l2": (330, 262, 470, 150), "l3": (445, 290, 778, 232)}
+def drop(i, lab, t, ln):
+    x1, y1, x2, y2 = LN[ln]
+    return (f'tl.fromTo("#{i}",{{y:-260,opacity:0}},{{y:0,opacity:1,duration:0.5,ease:"bounce.out"}},{t-0.2:.2f});'
+            f'tl.fromTo("#{lab}",{{opacity:0,y:8}},{{opacity:1,y:0,duration:0.3,ease:"power3.out"}},{t+0.2:.2f});'
+            f'tl.set("#{ln}",{{opacity:1}},{t-0.2:.2f});'
+            f'tl.fromTo("#{ln}",{{attr:{{x2:{x1},y2:{y1}}}}},{{attr:{{x2:{x2},y2:{y2}}},duration:0.4,ease:"power2.out",immediateRender:false}},{t-0.2:.2f});')
+grp("g4", 5.2, 12.9, panel,
+    'tl.fromTo("#mp",{y:-60,opacity:0,scale:0.92},{y:0,opacity:1,scale:1,duration:0.4,ease:"power3.out"},5.25);'
+    'tl.fromTo("#mj",{scale:0},{scale:1,duration:0.35,ease:"back.out(2.4)"},5.35);'
+    + drop("pn1", "lb1", 6.14, "l1") + drop("pn3", "lb3", 7.10, "l3") + drop("pn2", "lb2", 8.14, "l2") +
+    'tl.fromTo("#an",{y:20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},11.18); tl.fromTo("#tn",{opacity:0,x:-14},{opacity:1,x:0,duration:0.3},11.25);'
+    'tl.fromTo("#as",{y:-20,opacity:0},{y:0,opacity:1,duration:0.35,ease:"power3.out"},12.54); tl.fromTo("#ts",{opacity:0,x:-14},{opacity:1,x:0,duration:0.3},12.6);')
+
+# ---------- CTA ----------
+grp("g5", 12.9, D + 0.5,
+    '<div class="os ctr sh" id="c1" style="top:200px;font-size:100px">Vem falar</div>'
+    '<div class="os" id="c2" style="position:absolute;left:170px;top:310px;width:740px;height:150px;background:#F2B33D;color:#0D2238;font-size:112px;border-radius:24px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);box-shadow:0 12px 30px rgba(0,0,0,.4)">comigo</div>'
+    '<div class="bc ctr sh" id="c3" style="top:488px;font-size:42px;letter-spacing:.12em">que eu te passo mais informações</div>',
+    'tl.fromTo("#c1",{y:-50,opacity:0},{y:0,opacity:1,duration:0.4,ease:"back.out(2)"},12.95);'
+    'tl.fromTo("#c2",{clipPath:"inset(0 100% 0 0)"},{clipPath:"inset(0 0% 0 0)",duration:0.35,ease:"power3.out"},13.3);'
+    'tl.to("#c2",{scale:1.06,duration:0.3,yoyo:true,repeat:1,ease:"sine.inOut"},13.7);'
+    'tl.fromTo("#c3",{opacity:0,y:30},{opacity:1,y:0,duration:0.4,ease:"power3.out"},13.95);')
+
+# ---------- legenda ----------
+def norm(w): return re.sub(r"[,.;:!?]", "", w.lower())
+HLS = {"investimento", "rentabilidade", "villa-lobos", "norte", "sul", "comigo"}
+toks = [dict(t=norm(w["text"]), s=w["start"], e=w["end"]) for w in words]
+PH = ("uma ótima opção|de investimento|pra você que|procura ter uma|rentabilidade|com imóveis|próximo aqui ao|parque villa-lobos|"
+      "marginal pinheiros|estação villa-lobos|tendo fácil acesso|tanto sentido norte|quanto sentido sul|vem falar comigo|que eu vou|te passar|mais informações").split("|")
+chunks = []; k = 0
+for ph in PH:
+    n = len(ph.split())
+    c = toks[k:k + n]; k += n
+    assert " ".join(x["t"] for x in c) == ph, (ph, c)
+    chunks.append(c)
+assert k == len(toks), (k, len(toks))
+shows = []; prev_end = 0
+for c in chunks:
+    sh = max(c[0]["s"] - 0.2, prev_end, 0); shows.append(sh); prev_end = c[-1]["e"]
+lh = ""; lj = ""
+for i, c in enumerate(chunks):
+    sh = shows[i]; le = c[-1]["e"]
+    nxt = shows[i + 1] if i + 1 < len(chunks) else D
+    en = min(max(le + 0.3, sh + 0.9), nxt, D)
+    hit = False; parts = []
+    for x in c:
+        if not hit and x["t"] in HLS:
+            parts.append(f"<em>{x['t']}</em>"); hit = True
+        else: parts.append(x["t"])
+    lh += f'<div class="L" id="L{i}"><div class="lg">{" ".join(parts)}</div></div>'
+    lj += f'tl.fromTo("#L{i}",{{opacity:0,y:14}},{{opacity:1,y:0,duration:0.14,ease:"power2.out"}},{sh:.2f}); tl.set("#L{i}",{{opacity:0}},{en:.2f});'
+add(lh, lj)
+json.dump([dict(show=round(shows[i], 2), text=" ".join(x["t"] for x in c), n=len(" ".join(x["t"] for x in c))) for i, c in enumerate(chunks)], open(J + "/legenda-chunks.json", "w"), ensure_ascii=False, indent=1)
+
+JS0 = """  const $ = (i) => document.getElementById(i);
+  const tl = gsap.timeline({ paused: true });
+  const show = (g, a, z) => { if (a <= 0) tl.set(g, { opacity: 1 }, 0); else tl.fromTo(g, { opacity: 0 }, { opacity: 1, duration: (g=="#g5"||g=="#g1b"?0.05:0.2) }, a); tl.to(g, { opacity: 0, duration: 0.2 }, z - 0.2); };
+"""
+page = f"""<!doctype html>
+<html lang="pt-BR"><head><meta charset="UTF-8"/><title>{VID}</title></head>
+<body>
+<template id="{VID}-template">
+<style>{CSS}
+<div id="{VID}-root" data-composition-id="{VID}" data-width="1080" data-height="1920" data-duration="{D}">
+{H_}</div>
+<script>
+(function () {{
+{JS0}
+{J_}
+  window.__timelines["{VID}"] = tl;
+}})();
+</script>
+</template>
+</body>
+</html>
+"""
+os.makedirs(J + "/project/compositions/scenes", exist_ok=True)
+open(J + f"/project/compositions/scenes/{VID}.html", "w", encoding="utf-8").write(page)
+
+W, P, TK, DG = "fast-whoosh", "pop", "tick", "notification-ding"
+snd = [(W, 0.02, -22), (P, 0.3, -26), (P, 3.86, -24), (W, 5.25, -22), (P, 6.29, -22), (P, 7.25, -22), (P, 8.29, -22),
+       (W, 11.2, -24), (W, 12.56, -24), (W, 12.95, -22), (DG, 13.4, -20)]
+json.dump([dict(file=f"assets/sfx/{f}.wav", at=round(a, 2), db=d) for f, a, d in snd], open(J + "/sfx.json", "w"))
+print("ok", len(chunks), "chunks")

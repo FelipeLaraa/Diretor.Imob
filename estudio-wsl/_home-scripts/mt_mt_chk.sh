@@ -1,0 +1,1 @@
+ls -la ~/mt_alltails.sh ~/mt_mt_tail.sh 2>&1 | head; ps aux | grep -E "alltails|mt_tail|render.js" | grep -v grep | wc -l; ls ~/Downloads/editonny/2026-11-26-matheus-serie/ | head -30; ls ~/Downloads/editonny/2026-11-26-matheus-serie/work 2>&1 | head -3

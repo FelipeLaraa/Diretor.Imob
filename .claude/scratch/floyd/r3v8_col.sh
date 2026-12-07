@@ -1,0 +1,1 @@
+for p in "5:5" "1000:100" "5:1800" "1070:1800"; do x=${p%%:*}; y=${p##*:}; ffmpeg -v error -i ~/Downloads/editonny/marcas/floyd-jaguare/estaticos/reel/reel-mapa.png -vf "crop=1:1:$x:$y,format=rgb24" -f rawvideo - </dev/null | xxd -p; done

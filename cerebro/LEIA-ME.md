@@ -10,3 +10,6 @@ Cópia do conhecimento que mora fora desta pasta, pra ficar tudo num lugar só.
 - `../estudio-wsl/`: textos, scripts, roteiros e kits de marca de cada job (sem vídeo/render)
 
 Os originais continuam onde estão; esta é uma foto atualizada a cada "manda pro GitHub".
+- `../estudio-wsl/_home-*`: motor editonny, jobs e scripts soltos da home do WSL
+- `../downloads-windows/`: Matheus (série, estáticos), floyd2, quadro antigo, Guia de gravação e Kit PDF
+- `../.claude/scratch/`: modelos de trabalho (ex.: v2fx.html, o padrão de animação V2)

@@ -1,0 +1,1 @@
+ls $HOME/Downloads/editonny/2026-11-18-floyd-teste3d/project/assets/fonts; ls $HOME/Downloads/editonny/marcas/; find $HOME/Downloads/editonny/marcas -iname "*oswald*" | head -3; cat $HOME/Downloads/editonny/2026-11-18-floyd-teste3d/project/project.json | head -40

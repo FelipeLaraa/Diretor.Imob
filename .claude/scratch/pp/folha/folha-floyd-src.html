@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Folha de estilo · Corretor Floyd</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d2238;--azul:#2f6fa8;--ouro:#f2b33d;--gelo:#eef3f8;--papel:#e9eef4;--tinta:#0d2238;--verde:#1e5b3a;--amarelo:#ffd23f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:"Barlow Condensed",sans-serif;font-weight:500}
+.wrap{max-width:1180px;margin:0 auto;padding:32px 16px 60px}
+.os{font-family:Oswald;font-weight:700}
+.bc{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.28em}
+h1{margin:0;font-size:56px;line-height:1;text-transform:uppercase}
+h2{font-size:15px;margin:42px 0 14px;opacity:.65}
+.sub{font-size:20px;opacity:.75;margin-top:8px}
+.grid{display:grid;gap:14px}
+.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.box{background:#fff;border-radius:16px;padding:20px}
+.lbl{font-size:13px;opacity:.6}
+.spec{font-size:18px;opacity:.8;margin-top:10px;line-height:1.3}
+.big{font-size:84px;line-height:1;margin:12px 0 6px;display:flex;gap:16px}
+.sw{border-radius:16px;padding:18px;color:#fff;min-height:130px;display:flex;flex-direction:column;justify-content:flex-end;font-size:19px}
+.sw b{font-size:30px}
+.capdemo{border-radius:16px;overflow:hidden;height:260px;background:#222 url(floyd/cozinha.jpg) center 60%/cover;display:flex;align-items:center;justify-content:center}
+.cap{font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:64px;color:#fff;letter-spacing:.01em;text-shadow:0 4px 18px rgba(0,0,0,.7),0 1px 3px rgba(0,0,0,.6)}
+.cap em{font-style:normal;color:var(--ouro)}
+.comps{display:flex;flex-wrap:wrap;gap:22px;align-items:center;background:#33475a url(floyd/cozinha.jpg) center 70%/cover;padding:30px;border-radius:16px}
+.tag{background:var(--navy);color:#fff;font-size:30px;border-radius:12px;padding:8px 22px;text-transform:uppercase;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.tago{background:var(--ouro);color:var(--navy)}
+.stamp{transform:rotate(-4deg);border-radius:14px;background:var(--ouro);padding:12px 28px;text-align:center;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.stamp .t{font-size:66px;color:var(--navy);line-height:1;text-transform:uppercase}
+.stamp .s{font-size:16px;color:var(--navy);margin-top:4px}
+.pin{display:flex;align-items:center;gap:12px;background:var(--navy);color:#fff;border-radius:999px;padding:10px 26px 10px 12px;box-shadow:0 8px 22px rgba(0,0,0,.35);font-size:26px;text-transform:uppercase}
+.pin i{width:34px;height:34px;border-radius:50%;background:var(--ouro);display:block}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;justify-items:center;margin-top:10px}
+.ph{width:324px}.ph .cap2{font-size:18px;text-align:center;margin-top:8px}
+.scr{width:324px;height:576px;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 8px 30px rgba(0,0,0,.25);background:#000}
+.c{position:absolute;left:0;top:0;width:1080px;height:1920px;transform:scale(.3);transform-origin:0 0;overflow:hidden}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,34,.55),rgba(8,20,34,0) 38%,rgba(8,20,34,0) 62%,rgba(8,20,34,.55))}
+.L{position:absolute;left:0;width:1080px;text-align:center;top:1380px}
+.L .cap{font-size:96px}
+.story{position:absolute;left:10px;top:904px;width:210px;height:373px;border-radius:31px;transform:rotate(-4deg);background:#000 url(floyd/rosto2.jpg) center 40%/cover;box-shadow:4px 16px 28px rgba(0,0,0,.5)}
+.grid9{position:absolute;inset:0;pointer-events:none;display:none;background:
+ linear-gradient(90deg,transparent 359px,rgba(255,255,255,.4) 359px 362px,transparent 362px 719px,rgba(255,255,255,.4) 719px 722px,transparent 722px),
+ linear-gradient(180deg,transparent 639px,rgba(255,255,255,.4) 639px 642px,transparent 642px 1279px,rgba(255,255,255,.4) 1279px 1282px,transparent 1282px)}
+.toggle{font-size:18px}
+.note{background:#fff;border-left:6px solid var(--ouro);padding:14px 18px;border-radius:8px;font-size:19px;margin-top:16px;line-height:1.4}
+.alt{background:#fff;border-radius:16px;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;align-items:center}
+</style></head><body><div class="wrap">
+
+<h1 class="os">Corretor Floyd · Jaguaré</h1>
+<div class="sub">Folha de estilo v1 · as 10 mídias de captação da região Jaguaré / Villa-Lobos · o que vai sair no render</div>
+
+<h2 class="bc">1 · Fontes</h2>
+<div class="grid g3">
+ <div class="box"><div class="lbl bc">Títulos · números · CTA · legenda</div>
+  <div class="big os"><span style="color:var(--navy)">Aa</span><span style="color:var(--azul)">Rg</span><span style="color:var(--ouro)">80</span></div>
+  <div class="os" style="font-size:34px;text-transform:uppercase">Jaguaré, 2 dorms</div>
+  <div class="spec">Oswald Bold: a fonte padrão do estúdio. Condensada, cabe número grande no celular sem quebrar linha.</div></div>
+ <div class="box"><div class="lbl bc">Rótulos · etiquetas · mapa</div>
+  <div class="big bc" style="letter-spacing:.1em;font-size:84px"><span style="color:var(--navy)">AB</span><span style="color:var(--azul)">M</span><span style="color:var(--ouro)">7</span></div>
+  <div class="bc" style="font-size:24px">Metrô · Parque · Escola</div>
+  <div class="spec">Barlow Condensed espaçada, só em texto curto (bairro, rótulo, etiqueta).</div></div>
+ <div class="box"><div class="lbl bc">Por que essa dupla</div>
+  <div class="spec" style="font-size:20px;margin-top:4px">O Floyd não tem identidade visual hoje: o perfil é foto de entrega de chave com troféu. Fonte reta e firme passa <b>"especialista, confia em mim"</b>, que é o que a bio dele promete ("Especialista no Minha Casa Minha Vida").<br><br>Serifa vintage (Perdizes) puxaria pra "lifestyle", e não é o lugar dele.</div></div>
+</div>
+
+<h2 class="bc">2 · Cores</h2>
+<div class="grid g3">
+ <div class="sw" style="background:var(--navy)"><b class="os">#0D2238</b>Navy · fundo de card, etiqueta, pino da região</div>
+ <div class="sw" style="background:var(--azul)"><b class="os">#2F6FA8</b>Azul · apoio, mapa, linha do metrô</div>
+ <div class="sw" style="background:var(--ouro);color:var(--navy)"><b class="os">#F2B33D</b>Ouro · CTA, número, palavra-chave da legenda</div>
+</div>
+<div class="spec">De onde veio: o 💙 da bio, a camisa azul-clara dele e o navy + ouro do Atmosfera (o decorado que ele mostra). Texto sempre branco.</div>
+
+<h2 class="bc">3 · Legenda e realce (sem contorno)</h2>
+<div class="capdemo"><div class="cap">cabe no <em>bolso</em></div></div>
+<div class="spec">Oswald Bold em caixa alta, branca, só com sombra (sem contorno). A palavra-chave fica em ouro. Até 14 caracteres por linha, centro em y≈1420, abaixo do rosto.</div>
+
+<h2 class="bc">4 · Peças (só preenchimento, nenhuma borda)</h2>
+<div class="comps">
+ <div class="pin os"><i></i>Jaguaré · Villa-Lobos</div>
+ <div class="tag os">2 dorms</div>
+ <div class="tag tago os">perto do metrô</div>
+ <div class="stamp"><div class="t os">R$ 800</div><div class="s bc">de entrada</div></div>
+</div>
+<div class="spec"><b>Pino da região</b> = o fio da série (no lugar da Esfera): aparece no gancho, no meio e no fim de todas as 10 mídias, pra quem rolar o perfil ver "esse é o cara do Jaguaré". Carimbo = bloco ouro cheio inclinado −4°, sem moldura.</div>
+
+<h2 class="bc">5 · As telas (formato D, 9:16)</h2>
+<label class="toggle"><input type="checkbox" id="g9"> mostrar grade de 9</label>
+<div class="phones">
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(floyd/rosto.jpg)"></div><div class="dim"></div>
+   <div class="pin os" style="position:absolute;left:250px;top:200px;font-size:46px;padding:16px 44px 16px 18px"><i style="width:56px;height:56px"></i>Jaguaré</div>
+   <div class="os" style="position:absolute;left:0;top:320px;width:1080px;text-align:center;font-size:150px;line-height:.95;color:#fff;text-transform:uppercase;text-shadow:0 8px 30px rgba(0,0,0,.55)">Mora<br>de aluguel?</div>
+   <div class="L"><div class="cap">aqui no <em>jaguaré</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">GANCHO · rosto em tela cheia, pino da região, card no topo</div></div>
+
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(floyd/cozinha.jpg)"></div><div class="dim"></div>
+   <div class="stamp" style="position:absolute;left:300px;top:230px;padding:22px 50px"><div class="t os" style="font-size:150px">R$ 800</div><div class="s bc" style="font-size:38px">de entrada</div></div>
+   <div class="story"></div>
+   <div class="pin os" style="position:absolute;left:40px;top:60px;font-size:30px;padding:10px 28px 10px 12px"><i></i>Jaguaré</div>
+   <div class="L"><div class="cap">com <em>r$ 800</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">MEIO · decorado em tela cheia + Story do Floyd à esquerda + pino pequeno</div></div>
+
+ <div class="ph"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(floyd/rosto2.jpg)"></div><div class="dim"></div>
+   <div class="os" style="position:absolute;left:0;top:200px;width:1080px;text-align:center;font-size:100px;color:#fff;text-transform:uppercase;text-shadow:0 6px 24px rgba(0,0,0,.55)">Me chama</div>
+   <div class="os" style="position:absolute;left:170px;top:320px;width:740px;height:170px;background:var(--ouro);color:var(--navy);font-size:120px;border-radius:24px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);text-transform:uppercase;box-shadow:0 12px 30px rgba(0,0,0,.35)">no direct</div>
+   <div class="bc" style="position:absolute;left:0;top:530px;width:1080px;text-align:center;font-size:44px;color:#fff;text-shadow:0 4px 16px rgba(0,0,0,.6)">que eu te passo o seu cenário</div>
+   <div class="L"><div class="cap">o seu <em>cenário</em></div></div><div class="grid9"></div>
+ </div></div><div class="cap2">CTA · fala dele: "me chame aqui que eu te passo o seu cenário"</div></div>
+</div>
+
+<h2 class="bc">6 · Alternativa (se o navy não te pegar)</h2>
+<div class="alt">
+ <div>
+  <div class="os" style="font-size:40px;text-transform:uppercase;color:var(--verde)">Verde Villa-Lobos</div>
+  <div class="spec">Mesmas fontes. Troca navy por verde-parque <b>#1E5B3A</b> e ouro por amarelo <b>#FFD23F</b>. Puxa a região (parque Villa-Lobos), mas some a ligação com o Floyd e com o decorado azul do Atmosfera.<br><br><b>Minha escolha é o navy + ouro.</b> A série vende o Floyd, não o bairro.</div>
+  <div style="display:flex;gap:10px;margin-top:14px"><div class="sw" style="background:var(--verde);min-height:70px;flex:1"><b class="os">#1E5B3A</b></div><div class="sw" style="background:var(--amarelo);color:var(--verde);min-height:70px;flex:1"><b class="os">#FFD23F</b></div></div>
+ </div>
+ <div class="ph" style="justify-self:center"><div class="scr"><div class="c">
+   <div class="bg" style="background-image:url(floyd/cozinha.jpg)"></div><div class="dim" style="background:linear-gradient(180deg,rgba(10,40,24,.55),rgba(10,40,24,0) 38%,rgba(10,40,24,0) 62%,rgba(10,40,24,.55))"></div>
+   <div class="stamp" style="position:absolute;left:300px;top:230px;padding:22px 50px;background:var(--amarelo)"><div class="t os" style="font-size:150px;color:var(--verde)">R$ 800</div><div class="s bc" style="font-size:38px;color:var(--verde)">de entrada</div></div>
+   <div class="story"></div>
+   <div class="pin os" style="position:absolute;left:40px;top:60px;font-size:30px;padding:10px 28px 10px 12px;background:var(--verde)"><i style="background:var(--amarelo)"></i>Jaguaré</div>
+   <div class="L"><div class="cap">com <em style="color:var(--amarelo)">r$ 800</em></div></div>
+ </div></div><div class="cap2">MEIO na versão verde</div></div>
+</div>
+
+<div class="note"><b>R$ 800 de entrada</b>: fala dele no vídeo, confirmado pelo Felipe. "Comenta JAGUARÉ" vai no texto do post, não na tela (ele não fala isso).<br>
+Sem aviso na tela (CRECI etc.): fica com você, como no quadro.</div>
+</div>
+<script>document.getElementById('g9').addEventListener('change',e=>document.querySelectorAll('.grid9').forEach(g=>g.style.display=e.target.checked?'block':'none'));</script>
+</body></html>

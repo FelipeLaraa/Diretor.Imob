@@ -1,0 +1,1 @@
+for n in 1 2; do J=~/Downloads/editonny/2026-11-06-serie/v$n; echo "== v$n $(ffprobe -v error -show_entries format=duration -of csv=p=0 $J/voz.mp3)"; awk 'NF' $J/voz.srt | paste - - - | cut -f2,3 | sed "s/ --> /-/;s/00:00://g"; ls $J/edit; done
