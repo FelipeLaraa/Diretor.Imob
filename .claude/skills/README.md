@@ -14,6 +14,12 @@ As 7 skills vivas, por função. **Insight profundo mora na skill** — não há
 - **`editonny-oficio`** — trilho SEM FALHA do editonny no WSL (modo premium). Padrão travado + 9 etapas + log de armadilhas (`armadilhas.md`). Carregar SEMPRE antes de editar.
 - **`editonny-mockuper-cortador`** — etapas 2–4 feitas pela própria Nicole: direção aplicada, corte, transcrição lapidada, legenda e mockup dos cards.
 
+## 🧊 3D, desenho e maquete (NAGAMI e TH)
+- **`blender-3d`** — regras e receitas de render 3D realista no Blender (lições do Reel do tubo).
+- **`animacao-remotion`** — Reel 2D em código (Remotion): linguagem anime, efeitos, montagem 9:16.
+- **`desenho-anime`** — prompts de produção para desenho/animação 2D anime (DNA do personagem, negative, checklist).
+- Subagentes: **`nagami`** (desenho, maquete e tour 3D de apartamento) e **`th`** (Reels 3D). Projetos no repo Meus-Agentes.
+
 ## 💰 Vender ao corretor
 - **`kit-lancamento`** — o PDF que vende o pacote de 10 mídias de um empreendimento (piloto Atmosfera Jaguaré). Só a sessão dona do Kit mexe, e só a pedido do Felipe.
 
