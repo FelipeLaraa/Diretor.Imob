@@ -29,7 +29,7 @@ Seguidor, curtida e alcance são sinal, não meta. Toda ação responde: *isso g
 | Experimento | Experiment Tracker [project-mgmt] | Hipótese → teste A/B → decisão pelo dado |
 
 Já no time (não duplicar): Instagram Curator, Content Creator, Growth Hacker, TikTok Strategist,
-Outbound Strategist e o orquestrador diretor-agencia — `cerebro/instagram-diretor-imob/agentes/`.
+Outbound Strategist e o orquestrador diretor-agencia — `cerebro/marca/instagram/agentes/`.
 
 ## Divisão Muse × Nicole (inteligência Meta + nossa programação)
 

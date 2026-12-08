@@ -2,7 +2,7 @@
 
 Duas coisas diferentes moram aqui. Não confundir.
 
-**Marca, regras e clientes de referência:** `cerebro/referencia-diretor-imob.md` — ler antes de produzir qualquer peça.
+**Marca, regras e clientes de referência:** `cerebro/marca/referencia-diretor-imob.md` — ler antes de produzir qualquer peça.
 
 ## 1. Referência de vídeo (padrão do formato D)
 Como o vídeo do corretor é montado — medidas, molduras, transições aprovadas.

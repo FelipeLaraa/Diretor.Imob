@@ -114,14 +114,14 @@ Atalho: `/editar` faz tudo abaixo e mostra a ficha do job.
 
 ## 6. Loop com o Muse (briefing → produção → validação)
 
-Spec: `cerebro/especificacao-loop-muse-claude.md`. O git é o canal; não há conversa ao vivo com o Muse.
+Spec: `cerebro/muse/especificacao-loop-muse-claude.md`. O git é o canal; não há conversa ao vivo com o Muse.
 
 **Ao abrir a sessão (antes de qualquer vídeo):** rodar `python3 .claude/tools/briefings.py` na raiz do repo.
 Ele lista briefings `pendente` em `cerebro/briefings/` e recados não integrados em `cerebro/recados-muse/`.
 Formato dos dois: `LEIA-ME.md` de cada pasta.
 
 **Briefing pendente:**
-1. Ler `cerebro/referencia-diretor-imob.md` (régua de marca) e o briefing inteiro.
+1. Ler `cerebro/marca/referencia-diretor-imob.md` (régua de marca) e o briefing inteiro.
 2. Mostrar ao Felipe: objetivo, formato, material, variações, CTA, prazo. **Nada roda sem o ok dele.**
 3. Ok dado: status → `em produção`, preencher `job:`, e rodar o `/editar` com o material do briefing.
    Formato → trilho: **Tour** / **Story** = modo corretor (`modelos/modelo-video-corretor.md`);

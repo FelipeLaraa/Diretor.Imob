@@ -53,6 +53,6 @@ Depois da edição: revisor PASS/HOLD → Muse valida (APROVA / DEVOLVE / CORTA)
 
 - `2026-12-08-post-1-bruto-editado.md` — briefing v2 (90 s) na mesma pasta.
 - Frames conferidos em `post-1-bruto-editado/frames/` — bruto-01 a bruto-12, editado-01 a editado-11.
-- `cerebro/referencia-diretor-imob.md` (v2) §4 — padrões de edição, transição aprovada, 1 efeito por fala, marca da agência × kit do empreendimento.
-- `cerebro/muse-cmo-completo.md` §11 — roteiro passa pelo Felipe antes de qualquer render; tabela de efeitos passa pelo Felipe antes do render.
+- `cerebro/marca/referencia-diretor-imob.md` (v2) §4 — padrões de edição, transição aprovada, 1 efeito por fala, marca da agência × kit do empreendimento.
+- `cerebro/muse/muse-cmo-completo.md` §11 — roteiro passa pelo Felipe antes de qualquer render; tabela de efeitos passa pelo Felipe antes do render.
 - Organograma do time da Nicole — imagem enviada pelo Felipe em 08/12/2026 (6 subagentes, Otimizador novo em 02/12; transcritor: timestamp por frase; editora de execução: etapas 5–9). O `organograma.html` do repo (11/11/2026) é a versão mais antiga — vale a imagem.

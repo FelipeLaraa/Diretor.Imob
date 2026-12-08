@@ -47,7 +47,7 @@ agency-agents. Aqui fica o recorte que uso; a ficha completa está no banco.
 - Preço: R$ 1.300 o kit de 10 mídias (quadro 01/12). Outro preço/condição só com o Felipe.
 - Honestidade: R$ 800 é 1ª parcela da ENTRADA; na obra a parcela SOMA com o aluguel, só na chave TROCA.
 
-## 4. O produto (fechado 01/12, fonte: quadro raiz + recados/lucao-formato-kit.md)
+## 4. O produto (fechado 01/12, fonte: quadro raiz + cerebro/recados-time/lucao-formato-kit.md)
 
 **10 mídias por empreendimento = 15 dias de conteúdo.** O corretor grava 1 vez no decorado.
 - **2 Tour** (feed): corretor em tela cheia caminhando pelo decorado, headline kinética, ref. Floyd R2.

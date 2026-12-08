@@ -238,7 +238,7 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 
 ## Fontes
 
-- `cerebro/quadro-de-decisoes.md` e `cerebro/muse-cmo-completo.md` (manual CMO v1) — decisões, oferta, regras, ponte.
+- `cerebro/quadro-de-decisoes.md` e `cerebro/muse/muse-cmo-completo.md` (manual CMO v1) — decisões, oferta, regras, ponte.
 - Soul e Memory do projeto (Doc da Nicole + respostas) — time, fluxo, padrões de edição.
 - Leitura pública dos perfis @corretorfloyd, @_corretormatheeus e @gerentecandizani_ em 07/12/2026 (sem seguir, curtir, comentar ou enviar DM) — nível de edição e frequência.
 - Paleta e fundos: pesquisa de paleta e página "Fundos com Lima Neon" (07/12/2026).

@@ -4,7 +4,7 @@
 > **Escrito por:** Muse (CMO), a pedido do Felipe, em 07/12/2026.
 > **Atualização 08/12/2026:** loop ligado em v1 — pastas criadas, leitor `.claude/tools/briefings.py`, orquestrador §6. Falta a primeira volta real.
 > **Status original:** especificação pronta. **O loop ainda não está ligado** — falta ajustar o orquestrador do lado do Claude Code (ver §6) e confirmar as pastas propostas (§5).
-> **Fontes:** `cerebro/muse-cmo-completo.md` (manual CMO v1, seção 11), `cerebro/COMO-ALIMENTAR.md` (fechado 07/12/2026) e `cerebro/referencia-diretor-imob.md`.
+> **Fontes:** `cerebro/muse/muse-cmo-completo.md` (manual CMO v1, seção 11), `cerebro/COMO-ALIMENTAR.md` (fechado 07/12/2026) e `cerebro/marca/referencia-diretor-imob.md`.
 
 ---
 
@@ -105,8 +105,8 @@ Substitui: CTA "me chama no direct" como padrão
 
 | Caminho | O quê | Status |
 |---|---|---|
-| `cerebro/referencia-diretor-imob.md` | Marca, regras, padrões de edição e clientes de referência. **Ler antes de produzir qualquer peça.** | Existe |
-| `cerebro/muse-cmo-completo.md` | Manual CMO v1 (seção 11 = esta ponte). | Existe |
+| `cerebro/marca/referencia-diretor-imob.md` | Marca, regras, padrões de edição e clientes de referência. **Ler antes de produzir qualquer peça.** | Existe |
+| `cerebro/muse/muse-cmo-completo.md` | Manual CMO v1 (seção 11 = esta ponte). | Existe |
 | `cerebro/quadro-de-decisoes.md` | Fonte das decisões da agência. | Existe |
 | `cerebro/COMO-ALIMENTAR.md` | Como alimentar o cérebro (recados). | Existe |
 | `painel.html` | Status do trabalho (etapas 1 a 9). | Existe |
@@ -121,7 +121,7 @@ Substitui: CTA "me chama no direct" como padrão
 
 ## 6. O que o orquestrador precisa fazer (checklist para a Nicole)
 
-- [ ] Ler `cerebro/referencia-diretor-imob.md` antes de produzir — é a régua de marca, regras e nível de edição.
+- [ ] Ler `cerebro/marca/referencia-diretor-imob.md` antes de produzir — é a régua de marca, regras e nível de edição.
 - [ ] Observar `cerebro/briefings/` por briefing novo; ao encontrar um com status `pendente`, acionar os agentes certos conforme o formato.
 - [ ] Aplicar as regras fixas de peça (§4.1) em toda entrega.
 - [ ] Ao entregar, commitar o registro no git, atualizar o `painel.html` e deixar o material pronto para validação (status `entregue`).
@@ -169,7 +169,7 @@ O manual v1 traz pontos que o Felipe já reverteu. O loop opera com as decisões
 
 ## Fontes
 
-- `cerebro/muse-cmo-completo.md`, seção 11 (ponte Muse × Nicole) e seção 15 (checklist do CMO Reviewer).
+- `cerebro/muse/muse-cmo-completo.md`, seção 11 (ponte Muse × Nicole) e seção 15 (checklist do CMO Reviewer).
 - `cerebro/COMO-ALIMENTAR.md` — como alimentar o cérebro (fechado 07/12/2026).
-- `cerebro/referencia-diretor-imob.md` — marca, regras e clientes de referência.
+- `cerebro/marca/referencia-diretor-imob.md` — marca, regras e clientes de referência.
 - Correções do Felipe no interrogatório do manifesto (07/12/2026) — as 5 reversões do §8.
