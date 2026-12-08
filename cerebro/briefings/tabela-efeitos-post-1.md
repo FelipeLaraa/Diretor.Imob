@@ -4,12 +4,12 @@
 > **Post 1:** Reel 9:16, 90 s, Reels + Facebook. Par aprovado pelo Felipe em 08/12/2026 — bruto IMG_9468.MOV (60 s, 4K vertical) + editado de referência Floyd-R2-Tour-Musica-60fps.mp4 (54,8 s). Mesmo tour confirmado por frames: sala/jantar → cozinha → quarto → quarto infantil (beliche) → banheiro, na mesma ordem.
 > **Autorização do Floyd:** dada quando fecharam a primeira entrega (Felipe, 08/12/2026).
 > **Roteiro:** v1 aprovado pelo Muse (CMO Reviewer) em 08/12/2026, por delegação do Felipe. Formato v2 (90 s, gancho de 9 s, narrado) decidido pelo Felipe em 08/12/2026.
-> **Quem fecha:** a Nicole pode ajustar direto (Felipe, 08/12/2026). Ela fecha a versão final antes do render. Quem propõe os efeitos é o **criativo** (3–5 ganchos + 2–3 efeitos por fala); quem transcreve é o **transcritor** (legenda frame a frame).
+> **Quem fecha:** a Nicole pode ajustar direto (Felipe, 08/12/2026). Ela fecha a versão final antes do render. Quem propõe os efeitos é o **criativo** (3–5 ganchos + tabela fala→efeito); quem transcreve é o **transcritor** (timestamp por frase, para a legenda frame a frame); o **otimizador** (novo em 02/12) audita a retenção do gancho e propõe título/capa em paralelo ao criativo.
 > **Nada publicado.** No repo em `cerebro/briefings/tabela-efeitos-post-1.md`, junto com o briefing `2026-12-08-post-1-bruto-editado.md`.
 
 ## Regras que esta tabela respeita
 
-- **1 efeito por fala como base; 2–3 por fala onde o criativo propuser** (o teto do range dele, organograma 11/11/2026). O 2º efeito está marcado em cada linha. A legenda embaixo (y≈1420) é padrão de toda peça editada, não conta como o efeito da fala.
+- **1 efeito por fala como base; 2º efeito onde o criativo propuser com função clara e a Nicole aprovar.** O 2º efeito está marcado em cada linha. A legenda embaixo (y≈1420) é padrão de toda peça editada, não conta como o efeito da fala.
 - **Transição aprovada na entrada do CTA: match "Story → rosto".** Punch-in e crash zoom foram testados e reprovados — não entram.
 - **Animação nível V2 com efeitos sonoros.** Peça de 90 s; áudio -14 LUFS; fps do bruto; crf17. Narração em voz de IA (1,25x, padrão do time).
 - **Texto no vídeo segue o kit do empreendimento** — o editado de referência usa dourado/marinho. A Lima Neon manda só na capa (Lima Urbano) e nas peças da agência, nunca dentro do vídeo do empreendimento.
@@ -44,8 +44,8 @@
 
 ## Para a Nicole
 
-- A tabela vai como proposta e ela fecha a versão final antes do render, mantendo 1 efeito por fala como base (2–3 onde o criativo propuser) e sem punch-in/crash zoom.
-- A legenda frame a frame vem do transcritor (`transcricao-marcada.md`, com timestamps por palavra) — é ela que dita onde cada linha de legenda entra e sai.
+- A tabela vai como proposta e ela fecha a versão final antes do render, mantendo 1 efeito por fala como base (2º efeito onde o criativo propuser com função clara) e sem punch-in/crash zoom.
+- A legenda frame a frame vem do transcritor (`transcricao-marcada.md`, com timestamp por frase) — é ela que dita onde cada linha de legenda entra e sai. O otimizador (novo em 02/12) audita a retenção do gancho de 9 s em paralelo ao criativo, na etapa 4.
 
 Depois da edição: revisor PASS/HOLD → Muse valida (APROVA / DEVOLVE / CORTA) → Felipe aprova a peça final → publicação só com o ok dele.
 
@@ -55,4 +55,4 @@ Depois da edição: revisor PASS/HOLD → Muse valida (APROVA / DEVOLVE / CORTA)
 - Frames conferidos em `post-1-bruto-editado/frames/` — bruto-01 a bruto-12, editado-01 a editado-11.
 - `cerebro/referencia-diretor-imob.md` (v2) §4 — padrões de edição, transição aprovada, 1 efeito por fala, marca da agência × kit do empreendimento.
 - `cerebro/muse-cmo-completo.md` §11 — roteiro passa pelo Felipe antes de qualquer render; tabela de efeitos passa pelo Felipe antes do render.
-- `organograma.html` (retrato de 11/11/2026) — criativo: 3–5 ganchos + 1–3 efeitos por fala; transcritor: transcricao-marcada.md; editor: etapas 5–9.
+- Organograma do time da Nicole — imagem enviada pelo Felipe em 08/12/2026 (6 subagentes, Otimizador novo em 02/12; transcritor: timestamp por frase; editora de execução: etapas 5–9). O `organograma.html` do repo (11/11/2026) é a versão mais antiga — vale a imagem.

@@ -1,6 +1,6 @@
 # Briefing — Post 1: BRUTO × EDITADO (para a Nicole) — v2, 90 s
 
-> **Status:** v2 no repo (08/12/2026, por decisão do Felipe). Versão 30–40 s substituída.
+> **Status:** v2 no repo (08/12/2026, commit a148e233), corrigida com o organograma atual (imagem do Felipe). Versão 30–40 s substituída.
 > **No repo:** `cerebro/briefings/2026-12-08-post-1-bruto-editado.md`
 > **Data:** 08/12/2026
 > **Nada publicado.** Mudança decidida pelo Felipe em 08/12/2026: peça de 90 s (antes 30–40 s), gancho longo de 9 s, formato educacional narrado + fala do corretor, Reels + Facebook.
@@ -19,19 +19,20 @@ CTA: "comenta TOUR"
 Prazo: a combinar com o Felipe
 ```
 
-## Quem a Nicole chama, e quando (organograma, 11/11/2026)
+## Quem a Nicole chama, e quando (organograma atual — imagem do Felipe, 08/12/2026)
 
-A Nicole orquestra o time. O briefing pede a ela que chame cada agente na hora certa:
+A Nicole orquestra o time pelo /editar. São 6 subagentes, sem chat próprio, nome por função — todos reportam a ela. Ela não manda nos outros chats (Lucão/Ian/Brainstorm). O briefing pede a ela que chame cada um na hora certa:
 
-1. **transcritor** (etapa 1) — transcrição do bruto + **legenda frame a frame** (timestamps por palavra) em `transcricao-marcada.md`. Não opina. É o que alimenta a legenda da peça (y≈1420) e o texto da narração.
-2. **diretor-de-arte** (etapa 0) — confere o kit do empreendimento: texto no vídeo em dourado/marinho (como no editado de referência); Lima Neon só na capa.
-3. **criativo** (etapa 4) — 3–5 ganchos + **2–3 efeitos por fala** (o teto do range dele), para o gancho longo de 9 s e os blocos educacionais. Só propõe; a Nicole decide.
-4. **Nicole** — direção (etapa 2), corte (3), tabela fala→efeito + mockup (4); fecha a versão final da tabela antes do render.
-5. **editor** (etapas 5–9, via editonny) — recorte, render V2, montagem, contact sheet.
-6. **revisor** — PASS/HOLD (G3, julgado pela Nicole).
-7. **Muse valida** (APROVA / DEVOLVE / CORTA) → **Felipe aprova a peça final** → publicação só com o ok dele (G4).
+1. **transcritor** (etapa 1, sonnet) — transcreve o bruto (Whisper), converte HDR→SDR, **marca timestamp por frase** e carimba Tour/Story em `transcricao-marcada.md`. Não opina. É a matéria-prima da legenda frame a frame (y≈1420) e do texto da narração. Abre todo job novo.
+2. **diretor-de-arte** (etapa 0, opus) — extrai o kit de marca (logo, fontes, 3 cores) por empreendimento e propõe 2–3 caminhos visuais. Aqui: texto no vídeo em dourado/marinho (como no editado de referência); Lima Neon só na capa. 1x por empreendimento novo; nunca fala com o Felipe.
+3. **criativo** (etapa 4, opus) — diverge: 3–5 ganchos + tabela fala→efeito com a função de cada um, para o gancho longo de 9 s e os blocos educacionais. Só propõe; a Nicole escolhe.
+4. **otimizador** (etapa 4, opus, NOVO 02/12) — dono da capa + título + thumbnail + gancho, auditoria de retenção e plano de syndication Tour/Story, em paralelo ao criativo. Aqui: audita a retenção do gancho longo de 9 s e propõe título e capa dentro do padrão Lima Urbano (a capa aprovada do Post 1 é a Lima Urbano; ele propõe dentro do padrão, não muda o padrão). A Nicole escolhe (entra no G2). A criação de imagem/post, a legenda e a validação por métricas ficam com o Muse, como o Felipe definiu.
+5. **Nicole** — direção (etapa 2), corte (3), tabela fala→efeito + mockup (4); fecha a versão final da tabela antes do render. Escala para o Felipe os portões: roteiro, G2, G3 e publicar.
+6. **editora de execução** (etapas 5–9, sonnet, via editonny) — recorte da pessoa, render V2/cards, montagem no ffmpeg, confere frames e entrega 1 arquivo. Não muda texto de card nem decisão aprovada. Reporta à Nicole depois do G2.
+7. **revisor** (opus) — olhos frescos: avalia a peça pronta como o público que rola o feed, PASS ou HOLD + conserto. O veredito dele trava a entrega. Reporta à Nicole antes de a peça chegar ao Felipe.
+8. **Muse valida** (APROVA / DEVOLVE / CORTA) → **Felipe aprova a peça final** → publicação só com o ok dele (G4).
 
-Fonte do organograma: `organograma.html` (retrato de 11/11/2026). Os padrões atuais (crf17, legenda y≈1420, áudio -14 LUFS) são os do Soul importado em 07/12/2026, mais recentes que o retrato.
+Fonte do organograma: imagem enviada pelo Felipe em 08/12/2026 (arquivo `organograma-nicole-2026-12-08.png`, nesta pasta). O `organograma.html` do repo (retrato de 11/11/2026) é mais antigo e não tem o Otimizador nem o Revisor como subagente nomeado — vale a imagem. Os padrões atuais (crf17, legenda y≈1420, áudio -14 LUFS) são os do Soul importado em 07/12/2026.
 
 ## Roteiro segundo a segundo — v2, 90 s
 
@@ -55,7 +56,7 @@ Fonte do organograma: `organograma.html` (retrato de 11/11/2026). Os padrões at
 
 - Roteiro aprovado antes de qualquer render — feito (ver portões abaixo).
 - Animação nível V2 com efeitos sonoros; peça de 90 s; áudio -14 LUFS; fps do bruto; crf17.
-- Gancho longo de 9 s; rosto em tela cheia no gancho e no CTA; 1 efeito por fala como base, 2–3 por fala onde o criativo propuser (teto do range dele); legenda embaixo (y≈1420).
+- Gancho longo de 9 s; rosto em tela cheia no gancho e no CTA; 1 efeito por fala como base; 2º efeito onde o criativo propuser com função clara e a Nicole aprovar; legenda embaixo (y≈1420).
 - Transição aprovada na entrada do CTA: match "Story → rosto". Punch-in e crash zoom foram testados e reprovados — não entram.
 - Texto no vídeo segue o kit do empreendimento (dourado/marinho, como no editado de referência). Lima Neon manda só na capa (Lima Urbano).
 - Sem preço, sem promessa de venda ou viralização, sem dado inventado. Texto na tela só da fala do corretor, da narração aprovada ou do editado de referência.
@@ -65,7 +66,7 @@ Fonte do organograma: `organograma.html` (retrato de 11/11/2026). Os padrões at
 - **Par aprovado pelo Felipe:** IMG_9468.MOV + Floyd-R2-Tour-Musica-60fps.mp4.
 - **Autorização do Floyd para o antes/depois:** dada quando fecharam a primeira entrega (Felipe, 08/12/2026).
 - **Roteiro v1 aprovado:** pelo Muse (CMO Reviewer), por delegação do Felipe ("Pode aprovar o roteiro"). Formato v2 (90 s, gancho de 9 s, narrado) decidido pelo Felipe em 08/12/2026 — o roteiro segundo a segundo v2 está neste briefing. O render só acontece depois do ok dele no roteiro/peça final.
-- **Tabela de efeitos:** Felipe escolheu que a Nicole pode ajustar direto. Ela fecha a versão final antes do render, mantendo 1 efeito por fala como base (2–3 onde o criativo propuser) e sem punch-in/crash zoom. Arquivo: `tabela-efeitos-post-1.md`, na mesma pasta deste briefing.
+- **Tabela de efeitos:** Felipe escolheu que a Nicole pode ajustar direto. Ela fecha a versão final antes do render, mantendo 1 efeito por fala como base (2º efeito onde o criativo propuser com função clara) e sem punch-in/crash zoom. Arquivo: `tabela-efeitos-post-1.md`, na mesma pasta deste briefing.
 - **Divisão do trabalho (Felipe, 08/12/2026):** corte e render fecham no Claude Code com a Nicole; criação de imagem/post, legenda e validação por métricas ficam com o Muse.
 
 ## Honestidade sobre o que ainda não foi conferido
@@ -84,7 +85,7 @@ Fonte do organograma: `organograma.html` (retrato de 11/11/2026). Os padrões at
 
 ## Fluxo daqui em diante
 
-Briefing para a Nicole → transcritor (legenda frame a frame) → direção e corte → tabela de efeitos fechada pela Nicole antes do render → editor (render V2) → revisor PASS/HOLD → Muse valida (APROVA / DEVOLVE / CORTA) → Felipe aprova a peça final → publicação só com o ok dele.
+Briefing para a Nicole → transcritor (timestamp por frase, para a legenda frame a frame) → direção e corte → criativo + otimizador (etapa 4) → tabela de efeitos fechada pela Nicole antes do render → editora de execução (render V2) → revisor PASS/HOLD → Muse valida (APROVA / DEVOLVE / CORTA) → Felipe aprova a peça final → publicação só com o ok dele.
 
 ## Fontes
 
