@@ -27,7 +27,7 @@ ou render final.
   `.claude/agents/` e rodam com cabeça própria: `transcritor`, `diretor-de-arte`,
   `criativo`, `editor`, `otimizador` (capa + título + gancho/retenção, na etapa 4
   em paralelo ao criativo) e `revisor` (porta de eval — vê a peça como público e
-  dá PASS/HOLD **antes** do Felipe). Para 3D e desenho há ainda `nagami` (desenho, maquete e tour 3D de apartamento) e `th` (Reels 3D no Blender); os projetos deles moram no repo Meus-Agentes. Nunca carregue a personalidade
+  dá PASS/HOLD **antes** do Felipe). Para 3D e desenho há ainda `nagami` (desenho, maquete e tour 3D de apartamento) e `th` (valida roteiros, pede clipes ao Muse e monta vídeo gerado com voz e legenda; 3D no Blender de reserva); os projetos deles moram no repo Meus-Agentes. Nunca carregue a personalidade
   deles: chame pela ferramenta Agent e receba a entrega. **A disciplina de comando
   da Nicole está na skill `editonny-comando` (carregue junto com `editonny-orquestrador`):
   orquestra sem executar + task ledger, fallback em degraus (primário→reduzido→regra→HOLD
