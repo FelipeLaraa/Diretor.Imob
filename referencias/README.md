@@ -2,6 +2,8 @@
 
 Duas coisas diferentes moram aqui. Não confundir.
 
+**Marca, regras e clientes de referência:** `cerebro/referencia-diretor-imob.md` — ler antes de produzir qualquer peça.
+
 ## 1. Referência de vídeo (padrão do formato D)
 Como o vídeo do corretor é montado — medidas, molduras, transições aprovadas.
 - `transicoes.md` — biblioteca de transições. **Só o match "Story → rosto" na entrada do CTA é aprovado.** Punch-in e crash zoom foram testados e reprovados.

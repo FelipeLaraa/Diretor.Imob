@@ -3,7 +3,7 @@
 > **Para quem é:** Nicole e todos os agentes do time (edição, roteiro, arte, criativo, Instagram).
 > **Para que serve:** arquivo único de referência antes de produzir qualquer peça. Se este arquivo e outro documento do repo divergirem, vale o `cerebro/quadro-de-decisoes.md`; se ainda houver dúvida, quem decide é o Felipe.
 > **Autoridade:** Felipe decide e aprova tudo — roteiro, peça final, publicação, preço e marca. Nenhum agente publica, envia, promete preço/prazo ou fala com cliente sem o ok explícito dele.
-> **Atualizado em:** 07/12/2026. Mudanças entram por recado (ver §7); só a organizadora escreve no quadro.
+> **Versão 2 — 07/12/2026.** Histórico de mudanças no fim do arquivo (§9). Mudanças entram por recado (ver §8); só a organizadora escreve no quadro.
 
 ---
 
@@ -36,6 +36,8 @@
 - **Lima válido: `#C6FF4A`.** `#D4F542` foi descartado pelo Felipe e não existe no repositório. Nunca usar.
 - **Sem logo oficial ainda.** Não há CNPJ nem nome jurídico (não há empresa formal ainda).
 - **Rosto:** o líder (Felipe) ou o logo da empresa.
+- **Marca da agência × kit do empreendimento:** o vídeo de cada empreendimento usa o kit de marca **do empreendimento**, não a Lima Neon. A Lima Neon é a marca da agência (@diretor.imob). Kits de marca já existentes: Atmosfera Jaguaré, Parque das Perdizes, Floyd Jaguaré e Matheus. Na dúvida: o kit do empreendimento manda no vídeo; a Lima Neon manda nas peças da agência.
+- **Referências técnicas:** antes de produzir, ler `referencias/README.md` — transições aprovadas e reprovadas, medidas e estilos de animação (ver §5).
 
 ---
 
@@ -61,10 +63,51 @@
 - Roteiro passa pelo Felipe **antes de qualquer render**. Animação nível V2 com efeitos sonoros.
 - Formatos do manual: Antes/depois, "A Conta" (animado), Tour, Story, estático.
 - **Ferramentas:** editonny + ffmpeg + HyperFrames no WSL, faster-whisper large-v3-turbo, edge-tts, Drive IA DE EDIÇÃO, GitHub como conhecimento.
+- **Transição aprovada na entrada do CTA:** match "Story → rosto". Punch-in e crash zoom foram testados e reprovados — não usar.
+- **Estilos de animação:** escolher pelo tipo de informação — blueprint, caption-news, telestrator, transit-map ou white-model (`referencias/estilos-lemo/`, pacote externo licenciado; não republicar o pacote).
+- **Medida do Story do corretor:** 210×373, −4°, sombra, à esquerda y≈904–1300. O Story vai **sem** moldura de celular.
+
+### Checklist antes de enviar para validação (auto-revisão)
+
+- Gancho nos 3 primeiros segundos, com o rosto em tela cheia; rosto em tela cheia de novo no CTA.
+- 1 efeito por fala; legenda embaixo (y≈1420); áudio -14 LUFS; voz IA a 1,25x; peça de 30 a 40 s; fps do bruto; crf17.
+- Marca certa: Lima Neon na peça da agência, kit do empreendimento no vídeo dele.
+- Transição aprovada ("Story → rosto"); nada de punch-in ou crash zoom.
+- Lima entre 5–10%, nunca como fundo; texto preto sobre lima, creme sobre preto.
+- Fato só da fala do corretor; antes/depois só com autorização escrita.
+- Parece um salto visível em relação ao nível atual do corretor? Se não, não está pronta.
 
 ---
 
-## 5. Clientes de referência — o nível que o Kit precisa superar
+## 5. Referências técnicas e visuais — o que já existe
+
+### No repo (`referencias/`)
+
+- `referencias/README.md` — índice das referências técnicas. Ler antes de produzir.
+- `referencias/transicoes.md` — biblioteca de transições. Só o match "Story → rosto" na entrada do CTA é aprovado; punch-in e crash zoom foram testados e reprovados.
+- `referencias/tamanho-story.html` — medida do Story do corretor (210×373, −4°, sombra, à esquerda y≈904–1300).
+- `referencias/molduras-celular.html` — referência de moldura (lembrete: o Story vai sem moldura de celular).
+- `referencias/estilos-lemo/` — pacote externo licenciado (tem LICENSE próprio), 5 estilos: blueprint, caption-news, telestrator, transit-map, white-model. A animação escolhe o estilo pelo tipo de informação. Não republicar o pacote.
+
+### Âncoras visuais — as 3 capas de referência
+
+As 3 capas 9:16 foram geradas em 07/12/2026 como exploração de paleta, **antes** de o sistema Lima Neon ser aprovado. Só uma delas segue o sistema atual:
+
+- **Lima Urbano — a certa.** Fundo preto, "O tour que ninguém assiste até o fim" em branco com "assiste até o fim" em lima, antes/depois com divisória em lima, selos "BRUTO" (contorno lima) e "EDITADO" (lima com texto preto), botão "Ver antes / depois" em lima com texto preto. **É o padrão a seguir.**
+- **Imobiliário Premium — exploração, não usar como padrão.** Fundo marinho com dourado no botão e nos selos. O marinho existe no sistema só como fundo de case de construtora; o dourado não existe na paleta.
+- **Conversão Direta — exploração, não usar como padrão.** Fundo preto, mas botão e "EDITADO" em laranja. O laranja não existe na paleta.
+
+Arquivos (fora do repo — o repo não guarda imagens): `workspace/imagine_media/` — `media-generation-slide-lima-urbano-0-5fcb7e18-79ef-4838-a53b-6bd55a0fc236.webp`, `media-generation-slide-imobiliario-premium-0-337cb62d-e90e-43ef-b7e7-e2efded8be7e.webp`, `media-generation-slide-conversao-direta-0-636b0d0a-7876-413f-a622-a1758febfec8.webp`.
+
+### Reels de referência (para assistir)
+
+- Floyd — tour no decorado de 20/11/2026 (55s, voz dele, texto na tela): https://www.instagram.com/corretorfloyd/reels/
+- Matheus — animado "A Conta" de 02/12/2026 (CTA "COMENTA NATAL"): https://www.instagram.com/_corretormatheeus/ (aba Reels)
+- Candizani — vídeo de ranking de setembro/2026 (abertura em CGI, dragão preto/dourado): https://www.instagram.com/gerentecandizani_/ (aba Reels)
+
+---
+
+## 6. Clientes de referência — o nível que o Kit precisa superar
 
 Estes são os corretores que valem como referência. O Kit precisa ser **visivelmente melhor** que o nível atual deles. Se a peça final não parecer um salto, não está pronta.
 
@@ -99,9 +142,15 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 - A frequência é o maior buraco dos três — e o calendário de 15 dias do Kit é o diferencial.
 - A prova do Kit é o antes/depois com o nível atual deles como "antes".
 
+### O que NÃO copiar de cada um
+
+- **Floyd:** não copiar o texto estático na tela no lugar de legenda e ritmo, nem a promo sem 3D ou planta animada.
+- **Matheus:** não copiar a frequência inconsistente nem o educativo de baixo engajamento como formato principal. Humor engaja, mas não é o produto.
+- **Candizani:** não copiar a ausência de tour. Resultado de equipe engaja, mas não vende imóvel — o Kit é vídeo de imóvel.
+
 ---
 
-## 6. O que NÃO fazer
+## 7. O que NÃO fazer
 
 - Não vender Kit Captação — **não existe**.
 - Não prometer postar/divulgar no perfil do corretor — pulado por agora.
@@ -110,10 +159,12 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 - Não usar antes/depois sem autorização escrita do corretor.
 - Não tratar seguidor como meta — a meta é direct qualificado.
 - Não usar `#D4F542`, "Lima Neon" como nome da empresa, nem `@limaneon.imob`.
+- Não usar punch-in nem crash zoom — testados e reprovados.
+- Não usar a marca da agência no vídeo do empreendimento no lugar do kit dele.
 
 ---
 
-## 7. Ponte Muse × Nicole (resumo da seção 11 do manual CMO)
+## 8. Ponte Muse × Nicole (resumo da seção 11 do manual CMO)
 
 - **Muse (CMO)** decide o teste e o calendário, escreve o briefing, valida o material (aprova, devolve ou corta) e escreve o recado com o resultado. Publica só com ok do Felipe e mede.
 - **Nicole e o time** produzem o criativo, geram variações em lote e montam página/painel.
@@ -123,9 +174,18 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 
 ---
 
+## 9. Histórico de mudanças
+
+- **v1 — 07/12/2026:** criação (marca, regras, padrões de edição, 3 clientes de referência, ponte Muse × Nicole).
+- **v2 — 07/12/2026:** liga o arquivo às referências técnicas do repo (transições, medidas, estilos-lemo); âncoras visuais (3 capas — só a Lima Urbano é o padrão — e Reels de referência); "o que não copiar" de cada corretor; distinção marca da agência × kit do empreendimento; checklist de auto-revisão; histórico de mudanças. Aprovado pelo Felipe em 07/12/2026.
+
+---
+
 ## Fontes
 
 - `cerebro/quadro-de-decisoes.md` e `cerebro/muse-cmo-completo.md` (manual CMO v1) — decisões, oferta, regras, ponte.
 - Soul e Memory do projeto (Doc da Nicole + respostas) — time, fluxo, padrões de edição.
 - Leitura pública dos perfis @corretorfloyd, @_corretormatheeus e @gerentecandizani_ em 07/12/2026 (sem seguir, curtir, comentar ou enviar DM) — nível de edição e frequência.
 - Paleta e fundos: pesquisa de paleta e página "Fundos com Lima Neon" (07/12/2026).
+- `referencias/README.md`, `referencias/transicoes.md` e `referencias/estilos-lemo/` — referências técnicas e estilos (lidos no repo em 07/12/2026).
+- As 3 capas de referência (`workspace/imagine_media/`, 07/12/2026) — lidas uma a uma; só a Lima Urbano segue o sistema aprovado.
