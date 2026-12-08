@@ -38,6 +38,9 @@ ou render final.
   vídeo; o `/editar` atualiza). Mapa da equipe: `organograma.html`. Subagente é
   chamado pela função, sem nome de pessoa.
 
+**Loop com o Muse:** ao abrir a sessão, rodar `python3 .claude/tools/briefings.py`. Briefing `pendente`
+ou recado do Muse não integrado → seguir a seção 6 do `editonny-orquestrador`.
+
 ## Como editar aqui (o motor editonny mora no WSL)
 
 O editonny está instalado no **WSL2 / Ubuntu** deste PC (não no Windows nativo).
