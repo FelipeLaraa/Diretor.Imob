@@ -3,23 +3,51 @@
 > **Para quem é:** Nicole e todos os agentes do time (edição, roteiro, arte, criativo, Instagram).
 > **Para que serve:** arquivo único de referência antes de produzir qualquer peça. Se este arquivo e outro documento do repo divergirem, vale o `cerebro/quadro-de-decisoes.md`; se ainda houver dúvida, quem decide é o Felipe.
 > **Autoridade:** Felipe decide e aprova tudo — roteiro, peça final, publicação, preço e marca. Nenhum agente publica, envia, promete preço/prazo ou fala com cliente sem o ok explícito dele.
-> **Versão 2 — 07/12/2026.** Histórico de mudanças no fim do arquivo (§9). Mudanças entram por recado (ver §8); só a organizadora escreve no quadro.
+> **Versão 3 — 08/12/2026, no repo por decisão do Felipe.** Histórico de mudanças no fim do arquivo (§9). Mudanças entram por recado (ver §8); só a organizadora escreve no quadro. Ajustes em alguns pontos a fazer pela Nicole via Claude, a pedido do Felipe.
 
 ---
 
 ## 1. Quem somos e o que vendemos
 
-- **O que é:** estúdio de vídeo imobiliário. Corretores e construtoras buscam a gente para o vídeo do imóvel — não só edição avulsa, e vários vídeos ao mesmo tempo.
-- **Cliente:** corretor de lançamento/primeiro imóvel que já grava no celular mas posta mal, sem tempo nem conhecimento para editar, precisando vender o imóvel esta semana. Do lado da construtora: gerente de incorporadora.
-- **Quem decide:** corretor, gerente e supervisor decidem juntos. A conversa de venda é com o trio, não só com o corretor.
-- **Oferta (única à venda): Kit Lançamento** — 10 mídias por empreendimento (2 Tour + 2 Story da mesma gravação + 6 animados), R$ 1.300 (~R$ 130/mídia), calendário de 15 dias.
-- **O que inclui:** gravação presencial feita pela nossa equipe, edição, 3D e planta animada como peça central, conteúdo pronto para o corretor postar.
+- **O que é:** estúdio de vídeo imobiliário. Corretores e construtoras buscam a gente para o vídeo do imóvel ou planta 3D animada — não só edição avulsa, e vários vídeos ao mesmo tempo.
+- **Cliente:** são alguns tipos 
+
+(felipe disse) 
+
+(- 1 corretor de lançamento que já gravam no celular mas edital mal, sem tempo nem conhecimento para editar mas precisando vender imovel essa semana. 
+- 2 pessoas procurando primeiro imóvel que vao ser pegas pelo trafego e vamos indicar aos corretores 
+- 3 incoporadoras /construtoras que procuram plantas vivas em 3D para demonstracao do que ainda nao esta disponivel como decorado, que desejam entregar experiência 3D animada com movimento ainda no atendimento. 
+- 4 Gerentes que procuram refazer seu material de ensino para novos corretores, gerentes que precisam de um social media pra gravar conteudos de video, por exemplo videos para contratar novos corretores, videos para pedir indicação dos clientes ou ate mesmo videos que vao usar no C2S. 
+- **Quem decide:** corretor, gerente e supervisor decidem separados.) 
+
+- **Ofertas: 
+
+Kit Lançamento1 ** — 10 mídias pra 1 corretor 
+- (2 Tour + 2 Story da mesma gravação + 6 animados), R$ 1.000 (~R$ 130/mídia), sujestãi de post no calendário de 15 dias.
+- **O que inclui:** gravação presencial feita pela nossa equipe, edição 3D, motion graphics e letters
 - **O que NÃO inclui por agora:** postar e divulgar no perfil do corretor. Essa parte está pulada por decisão do Felipe.
-- **Chegada:** por indicação. **Sem vídeo grátis.** A prova é trabalho já entregue, mostrado só com autorização escrita do corretor.
-- **Meta:** 10 corretores pagantes em 60 dias. **Estrela-guia:** 15 directs qualificados por semana. Seguidor e alcance são sinal, não meta.
-- **Frase de posicionamento (histórica, em revisão):** "Cuidamos do vídeo do seu imóvel do roteiro à publicação — você grava, a gente edita, posta e divulga." Está desatualizada: o modelo mudou (gravamos presencial, inserimos 3D e planta animada, entregamos conteúdo pronto para o corretor postar). Não usar como frase oficial até revisão.
+- **Chegada:** por indicação ou **com Iscas de vídeo grátis.** 
+
+A prova é trabalho já entregue, mostrado em nosso feed.
+- **Meta:** 10 corretores pagantes em 60 dias. **Estrela-guia:** directs qualificados por semana. 
+
+Seguidor e alcance são sinal, não meta.
+
+- **Frase de posicionamento (histórica, em revisão):** "Cuidamos do vídeo do seu imóvel do roteiro à publicação — você grava, a gente edita, posta e te ajuda a divulgar.
+
+(felipe disse)
+(Kit lancamento 2 com planta + pacote de videos 
+- Planta animada como peça central, conteúdo pronto para o supervisor ou gerente comprar. 
+
+- até o momento, sugestão de monitorar a venda do imóvel ou quantidade de vezes que a planta foi demonstrada/utilizada para gerar valor de retorno para a nossa empresa 
+
+- + videos de contratacao, indicacao 
+- opcao de refazer material de onboarding )
+
+
 - **Bio (direção aprovada, texto exato pendente):** primeira linha falando direto com o corretor, na linha de "Corretor sem tempo pra editar?". Nada publicado no Instagram.
-- **Isca digital:** guia "Tour que Vende" (PDF) + diagnóstico privado e gratuito do tour do corretor, pelo direct com a palavra **TOUR**. CTA de palavra-chave. A isca é conteúdo, não produto: **nunca vídeo editado grátis**.
+
+- **Isca digital:** guia "Tour que Vende" (PDF) + diagnóstico privado e gratuito do tour do corretor, pelo direct com a palavra **TOUR**. CTA de palavra-chave. A isca é conteúdo, não produto: **as vezes vídeo editado grátis**.
 
 ---
 
@@ -44,15 +72,14 @@
 ## 3. Regras inegociáveis
 
 1. **Nada é publicado, enviado ou gasto sem o "ok" explícito do Felipe.**
-2. **Sem número, depoimento ou urgência inventada.** "Últimas unidades" só com dado. Nunca prometer viralizar nem resultado de venda; dizer "melhora a chance" e medir antes e depois.
-3. **Antes/depois só com autorização por escrito do corretor.** Abordagem ao corretor sempre privada e elogiosa.
+2. ** números e depoimentos que ajudem a vender nosso trabalho, garantindo ROI minimo .** "Últimas unidades" só se o felipe disser. demonstrar viralizaçao e o resultado de venda a partir dos dados que a internet ja nos traz ; reforçar que "melhora a chance".
+3. **Antes/depois só pra postar em nosso feed, sem necessidade de fazer por padrão .** Abordagem ao corretor sempre privada e elogiosa.
 4. **Sem anúncio em grupo de WhatsApp.** Máx. 3 toques por pessoa e ~20 DMs novas por dia.
-5. **Fato do empreendimento só da fala do corretor.** A gente não inventa característica do imóvel.
-6. **Linguagem do público:** "cabe no bolso", "troca, não soma"; sem siglas; nunca "dinheiro perdido no aluguel".
-7. **Conteúdo de terceiro só com direito de uso.**
-8. **Nunca contratar agência para um canal que a gente ainda não provou sozinho.**
-9. **Toda decisão nova vira recado; só a organizadora escreve no quadro.**
-10. **Qualidade antes de velocidade.** Fato só da fala do corretor; honestidade acima de tudo.
+5. **Fato do empreendimento só da fala do corretor.** A gente não inventa característica do imóvel mas aceita sugestão do que inserir num video extra, pra trazer insight ao corretor.
+6. **Linguagem do público:** "cabe no bolso", "troca alguel, não soma duas parcelas, aprovamos até nome sujo, apenas R& 800,00 de entrada, "dinheiro perdido no aluguel"; sem siglas ou características/adjetivos juridicos;
+7. **Conteúdo de terceiro se for necessário .**
+8. **Toda decisão nova vira recado; só a organizadora escreve no quadro.**
+10. **Qualidade antes de velocidade.** reforçar os fatos da fala do corretor; honestidade acima de tudo.
 
 ---
 
@@ -67,15 +94,43 @@
 - **Estilos de animação:** escolher pelo tipo de informação — blueprint, caption-news, telestrator, transit-map ou white-model (`referencias/estilos-lemo/`, pacote externo licenciado; não republicar o pacote).
 - **Medida do Story do corretor:** 210×373, −4°, sombra, à esquerda y≈904–1300. O Story vai **sem** moldura de celular.
 
+(felipe disse) 
+crie um padrao para entregarmos esse modelo caso seja necesario tambem 
+-  **90 segundos, educacional e narrado + fala do corretor**, para Reels e Facebook no mesmo arquivo 9:16, com **gancho longo de 9 segundos**. Formato aprovado pelo Felipe em 08/12/2026, registrado no briefing v2 em `cerebro/briefings/`.
+- É uma exceção para peça educacional, **não é o novo padrão de toda peça**: o padrão continua 30–40s com gancho de 3s. Outra peça longa só com aprovação do Felipe.
+- O render da v2 só acontece depois do ok do Felipe no roteiro v2 e na peça final (a aprovação delegada ao CMO valia para o roteiro v1).
+
+
+### Exceção — peça educacional longa (Post 1 v2)
+
+- O Post 1 virou **90 segundos, educacional e narrado + fala do corretor**, para Reels e Facebook no mesmo arquivo 9:16, com **gancho longo de 9 segundos**. Formato aprovado pelo Felipe em 08/12/2026, registrado no briefing v2 em `cerebro/briefings/`.
+- É uma exceção para peça educacional, **não é o novo padrão de toda peça**: o padrão continua 30–40s com gancho de 3s. Outra peça longa só com aprovação do Felipe.
+- O render da v2 só acontece depois do ok do Felipe no roteiro v2 e na peça final (a aprovação delegada ao CMO valia para o roteiro v1).
+
+### Padrão de motion — vinheta, transição e fechamento (peças da agência)
+
+Todo vídeo do @diretor.imob abre, vira e fecha do mesmo jeito. São 3 peças fixas, em Lima Neon controlado, 9:16 vertical, ~10 segundos cada — criadas pelo Muse a partir de imagem/ideia; a ideia do padrão foi aprovada pelo Felipe em 08/12/2026 e as peças entram como padrão com a aprovação desta v3:
+
+1. **Vinheta de abertura** — o @diretor.imob entrando, linha lima riscando a tela. Abre todo Reel da agência.
+2. **Transição BRUTO × EDITADO** — a virada do bruto para o editado, com a linha lima varrendo a tela. É a assinatura do antes/depois; a mesma do Post 1.
+3. **Fechamento** — "Mesmo vídeo. Outra percepção." + botão "Comenta TOUR". Fecha todo vídeo da agência com o CTA de palavra-chave.
+
+- **Capa animada Lima Urbano** — versão animada da capa do Post 1 (~10s): título entra, divisória BRUTO × EDITADO risca o meio, botão "Ver antes / depois" aparece no fim. É a abertura do Post 1, não uma 4ª peça do padrão.
+- **Quem coloca dentro do vídeo é a editora de execução, no render.** O Muse gera o clipe animado; não reedita vídeo já exportado quadro a quadro.
+- **As transições de dentro do vídeo** (uma por fala) continuam na tabela de efeitos, com o criativo e o otimizador — o padrão de motion não substitui a tabela.
+- **Só nas peças da agência.** O vídeo do empreendimento usa o kit dele; as peças de motion são marca @diretor.imob e não vão no lugar do kit do empreendimento.
+- **Arquivos (fora do repo — o repo não guarda vídeo):** `workspace/imagine_media/` — `media-generation-vinheta-diretor-imob-0-958fce72-1a5b-4505-bf93-5f156d901c50.mp4`, `media-generation-transicao-bruto-editado-0-43558847-5f3e-4521-a09d-40a51fb3f711.mp4`, `media-generation-fechamento-tour-0-5dd118a4-af36-4e6c-88b2-cc228dca8c70.mp4` e `media-generation-capa-lima-urbano-animada-0-099d2472-4933-4d41-ac9c-ee0452f17133.mp4` (as 3 peças 720×1280; a capa animada 704×1248; todas ~10s, 24fps).
+
 ### Checklist antes de enviar para validação (auto-revisão)
 
-- Gancho nos 3 primeiros segundos, com o rosto em tela cheia; rosto em tela cheia de novo no CTA.
-- 1 efeito por fala; legenda embaixo (y≈1420); áudio -14 LUFS; voz IA a 1,25x; peça de 30 a 40 s; fps do bruto; crf17.
+- Gancho nos 3 primeiros segundos, com o rosto em tela cheia; rosto em tela cheia de novo no CTA. (Exceção: peça educacional longa aprovada, gancho de 9s — ver acima.)
+- 1 efeito por fala; legenda embaixo (y≈1420); áudio -14 LUFS; voz IA a 1,25x; peça de 30 a 40 s (ou 90s, se for a exceção educacional aprovada); fps do bruto; crf17.
 - Marca certa: Lima Neon na peça da agência, kit do empreendimento no vídeo dele.
 - Transição aprovada ("Story → rosto"); nada de punch-in ou crash zoom.
 - Lima entre 5–10%, nunca como fundo; texto preto sobre lima, creme sobre preto.
 - Fato só da fala do corretor; antes/depois só com autorização escrita.
 - Parece um salto visível em relação ao nível atual do corretor? Se não, não está pronta.
+- Peça da agência: abre com a vinheta, vira com a transição BRUTO × EDITADO onde houver antes/depois, fecha com "Mesmo vídeo. Outra percepção." + "Comenta TOUR".
 
 ---
 
@@ -101,9 +156,10 @@ Arquivos (fora do repo — o repo não guarda imagens): `workspace/imagine_media
 
 ### Reels de referência (para assistir)
 
-- Floyd — tour no decorado de 20/11/2026 (55s, voz dele, texto na tela): https://www.instagram.com/corretorfloyd/reels/
-- Matheus — animado "A Conta" de 02/12/2026 (CTA "COMENTA NATAL"): https://www.instagram.com/_corretormatheeus/ (aba Reels)
-- Candizani — vídeo de ranking de setembro/2026 (abertura em CGI, dragão preto/dourado): https://www.instagram.com/gerentecandizani_/ (aba Reels)
+- Floyd — tour no decorado de 20/11/2026 (55s, voz dele, texto na tela): https://www.instagram.com/corretorfloyd/reels/ para referencia de motion graphics e letras 3D com legendas 
+- Matheus — para videos animado "A Conta" de 02/12/2026 (CTA "COMENTA NATAL"): https://www.instagram.com/_corretormatheeus/ (aba Reels)
+- Candizani para gerentes — vídeo de ranking de setembro/2026 (abertura em CGI, dragão preto/dourado): https://www.instagram.com/gerentecandizani_/ (aba Reels)
+- para incorporadoras - precisa de uma referencia 
 
 ---
 
@@ -154,23 +210,21 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 
 - Não vender Kit Captação — **não existe**.
 - Não prometer postar/divulgar no perfil do corretor — pulado por agora.
-- Não oferecer vídeo grátis, nem como amostra, nem como garantia.
-- Não inventar número, depoimento, urgência ou característica do imóvel.
-- Não usar antes/depois sem autorização escrita do corretor.
 - Não tratar seguidor como meta — a meta é direct qualificado.
 - Não usar `#D4F542`, "Lima Neon" como nome da empresa, nem `@limaneon.imob`.
 - Não usar punch-in nem crash zoom — testados e reprovados.
 - Não usar a marca da agência no vídeo do empreendimento no lugar do kit dele.
+- Não tratar a exceção educacional de 90s como novo padrão — peça longa como sugestao .
 
 ---
 
-## 8. Ponte Muse × Nicole (resumo da seção 11 do manual CMO)
+## 8. Ponte CMUSE × Nicole (resumo da seção 11 do manual CMO)
 
-- **Muse (CMO)** decide o teste e o calendário, escreve o briefing, valida o material (aprova, devolve ou corta) e escreve o recado com o resultado. Publica só com ok do Felipe e mede.
+- **CMUSE (CMO)** decide o teste e o calendário, escreve o briefing, valida o material (aprova, devolve ou corta) e escreve o recado com o resultado. Publica só com ok do Felipe e mede.
 - **Nicole e o time** produzem o criativo, geram variações em lote e montam página/painel.
 - **Briefing (modelo fixo):** objetivo · público · hipótese do teste · formato · material · variações pedidas · CTA · prazo.
 - **Recado (modelo fixo, em `cerebro/COMO-ALIMENTAR.md`):** decisão (uma frase) · data · quem decidiu (Felipe) · por quê (com o número do teste) · substitui (decisão antiga, se houver).
-- A organizadora integra o recado no quadro (decisão que muda troca a linha, não soma) e envia para o GitHub; o Muse relê.
+- A organizadora integra o recado no quadro (decisão que muda troca a linha, não soma) e envia para o GitHub; o CMUSE relê.
 
 ---
 
@@ -178,6 +232,7 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 
 - **v1 — 07/12/2026:** criação (marca, regras, padrões de edição, 3 clientes de referência, ponte Muse × Nicole).
 - **v2 — 07/12/2026:** liga o arquivo às referências técnicas do repo (transições, medidas, estilos-lemo); âncoras visuais (3 capas — só a Lima Urbano é o padrão — e Reels de referência); "o que não copiar" de cada corretor; distinção marca da agência × kit do empreendimento; checklist de auto-revisão; histórico de mudanças. Aprovado pelo Felipe em 07/12/2026.
+- **v3 — 08/12/2026, no repo por decisão do Felipe:** padrão de motion (vinheta, transição BRUTO × EDITADO e fechamento com CTA TOUR) como peças fixas da agência; capa animada Lima Urbano como abertura do Post 1; exceção da peça educacional longa (Post 1 v2, 90s, gancho de 9s) registrada para não conflitar com o padrão de 30–40s; checklist com o fechamento de motion. Ajustes em alguns pontos a fazer pela Nicole via Claude, a pedido do Felipe. O CMO passa a se chamar CMUSE (decisão do Felipe, 08/12/2026).
 
 ---
 
@@ -189,3 +244,4 @@ Estes são os corretores que valem como referência. O Kit precisa ser **visivel
 - Paleta e fundos: pesquisa de paleta e página "Fundos com Lima Neon" (07/12/2026).
 - `referencias/README.md`, `referencias/transicoes.md` e `referencias/estilos-lemo/` — referências técnicas e estilos (lidos no repo em 07/12/2026).
 - As 3 capas de referência (`workspace/imagine_media/`, 07/12/2026) — lidas uma a uma; só a Lima Urbano segue o sistema aprovado.
+- As 3 peças de motion + capa animada (`workspace/imagine_media/`, 08/12/2026) — vinheta, transição BRUTO × EDITADO e fechamento, 720×1280, e capa animada 704×1248, ~10s cada; a aprovar como padrão com esta v3.
