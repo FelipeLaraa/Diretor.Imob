@@ -111,3 +111,27 @@ Atalho: `/editar` faz tudo abaixo e mostra a ficha do job.
 3. Nicole: direção (G1 Felipe) → corte → chama **criativo + otimizador em paralelo** → fecha a tabela fala→efeito, a capa/título e o mockup (G2 Felipe).
 4. Nicole chama **editor** com o handoff 2 → confere a contact sheet que ele devolve (G3) → chama **revisor** (porta de eval, PASS/HOLD) → entrega → G4 Felipe.
 5. Vídeo muito longo que pesa o contexto: a sessão inteira pode bifurcar; o handoff completo vai junto.
+
+## 6. Loop com o Muse (briefing → produção → validação)
+
+Spec: `cerebro/especificacao-loop-muse-claude.md`. O git é o canal; não há conversa ao vivo com o Muse.
+
+**Ao abrir a sessão (antes de qualquer vídeo):** rodar `python3 .claude/tools/briefings.py` na raiz do repo.
+Ele lista briefings `pendente` em `cerebro/briefings/` e recados não integrados em `cerebro/recados-muse/`.
+Formato dos dois: `LEIA-ME.md` de cada pasta.
+
+**Briefing pendente:**
+1. Ler `cerebro/referencia-diretor-imob.md` (régua de marca) e o briefing inteiro.
+2. Mostrar ao Felipe: objetivo, formato, material, variações, CTA, prazo. **Nada roda sem o ok dele.**
+3. Ok dado: status → `em produção`, preencher `job:`, e rodar o `/editar` com o material do briefing.
+   Formato → trilho: **Tour** / **Story** = modo corretor (`modelos/modelo-video-corretor.md`);
+   **Antes/depois** / **A Conta** = premium com narração; **estático** = só `diretor-de-arte` (estáticos v2).
+   Variações pedidas (ex.: 2 ganchos × 2 capas) vão no briefing do `criativo` e do `otimizador`.
+4. Regras fixas de toda peça: roteiro passa pelo Felipe antes do render; V2 + SFX; voz IA 1,25x;
+   duração do briefing (padrão 30–40 s); `revisor` PASS antes do Felipe.
+5. Entregou (revisor PASS): status → `entregue`, painel atualizado, commit. Mídia fica no Drive, nunca no git.
+
+**Recado do Muse:** aplicar o veredito (APROVA → `validado` e G4 Felipe; DEVOLVE → `em produção` e refaz o
+`Conserto`; CORTA → `cortado` + 1 linha no quadro). Trocar `integrado: não` → `sim` e preencher `recado:` no briefing.
+
+Nunca publica, envia nem promete preço/prazo: G4 é sempre do Felipe.

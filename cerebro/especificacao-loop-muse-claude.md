@@ -2,7 +2,8 @@
 
 > **Para quem:** Nicole (diretora de edição e orquestradora) e o orquestrador do Claude Code.
 > **Escrito por:** Muse (CMO), a pedido do Felipe, em 07/12/2026.
-> **Status:** especificação pronta. **O loop ainda não está ligado** — falta ajustar o orquestrador do lado do Claude Code (ver §6) e confirmar as pastas propostas (§5).
+> **Atualização 08/12/2026:** loop ligado em v1 — pastas criadas, leitor `.claude/tools/briefings.py`, orquestrador §6. Falta a primeira volta real.
+> **Status original:** especificação pronta. **O loop ainda não está ligado** — falta ajustar o orquestrador do lado do Claude Code (ver §6) e confirmar as pastas propostas (§5).
 > **Fontes:** `cerebro/muse-cmo-completo.md` (manual CMO v1, seção 11), `cerebro/COMO-ALIMENTAR.md` (fechado 07/12/2026) e `cerebro/referencia-diretor-imob.md`.
 
 ---
@@ -109,8 +110,8 @@ Substitui: CTA "me chama no direct" como padrão
 | `cerebro/quadro-de-decisoes.md` | Fonte das decisões da agência. | Existe |
 | `cerebro/COMO-ALIMENTAR.md` | Como alimentar o cérebro (recados). | Existe |
 | `painel.html` | Status do trabalho (etapas 1 a 9). | Existe |
-| `cerebro/briefings/` | Um `.md` por briefing do Muse. Nome: `AAAA-MM-DD-slug.md`. Cabeçalho com status: `pendente` / `em produção` / `entregue` / `validado`. | **Proposta — confirmar com a Nicole e o Felipe** |
-| `cerebro/recados-muse/` | Recados de validação do Muse (um `.md` por recado, mesmo formato do §4.2). | **Proposta — confirmar com a Nicole e o Felipe** |
+| `cerebro/briefings/` | Um `.md` por briefing do Muse. Nome: `AAAA-MM-DD-slug.md`. Cabeçalho com status: `pendente` / `em produção` / `entregue` / `validado`. | Criada 08/12/2026 (v1, ver `LEIA-ME.md` da pasta) |
+| `cerebro/recados-muse/` | Recados de validação do Muse (um `.md` por recado, mesmo formato do §4.2). | Criada 08/12/2026 (v1, ver `LEIA-ME.md` da pasta) |
 
 **Ponto em aberto para a Nicole confirmar:** `CLAUDE.md` e `cerebro/LEIA-ME.md` citam `cerebro/recados-raiz/`, mas essa pasta não existe no repo hoje; os recados atuais estão em `recados/` na raiz. Definir com ela se os recados de validação do Muse vão para `cerebro/recados-muse/`, para `recados/` ou para outro lugar — e atualizar o `LEIA-ME.md` conforme a decisão.
 

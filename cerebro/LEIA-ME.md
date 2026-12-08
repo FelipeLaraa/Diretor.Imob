@@ -6,7 +6,8 @@ Cópia do conhecimento que mora fora desta pasta, pra ficar tudo num lugar só.
 - `memoria-nicole/`: lições guardadas pela Nicole (índice em MEMORY.md)
 - `agentes-projeto-mae/`: projeto-mãe com fontes e skills dos agentes
 - `instagram-diretor-imob/`: briefing e rodadas do perfil
-- `painel-agentes/`, `recados-raiz/`: coordenação
+- `painel-agentes/`: coordenação; `../recados/`: recados de time/estrutura
+- `briefings/`: pedidos de criativo do Muse (loop Muse ↔ Claude); `recados-muse/`: vereditos do Muse sobre cada peça. Leitor: `../.claude/tools/briefings.py`
 - `../estudio-wsl/`: textos, scripts, roteiros e kits de marca de cada job (sem vídeo/render)
 
 Os originais continuam onde estão; esta é uma foto atualizada a cada "manda pro GitHub".

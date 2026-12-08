@@ -13,6 +13,9 @@ Carregar antes de começar: `editonny-orquestrador` (quem faz o quê, portões),
 
 ## 0. Entrada
 
+Veio de briefing do Muse (`cerebro/briefings/`)? Empreendimento, bruto e modo saem do briefing; seguir também a seção 6 do `editonny-orquestrador` (status do briefing a cada volta).
+
+
 Precisa de 3 coisas: **empreendimento**, **vídeo bruto** (caminho) e **modo** (premium ou corretor = formato D
 de `modelos/modelo-video-corretor.md`). Faltou alguma: perguntar tudo de uma vez, uma única vez.
 Job = `AAAA-MM-DD-<empreendimento>-<modo>` em `~/Downloads/editonny/<job>/`.

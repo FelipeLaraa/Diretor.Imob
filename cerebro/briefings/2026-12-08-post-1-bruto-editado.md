@@ -1,3 +1,10 @@
+---
+status: pendente
+formato: Antes/depois
+job:
+recado:
+---
+
 # Briefing — Post 1: BRUTO × EDITADO (para a Nicole) — v2, 90 s
 
 > **Status:** v2 no repo (08/12/2026, commit a148e233), corrigida com o organograma atual (imagem do Felipe). Versão 30–40 s substituída.
