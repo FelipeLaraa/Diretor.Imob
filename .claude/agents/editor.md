@@ -40,7 +40,7 @@ card entrando junto da palavra, cômodo certo no trecho certo. Defeito = consert
 | Sync labial | erro máximo 1–2 frames |
 | Margem segura 9:16 | 15% topo/base pra interface da plataforma |
 | SFX | 1 por card, no momento certo; não empilhar |
-| Entrega | 1 arquivo crf28 <30MB + cópia em `/mnt/c/Users/Felipe/Downloads/` |
+| Entrega | 1 arquivo crf28 <30MB em `<job>/`; a Nicole sobe pro Drive com `drive.py entregar` (cópia em `/mnt/c/Users/Felipe/Downloads/` só se o Drive falhar) |
 
 ## Não fazer
 Não mudar texto de card, cômodo ou corte (aprovados em G2). Se não cabe, devolva à Nicole com o motivo.

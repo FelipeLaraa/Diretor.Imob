@@ -17,6 +17,10 @@ Precisa de 3 coisas: **empreendimento**, **vídeo bruto** (caminho) e **modo** (
 de `modelos/modelo-video-corretor.md`). Faltou alguma: perguntar tudo de uma vez, uma única vez.
 Job = `AAAA-MM-DD-<empreendimento>-<modo>` em `~/Downloads/editonny/<job>/`.
 
+**Bruto pelo Drive (padrão a partir da v1 do trilho Drive, ver `.claude/tools/DRIVE.md`):** se o Felipe
+não deu caminho, rodar `python3 .claude/tools/drive.py listar --emp <emp>`; 1 bruto novo → `drive.py puxar <job> --emp <emp>`
+(prova: `<job>/drive.json`). Mais de 1 → perguntar qual, junto com o resto. Caminho local dado → segue como antes.
+
 ## 1. Ficha do job (primeira resposta, sempre)
 
 Antes de qualquer trabalho, conferir e mostrar:
@@ -40,7 +44,8 @@ Antes de qualquer trabalho, conferir e mostrar:
 7. **`editor`:** briefing = job + handoff 2 (monta a capa escolhida). Prova: `<job>/handoff/3-editor.md`, contact sheet e o arquivo final.
 8. **G3 (Nicole):** conferir a contact sheet contra o quality gate. PASS ou HOLD.
 9. **`revisor` (porta de eval):** briefing = arquivos finais + persona + oferta. Prova: `<job>/handoff/4-revisor.md`. Qualquer item **[bloqueia]** → HOLD, volta pro degrau certo (ver `editonny-comando`), não entrega.
-10. **Entrega:** 1 arquivo + ficha final. **G4: só o Felipe publica ou envia.**
+10. **Entrega:** 1 arquivo + ficha final. Subir pro Drive: `drive.py entregar <job> <final.mp4> [capa.png] --emp <emp>`
+    (pasta `<EMP> - ENTREGA <data>`, nunca sobrescreve) e pôr o link na ficha. Drive não é publicar: **G4: só o Felipe publica ou envia.**
 
 ## 2b. Painel (obrigatório a cada troca de etapa)
 
@@ -72,6 +77,7 @@ Nunca seguir "de memória" nem refazer o trabalho do subagente na mão.
 | Efeitos + capa | criativo + otimizador + Nicole — G2 por Felipe | `criativo.md`, `otimizador.md`, `cards-aprovados.json` | |
 | Edição | editor — G3 por Nicole | `handoff/3-editor.md` | |
 | Eval | revisor — PASS/HOLD | `handoff/4-revisor.md` | |
+| Drive | Nicole | `drive.json` (bruto puxado + links da entrega) | |
 
 Linha sem prova = etapa que não rodou; dizer isso em vez de esconder.
 
