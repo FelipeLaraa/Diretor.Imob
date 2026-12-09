@@ -11,7 +11,7 @@ Como o vídeo do corretor é montado — medidas, molduras, transições aprovad
 - `molduras-celular.html` — referência de moldura (lembrete: o Story vai **sem** moldura de celular).
 
 - `floyd-r2-black-friday.md` — **o trabalho aprovado pelo cliente** (Tour, Completo e Black Friday, 18–23/11). Traz:
-  - a regra "frases atrás do corretor + legenda + trilha";
+  - a regra "frase no topo + legenda + trilha" (até 23/11 a frase ia atrás do corretor; mudou pro topo em 08/12);
   - sem card;
   - letreiro sem tremor;
   - as trilhas escolhidas;

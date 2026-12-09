@@ -20,7 +20,7 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
    | Arquivo | O que tem |
    |---|---|
    | `modelos/modelo-video-corretor.md` | formatos Tour e Story, medidas e transição aprovada |
-   | `referencias/floyd-r2-black-friday.md` | o trabalho aprovado pelo cliente: frases atrás do corretor + legenda + trilha, **sem card**, letreiro sem tremor, trilhas "Vinyl Funk" e "Promo Down Under", 60 fps |
+   | `referencias/floyd-r2-black-friday.md` | o trabalho aprovado pelo cliente: frase no topo + legenda + trilha (posição atualizada 08/12), **sem card**, letreiro sem tremor, trilhas "Vinyl Funk" e "Promo Down Under", 60 fps |
    | `referencias/README.md` | transições, tamanho do Story, estilos Lemo |
    | `cerebro/referencia-diretor-imob.md` | régua de marca |
    | `cerebro/memoria-nicole/` | a memória da Nicole do PC, um arquivo por regra (fonte da seção "Regras do Felipe" abaixo) |
@@ -68,6 +68,10 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
 - **Sem avisos de conformidade na tela** (IA, ilustrativa, CRECI).
 
 ## Regras do Felipe (vindas da memória da Nicole no PC; não estão em outro arquivo)
+- **A mais recente vence (08/12):** se duas fontes divergirem, siga a decisão de data mais nova.
+  - No mesmo turno, corrija o arquivo antigo: marque "Atualizado em DD/MM" e troque a regra, sem somar.
+  - Se não der pra saber qual é a mais nova, pergunte ao Felipe.
+  - Ex.: a frase do Tour vai **no topo** (08/12), não atrás do corretor como no Floyd (23/11).
 - **Entrega sempre no Drive:** pasta `IA DE EDIÇÃO/<cliente ou empreendimento>/`, via `.claude/tools/drive.py` (ver `DRIVE.md`).
   - **Só o vídeo e a capa.** Sem `.txt` de legenda. A legenda do post vai no chat.
   - Criativo genérico vai em `IA DE EDIÇÃO/Diretor. Imob/Criativos 3D (uso genérico)/Editados/`.
