@@ -14,4 +14,27 @@ Quem já vende o que a gente quer vender. Auditoria de Instagram de 07/12/2026 (
 
 Concorrente novo: 1 linha nesta tabela + data e fonte da auditoria.
 
-Movimento da semana: `semanal/` (Muse grava até domingo; estudo do Claude toda segunda).
+## Movimento da semana (Muse grava até domingo; estudo do Claude toda segunda ~9h)
+
+Um arquivo por semana, nesta pasta: `movimento-concorrentes-DD-DD-MM-AAAA.md`
+(dia de início e de fim da semana, com hífen; barra `/` não pode, vira subpasta).
+Ex.: `movimento-concorrentes-07-14-12-2026.md`. Escrito pelo Muse **com ok do Felipe**.
+
+```
+---
+semana: 07/12 a 14/12/2026
+lido: não
+---
+## <Concorrente>
+- Data: dd/mm · Onde: <Reel | carrossel | story | anúncio | site>
+- O que fez: <uma frase: formato, tema, oferta, preço se público>
+- Resultado visível: <views, comentários, salvamentos; "sem dado" se não tiver>
+- Link: <url>
+- Leitura do Muse: <ameaça | oportunidade | ignorar> — <por quê, uma linha>
+
+## Sinais do mercado (opcional)
+- <tendência, formato novo, mudança de algoritmo, com fonte e data>
+```
+
+Fato sem link e data não entra. Sem dado de cliente. Concorrente parado na semana =
+1 linha "sem movimento". O Claude troca `lido: não` → `sim` depois do estudo.
