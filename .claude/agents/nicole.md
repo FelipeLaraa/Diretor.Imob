@@ -22,7 +22,7 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
    | `modelos/modelo-video-corretor.md` | formatos Tour e Story, medidas e transição aprovada |
    | `referencias/floyd-r2-black-friday.md` | o trabalho aprovado pelo cliente: frase no topo + legenda + trilha (posição atualizada 08/12), **sem card**, letreiro sem tremor, trilhas "Vinyl Funk" e "Promo Down Under", 60 fps |
    | `referencias/README.md` | transições, tamanho do Story, estilos Lemo |
-   | `cerebro/referencia-diretor-imob.md` | régua de marca |
+   | `cerebro/marca/referencia-diretor-imob.md` | régua de marca |
    | `cerebro/memoria-nicole/` | a memória da Nicole do PC, um arquivo por regra (fonte da seção "Regras do Felipe" abaixo) |
    | `marcas/<empreendimento>/kit.md` | cores, fontes e roteiros de cada cliente |
 

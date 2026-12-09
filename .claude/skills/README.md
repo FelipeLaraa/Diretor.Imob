@@ -33,4 +33,4 @@ As 7 skills vivas, por função. **Insight profundo mora na skill** — não há
 | Armadilhas já resolvidas | `editonny-oficio/armadilhas.md` |
 | Formato D do corretor | `../../modelos/modelo-video-corretor.md` |
 | Transições aprovadas | `../../referencias/transicoes.md` |
-| Decisões do dia-a-dia (resumo) | `../../quadro-edicao-limpo.md` |
+| Decisões do dia-a-dia (resumo) | `../../cerebro/quadro-edicao-limpo.md` |

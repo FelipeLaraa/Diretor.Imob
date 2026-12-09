@@ -99,6 +99,6 @@ Briefing para a Nicole → transcritor (timestamp por frase, para a legenda fram
 - `post-1-bruto-editado.md` — pacote completo do Post 1 (briefing §11.1, roteiro, legenda, capa Lima Urbano).
 - `tabela-efeitos-post-1.md` — tabela de efeitos v2 (90 s), proposta para a Nicole ajustar direto.
 - Frames conferidos em `post-1-bruto-editado/frames/` — bruto-01 a bruto-12, editado-01 a editado-11.
-- `cerebro/referencia-diretor-imob.md` (v2) — capa Lima Urbano como padrão; o que não copiar.
-- `cerebro/especificacao-loop-muse-claude.md` — fluxo briefing → produção → validação → recado.
+- `cerebro/marca/referencia-diretor-imob.md` (v2) — capa Lima Urbano como padrão; o que não copiar.
+- `cerebro/muse/especificacao-loop-muse-claude.md` — fluxo briefing → produção → validação → recado.
 - `organograma.html` (retrato de 11/11/2026) — agentes da Nicole e ordem das etapas.

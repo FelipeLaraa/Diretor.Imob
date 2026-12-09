@@ -3,7 +3,7 @@
 Veredito do Muse (CMO Reviewer) sobre uma peça entregue. Um `.md` por recado:
 `AAAA-MM-DD-slug-do-briefing.md`. Escrito pelo Muse **com ok do Felipe**.
 
-> Suposição (v1, 08/12/2026): pasta separada de `../../recados/` (raiz), que segue sendo
+> Suposição (v1, 08/12/2026): pasta separada de `../recados-time/`, que segue sendo
 > recado de time/estrutura. Confirmar com o Felipe.
 
 ```

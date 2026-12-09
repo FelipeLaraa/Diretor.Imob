@@ -32,7 +32,7 @@ escolhe título/capa no G2 → editor monta → revisor dá PASS/HOLD → entreg
 Chats: **Lucão** (vende/kits) · **Ian** (roteiro) · **Nicole** (edita/orquestra) · **Brainstorm**.
 
 ## Pra reunião de vendas (quem usa o quê)
-- **Lucão:** o pacote é **10 mídias/empreendimento · R$ 1.300** (ver `recados/lucao-formato-kit.md`).
+- **Lucão:** o pacote é **10 mídias/empreendimento · R$ 1.300** (ver `cerebro/recados-time/lucao-formato-kit.md`).
   Argumento = **fluxo de 15 dias de postagem** do corretor (01/12), não "10 vídeos soltos".
 - **Ian:** roteiro por mídia em `marcas/<emp>/roteiros/<midia>.md`; o Felipe LÊ e aprova todo
   roteiro antes de gravação/voz/render.

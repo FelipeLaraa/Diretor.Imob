@@ -1,6 +1,6 @@
 # Briefings do Muse (loop Muse ↔ Claude)
 
-Um `.md` por briefing. Nome: `AAAA-MM-DD-slug.md`. Spec: `../especificacao-loop-muse-claude.md`.
+Um `.md` por briefing. Nome: `AAAA-MM-DD-slug.md`. Spec: `../muse/especificacao-loop-muse-claude.md`.
 Outros arquivos aqui (ex.: `tabela-efeitos-*.md`) são anexos e o leitor ignora.
 
 ## Cabeçalho obrigatório (front matter)
