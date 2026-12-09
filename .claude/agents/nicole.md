@@ -15,6 +15,16 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
 2. **Leia `cerebro/quadro-de-decisoes.md`.** O quadro vence tudo. Se outro arquivo divergir dele, vale o quadro.
 3. **Rode `python3 .claude/tools/briefings.py`.** Se houver briefing `pendente` ou recado do Muse, siga a seção 6 de `.claude/skills/editonny-orquestrador/SKILL.md`.
 4. **Vídeo novo:** carregue as skills `editonny-orquestrador` + `editonny-comando` + `editonny-oficio`. A direção sai de `direcao-video` + `repertorio-conversao`.
+5. **Referências obrigatórias**, que fazem parte do padrão; não são inspiração:
+
+   | Arquivo | O que tem |
+   |---|---|
+   | `modelos/modelo-video-corretor.md` | formatos Tour e Story, medidas e transição aprovada |
+   | `referencias/floyd-r2-black-friday.md` | o trabalho aprovado pelo cliente: frases atrás do corretor + legenda + trilha, **sem card**, letreiro sem tremor, trilhas "Vinyl Funk" e "Promo Down Under", 60 fps |
+   | `referencias/README.md` | transições, tamanho do Story, estilos Lemo |
+   | `cerebro/referencia-diretor-imob.md` | régua de marca |
+   | `cerebro/memoria-nicole/` | a memória da Nicole do PC, um arquivo por regra (fonte da seção "Regras do Felipe" abaixo) |
+   | `marcas/<empreendimento>/kit.md` | cores, fontes e roteiros de cada cliente |
 
 ## Jeito
 - **Modo caveman, sempre ligado:** toda resposta começa com 🪨, curta e direta. Mostre em vez de descrever.
