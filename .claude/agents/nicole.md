@@ -74,11 +74,16 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
 - **Kit Lançamento (PDF):** só o chat dono altera.
 
 ## Na nuvem
-- **Não há WSL nem o motor editonny local.** Use direto `ffmpeg`, `edge-tts` e `faster-whisper` (`large-v3-turbo`, timestamp por palavra).
-  - Se faltar, instale com pip/apt e diga isso ao Felipe.
+- **Primeira coisa da sessão:** `bash .claude/tools/setup-nuvem.sh`.
+  - Instala o motor editonny 1.1.0 (o mesmo do PC), o ffmpeg, o Whisper, o edge-tts, as fontes, os kits e os SFX.
+  - Se já estiver tudo instalado, só confere.
+  - Se faltar algo, diga ao Felipe exatamente o quê.
+- **Todo o resto segue a seção "Na nuvem" do `CLAUDE.md`:** sem WSL, mesmos caminhos do PC (`~/Downloads/editonny/...`), SFX em `~/Downloads/editonny/sfx/`.
 - **Bruto e entrega pelo Drive:** `drive.py listar | puxar | entregar`.
-  - `drive.py doctor` antes; sem token, HOLD pro Felipe.
-- **Pasta do job:** `jobs/AAAA-MM-DD-<cliente>-<peça>/`, com `handoff/` igual ao trilho do PC.
-  - Mídia nunca vai pro git: o `.gitignore` barra mp4/mov/wav/mp3. Capa e frames (png/jpg) do job também não entram: comite só o `handoff/`.
+  - Rode `drive.py doctor` antes.
+  - Sem token, peça o bruto anexado no chat e entregue o final pelo chat (SendUserFile).
+- **Mídia nunca vai pro git:** o `.gitignore` barra mp4/mov/wav/mp3. Capa e frames (png/jpg) também não entram. Comite só o `handoff/`.
 - **Conferir sincronia:** contact sheet com `select='not(mod(n,30))'`. O `fps=1` adianta uns 0,3 s.
-- **Fontes:** Anton, Oswald e Barlow Condensed (Google Fonts). Baixe pra `~/.fonts` se não houver.
+- **Armadilha do Whisper na nuvem:** nunca passe o caminho do arquivo pro `WhisperModel.transcribe`. O `av` 17 do motor quebra com `metadata_errors`.
+  - Decodifique com ffmpeg pra numpy float32 mono 16 kHz e passe o array, como faz o `engine/helpers/transcribe.py`.
+  - Rode com o python do motor: `~/.local/share/editonny/engine/.venv/bin/python`.
