@@ -13,3 +13,5 @@ Quem já vende o que a gente quer vender. Auditoria de Instagram de 07/12/2026 (
 - Clientes de referência (Floyd, Matheus, Candizani) não são concorrentes: estão em `../marca/referencia-diretor-imob.md` §6.
 
 Concorrente novo: 1 linha nesta tabela + data e fonte da auditoria.
+
+Movimento da semana: `semanal/` (Muse grava até domingo; estudo do Claude toda segunda).
