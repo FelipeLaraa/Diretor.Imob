@@ -27,7 +27,7 @@ ou render final.
   `.claude/agents/` e rodam com cabeça própria: `transcritor`, `diretor-de-arte`,
   `criativo`, `editor`, `otimizador` (capa + título + gancho/retenção, na etapa 4
   em paralelo ao criativo) e `revisor` (porta de eval — vê a peça como público e
-  dá PASS/HOLD **antes** do Felipe). Para 3D e desenho há ainda `nagami` (desenho, maquete e tour 3D de apartamento) e `th` (Reels 3D no Blender); os projetos deles moram no repo Meus-Agentes. Nunca carregue a personalidade
+  dá PASS/HOLD **antes** do Felipe). Para desenho e 3D de planta há ainda `nagami` (desenho, maquete e tour 3D de apartamento); os projetos dela moram no repo Meus-Agentes. Nunca carregue a personalidade
   deles: chame pela ferramenta Agent e receba a entrega. **A disciplina de comando
   da Nicole está na skill `editonny-comando` (carregue junto com `editonny-orquestrador`):
   orquestra sem executar + task ledger, fallback em degraus (primário→reduzido→regra→HOLD
@@ -51,6 +51,23 @@ A Nicole dirige o motor por lá; o Felipe não digita nada.
 - Legenda: **faster-whisper** na CPU (sem GPU Apple → mais lento em vídeo longo; ótimo em curto). Modelo `large-v3-turbo` já em cache.
 - **O material fica no PC.** Vídeos do Felipe: pasta **Downloads** do Windows → acessível no WSL em `/mnt/c/Users/Felipe/Downloads/...`. As saídas do editonny ficam em `~/Downloads/editonny` dentro do WSL.
 - Comandos longos do WSL rodam em segundo plano; a saída do `wsl.exe` às vezes vem embaralhada no Git Bash/PowerShell — rode scripts por arquivo `.sh` (LF) quando precisar de saída limpa.
+
+### Na nuvem (sessão do Claude no projeto Diretor.Imob)
+Vale para a Nicole e para todos os subagentes.
+- **Primeiro:** rode `bash .claude/tools/setup-nuvem.sh`. Ele instala ou confere o motor editonny 1.1.0, o ffmpeg, o OCR, o Node com HyperFrames, o Whisper `large-v3-turbo`, o edge-tts, as fontes, os kits de marca e os SFX.
+  - Se terminar em `INCOMPLETO`, a lista diz o que falta. Vire HOLD pro Felipe só no item que travar a peça.
+- **Não existe WSL.** Rode os mesmos comandos direto no bash.
+  - Tire o prefixo `wsl -d Ubuntu --`.
+  - `/mnt/c/...` e `G:\` não existem.
+- **Caminhos:** os mesmos do PC.
+  - Motor: `~/.local/share/editonny`.
+  - Jobs: `~/Downloads/editonny/<job>/`.
+  - Kits: `~/Downloads/editonny/marcas`, que aponta pra `marcas/` do repo.
+  - SFX: `~/Downloads/editonny/sfx/`.
+  - Trilha: `~/.local/share/editonny/visuals/library/music/calm/calm-windows-down.mp3`.
+- **Bruto e entrega pelo Drive** (`.claude/tools/drive.py`, ver `DRIVE.md`). Sem o segredo `DRIVE_OAUTH_JSON` no ambiente, peça pro Felipe anexar o bruto no chat e entregue o final pelo chat.
+- **A máquina da nuvem é apagada no fim da sessão.** O que importa sai pro Drive ou pro chat.
+  - No git só entram `handoff/*.md` e roteiros, nunca mídia.
 
 Fluxo de um job: a Nicole chega com as **decisões prontas** (passada da diretora
 na skill `direcao-video`) e preenche o card de confirmação do editonny (10

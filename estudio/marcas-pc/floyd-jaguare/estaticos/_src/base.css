@@ -1,0 +1,28 @@
+@font-face{font-family:"Oswald";src:url(fontes/Oswald[wght].ttf) format("truetype");font-weight:200 700}
+@font-face{font-family:"Barlow Condensed";src:url(fontes/BarlowCondensed-Bold.ttf) format("truetype");font-weight:700}
+@font-face{font-family:"Barlow Condensed";src:url(fontes/BarlowCondensed-Medium.ttf) format("truetype");font-weight:500}
+:root{--navy:#0d2238;--azul:#2f6fa8;--ouro:#f2b33d;--gelo:#eef3f8;--verde:#1e5b3a;--verde2:#2f7a4f}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--navy);overflow:hidden}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--navy);color:#fff}
+.c.st{height:1920px}
+.os{font-family:Oswald;font-weight:700;text-transform:uppercase}
+.bc{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.28em}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center}
+.dim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,34,.62),rgba(8,20,34,0) 34%,rgba(8,20,34,0) 55%,rgba(8,20,34,.82))}
+.sh{text-shadow:0 6px 26px rgba(0,0,0,.55),0 2px 4px rgba(0,0,0,.45)}
+em{font-style:normal;color:var(--ouro)}
+.pin{position:absolute;display:flex;align-items:center;gap:14px;background:var(--navy);color:#fff;border-radius:999px;padding:12px 32px 12px 14px;box-shadow:0 10px 26px rgba(0,0,0,.38);font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:34px;line-height:1;white-space:nowrap}
+.pin i{width:40px;height:40px;border-radius:50%;background:var(--ouro);display:block;flex:none}
+.tag{position:absolute;background:var(--navy);color:#fff;border-radius:12px;padding:8px 20px;font-family:Oswald;font-weight:700;text-transform:uppercase;font-size:32px;line-height:1.1;box-shadow:0 8px 20px rgba(0,0,0,.3);white-space:nowrap}
+.tag.o{background:var(--ouro);color:var(--navy)}
+.stamp{position:absolute;transform:rotate(-4deg);border-radius:18px;background:var(--ouro);color:var(--navy);text-align:center;box-shadow:0 14px 34px rgba(0,0,0,.4);padding:18px 46px 20px}
+.stamp .t{font-family:Oswald;font-weight:700;line-height:1;text-transform:uppercase;font-size:150px}
+.stamp .s{font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.28em;font-size:38px;margin-top:6px}
+.cta{position:absolute;background:var(--ouro);color:var(--navy);border-radius:22px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);box-shadow:0 12px 30px rgba(0,0,0,.35);font-family:Oswald;font-weight:700;text-transform:uppercase;line-height:1}
+.swipe{position:absolute;font-family:"Barlow Condensed";font-weight:700;text-transform:uppercase;letter-spacing:.28em;font-size:28px;color:#fff;display:flex;align-items:center;gap:14px}
+.swipe b{display:block;width:54px;height:6px;background:var(--ouro);border-radius:3px;position:relative}
+.swipe b:after{content:"";position:absolute;right:-4px;top:-9px;border-left:18px solid var(--ouro);border-top:12px solid transparent;border-bottom:12px solid transparent}
+.dots{position:absolute;bottom:44px;right:60px;display:flex;gap:10px}
+.dots i{width:12px;height:12px;border-radius:50%;background:rgba(255,255,255,.35)}
+.dots i.on{background:var(--ouro);width:34px;border-radius:6px}

@@ -950,11 +950,11 @@ def stage(t):
             place_flash(gpos + T_E * 0.012, T_E, f0 * 0.5)
             pos, tg = cam_shot(ebA(-0.17, 0.19, 0.17), ebA(-0.02, -0.02, -0.075), ebA(-0.165, 0.19, 0.17), ebA(-0.015, -0.02, -0.075), 24, 24, u)
         elif p in (2, 4):
-            gpos = ebA(-0.12, -0.02, 0.190); place_gun(gun, gpos, T_E, 0.0, math.radians(-3))
+            gpos = ebA(-0.10, -0.02, 0.17); place_gun(gun, gpos, T_E, 0.0, math.radians(-3))
             place_flash(gpos, T_E, 0.0)
             pos, tg = cam_shot(ebA(-0.17, 0.19, 0.17), ebA(-0.02, -0.02, -0.075), ebA(-0.165, 0.19, 0.17), ebA(-0.015, -0.02, -0.075), 24, 24, u * (1 if p == 2 else 0.2))
         elif p == 5:
-            gpos = ebA(-0.12, -0.02, 0.190); place_gun(gun, gpos, T_E, 0.0, math.radians(-3))
+            gpos = ebA(-0.10, -0.02, 0.17); place_gun(gun, gpos, T_E, 0.0, math.radians(-3))
             place_flash(gpos, T_E, 0.0)
             pos, tg = cam_shot(ebA(-0.17, 0.19, 0.17), ebA(-0.02, -0.02, -0.075), ebA(-0.07, 0.085, 0.075), ebA(0.0, 0.0, -0.04), 24, 24, u, ez=lambda x: x * x * (3 - 2 * x))
         elif p == 12:
@@ -962,7 +962,7 @@ def stage(t):
             place_flash(gpos, T_E, 0.0)
             pos, tg = cam_shot(ebA(-0.24, 0.22, 0.12), ebA(-0.02, -0.03, -0.05), ebA(-0.23, 0.21, 0.12), ebA(-0.01, -0.03, -0.05), 26, 26, u, fstop=5.0, focus=0.36)
         else:  # 13: ponta do tubo de vidro fume, close angulado
-            place_gun(gun, ebA(-9, 0, 0), T_E); place_flash(P_EA, T_E, 0.0)
+            place_gun(gun, ebA(-9, 0, 0), T_E); place_flash(P_EA, T_E, 0.0); place_flash(P_EA, T_E, 0.0)
             pos, tg = cam_shot(ebA(-0.09, 0.07, 0.07), ebA(0.03, 0.0, 0.0), ebA(-0.085, 0.07, 0.065), ebA(0.03, 0.0, 0.0), 40, 40, u, roll=math.radians(18), fstop=3.2, focus=0.14)
         rig_lights(pos, tg, max(0.2, (V(tg) - V(pos)).length), 1.0, 1.0, 1.0, 0.3)
         return
@@ -986,8 +986,8 @@ def stage(t):
             pos, tg = cam_shot(V(-0.95, 0.06, 1.70), V(0.0, -0.16, 1.69), V(-0.90, 0.06, 1.70), V(0.0, -0.16, 1.69), 50, 50, u, fstop=4.0, focus=0.95)
             rig_lights(pos, tg, 0.9, 1.0, 1.0, 0.6)
         elif p == 7:
-            pos, tg = cam_shot(V(-0.75, -0.95, 1.78), V(-0.05, 0.25, 1.66), V(-0.68, -0.88, 1.77), V(-0.07, 0.25, 1.66), 30, 30, u)
-            rig_lights(pos, tg, 1.4, 1.0, 1.0, 1.0)
+            pos, tg = cam_shot(V(-0.48, -0.62, 1.77), V(-0.14, 0.30, 1.69), V(-0.43, -0.56, 1.77), V(-0.13, 0.30, 1.69), 30, 30, u)
+            rig_lights(pos, tg, 1.1, 1.0, 1.0, 1.0)
         elif p == 8:
             pos, tg = cam_shot(V(2.2, -1.4, 1.1), V(3.5, 2.5, 0.0), V(-0.2, 0.7, 2.45), V(-0.2, 0.7, 0.0), 28, 30, u, roll=lerp(0.0, -math.pi / 2, smooth(u)))
             rig_lights(pos, tg, 3.0, 1.0, 1.0, 1.0)
@@ -998,7 +998,7 @@ def stage(t):
             place_flash(P_E - T_E * 0.09 + V(0, 0, 0.0), T_E, f9)
             rig_lights(pos, tg, 5.0, 1.0, 1.0, 1.0)
         elif p == 10:
-            pos, tg = cam_shot(V(0.22, -1.15, 1.50), V(-0.04, 0.0, 1.43), V(0.18, -1.08, 1.50), V(-0.04, 0.0, 1.43), 30, 30, u)
+            pos, tg = cam_shot(V(0.14, -0.95, 1.52), V(-0.05, 0.0, 1.42), V(0.10, -0.90, 1.52), V(-0.05, 0.0, 1.42), 30, 30, u)
             rig_lights(pos, tg, 1.6, 1.0, 1.0, 1.0)
         return
     # plano 14

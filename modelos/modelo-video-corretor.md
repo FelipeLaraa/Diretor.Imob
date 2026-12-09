@@ -11,7 +11,7 @@ No Kit Lançamento, as 4 peças do corretor saem da MESMA gravação: **2 Tour (
 
 ---
 
-# FORMATO TOUR (ref.: Floyd R2 — `G:\Meu Drive\IA DE EDIÇÃO\FLOYD - ENTREGA 2026-11-12`)
+# FORMATO TOUR (ref.: Floyd R2 — Drive `IA DE EDIÇÃO/Diretor. Imob/Acervo do Ian/editados/Floyd-R2-*`; regras em `referencias/floyd-r2-black-friday.md`)
 
 O corretor é o protagonista **em tela cheia o vídeo todo**, caminhando pelo decorado real. **Não tem recorte, não tem Story inset, não tem esfera** — ele já está fisicamente no cômodo.
 

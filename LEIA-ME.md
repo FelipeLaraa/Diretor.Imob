@@ -8,7 +8,10 @@ Estúdio de vídeo imobiliário do Felipe. Comece pelo `CLAUDE.md` (Nicole) e pe
 | `agentes/` | Agentes do time de marca do Instagram (os de vídeo ficam em `.claude/agents/`) | Organizadora |
 | `referencias/` | Referência de vídeo (transições, medida do Story, molduras) e estilos Lemmo | Nicole |
 | `modelos/` | Modelos fechados de peça (ex.: vídeo do corretor Tour/Story) | Nicole |
-| `estudio/` | Jobs de vídeo (textos, scripts, kits de marca), motor do PC e painel de agentes | Nicole e subagentes |
+| `marcas/` | Kits de marca vivos por empreendimento (`~/Downloads/editonny/marcas` aponta pra cá) | diretor-de-arte |
+| `assets/` | Fontes usadas pelo `setup-nuvem.sh` | Nicole |
+| `estudio/` | Jobs de vídeo (textos, scripts, roteiros), motor do PC, histórico de kits e painel de agentes | Nicole e subagentes |
+| `tests/` | Testes das ferramentas (`drive.py`) | — |
 | `.claude/` | Subagentes, skills e ferramentas (`briefings.py`, `painel.py`) | Nicole |
 | `painel.html`, `organograma.html` | Painel do Felipe (com quem está cada vídeo) e mapa da equipe | `/editar` |
 

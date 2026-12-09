@@ -1,0 +1,119 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Anton,118,&H00FFFFFF,&H00FFFFFF,&H003A2412,&H00000000,0,0,0,0,100,100,0,0,1,10,0,5,40,40,0,1
+Style: Lab,Barlow Condensed,100,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,0,0,5,0,0,0,1
+Style: Cta,Oswald Bold,250,&H00FFFFFF,&H00FFFFFF,&H004D371A,&H00000000,1,0,0,0,100,100,2,0,1,0,0,5,0,0,0,1
+Style: Shp,Oswald,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 5,0:00:00.00,0:00:00.15,Cap,{\pos(540,1420)\fad(40,0)}TODO
+Dialogue: 5,0:00:00.15,0:00:00.41,Cap,{\pos(540,1420)\fad(40,0)}MUNDO
+Dialogue: 5,0:00:00.41,0:00:00.57,Cap,{\pos(540,1420)\fad(40,0)}JÁ
+Dialogue: 5,0:00:00.57,0:00:00.83,Cap,{\pos(540,1420)\fad(40,0)}OUVIU
+Dialogue: 5,0:00:00.83,0:00:00.93,Cap,{\pos(540,1420)\fad(40,0)}QUE
+Dialogue: 5,0:00:00.93,0:00:01.19,Cap,{\pos(540,1420)\fad(40,0)}GATO
+Dialogue: 5,0:00:01.19,0:00:01.53,Cap,{\pos(540,1420)\fad(40,0)}SEMPRE
+Dialogue: 5,0:00:01.53,0:00:01.73,Cap,{\pos(540,1420)\fad(40,0)}CAI
+Dialogue: 5,0:00:01.73,0:00:01.85,Cap,{\pos(540,1420)\fad(40,0)}DE
+Dialogue: 5,0:00:01.85,0:00:02.38,Cap,{\pos(540,1420)\fad(40,0)}PÉ
+Dialogue: 5,0:00:02.55,0:00:02.77,Cap,{\pos(540,1420)\fad(40,0)}MAS
+Dialogue: 5,0:00:02.77,0:00:03.03,Cap,{\pos(540,1420)\fad(40,0)}NINGUÉM
+Dialogue: 5,0:00:03.03,0:00:03.21,Cap,{\pos(540,1420)\fad(40,0)}TE
+Dialogue: 5,0:00:03.21,0:00:03.45,Cap,{\pos(540,1420)\fad(40,0)}CONTA
+Dialogue: 5,0:00:03.45,0:00:03.65,Cap,{\pos(540,1420)\fad(40,0)}COMO
+Dialogue: 5,0:00:03.65,0:00:03.79,Cap,{\pos(540,1420)\fad(40,0)}ELE
+Dialogue: 5,0:00:03.79,0:00:04.03,Cap,{\pos(540,1420)\fad(40,0)}FAZ
+Dialogue: 5,0:00:04.03,0:00:04.25,Cap,{\pos(540,1420)\fad(40,0)}ISSO
+Dialogue: 5,0:00:04.25,0:00:04.39,Cap,{\pos(540,1420)\fad(40,0)}NO
+Dialogue: 5,0:00:04.39,0:00:04.86,Cap,{\pos(540,1420)\fad(40,0)}AR
+Dialogue: 5,0:00:05.65,0:00:06.01,Cap,{\pos(540,1420)\fad(40,0)}PRIMEIRO
+Dialogue: 5,0:00:06.01,0:00:06.17,Cap,{\pos(540,1420)\fad(40,0)}ELE
+Dialogue: 5,0:00:06.17,0:00:06.39,Cap,{\pos(540,1420)\fad(40,0)}GIRA
+Dialogue: 5,0:00:06.39,0:00:06.51,Cap,{\pos(540,1420)\fad(40,0)}A
+Dialogue: 5,0:00:06.51,0:00:06.69,Cap,{\pos(540,1420)\fad(40,0)}FRENTE
+Dialogue: 5,0:00:06.69,0:00:06.83,Cap,{\pos(540,1420)\fad(40,0)}DO
+Dialogue: 5,0:00:06.83,0:00:07.44,Cap,{\pos(540,1420)\fad(40,0)}CORPO
+Dialogue: 5,0:00:07.45,0:00:07.81,Cap,{\pos(540,1420)\fad(40,0)}DEPOIS
+Dialogue: 5,0:00:07.81,0:00:08.07,Cap,{\pos(540,1420)\fad(40,0)}GIRA
+Dialogue: 5,0:00:08.07,0:00:08.21,Cap,{\pos(540,1420)\fad(40,0)}A
+Dialogue: 5,0:00:08.21,0:00:08.41,Cap,{\pos(540,1420)\fad(40,0)}PARTE
+Dialogue: 5,0:00:08.41,0:00:08.51,Cap,{\pos(540,1420)\fad(40,0)}DE
+Dialogue: 5,0:00:08.51,0:00:09.04,Cap,{\pos(540,1420)\fad(40,0)}TRÁS
+Dialogue: 5,0:00:09.55,0:00:09.83,Cap,{\pos(540,1420)\fad(40,0)}PATAS
+Dialogue: 5,0:00:09.83,0:00:09.99,Cap,{\pos(540,1420)\fad(40,0)}PRA
+Dialogue: 5,0:00:09.99,0:00:10.51,Cap,{\pos(540,1420)\fad(40,0)}BAIXO
+Dialogue: 5,0:00:10.51,0:00:10.69,Cap,{\pos(540,1420)\fad(40,0)}OLHO
+Dialogue: 5,0:00:10.69,0:00:10.83,Cap,{\pos(540,1420)\fad(40,0)}NO
+Dialogue: 5,0:00:10.83,0:00:11.46,Cap,{\pos(540,1420)\fad(40,0)}ALVO
+Dialogue: 5,0:00:11.85,0:00:11.97,Cap,{\pos(540,1420)\fad(40,0)}E
+Dialogue: 5,0:00:11.97,0:00:12.09,Cap,{\pos(540,1420)\fad(40,0)}ELE
+Dialogue: 5,0:00:12.09,0:00:12.41,Cap,{\pos(540,1420)\fad(40,0)}ESCOLHE
+Dialogue: 5,0:00:12.41,0:00:12.71,Cap,{\pos(540,1420)\fad(40,0)}EXATAMENTE
+Dialogue: 5,0:00:12.71,0:00:13.07,Cap,{\pos(540,1420)\fad(40,0)}ONDE
+Dialogue: 5,0:00:13.07,0:00:13.23,Cap,{\pos(540,1420)\fad(40,0)}VAI
+Dialogue: 5,0:00:13.23,0:00:13.78,Cap,{\pos(540,1420)\fad(40,0)}CAIR
+Dialogue: 5,0:00:15.20,0:00:15.34,Cap,{\pos(540,1420)\fad(40,0)}NO
+Dialogue: 5,0:00:15.34,0:00:15.70,Cap,{\pos(540,1420)\fad(40,0)}SOFÁ
+Dialogue: 5,0:00:15.70,0:00:15.74,Cap,{\pos(540,1420)\fad(40,0)}DO
+Dialogue: 5,0:00:15.74,0:00:16.18,Cap,{\pos(540,1420)\fad(40,0)}{\1c&H003A70E0&}DECORADO
+Dialogue: 5,0:00:16.18,0:00:16.30,Cap,{\pos(540,1420)\fad(40,0)}DO
+Dialogue: 5,0:00:16.30,0:00:16.58,Cap,{\pos(540,1420)\fad(40,0)}PARQUE
+Dialogue: 5,0:00:16.58,0:00:16.72,Cap,{\pos(540,1420)\fad(40,0)}DAS
+Dialogue: 5,0:00:16.72,0:00:17.51,Cap,{\pos(540,1420)\fad(40,0)}{\1c&H003A70E0&}PERDIZES
+Dialogue: 5,0:00:17.61,0:00:17.85,Cap,{\pos(540,1420)\fad(40,0)}OLHA
+Dialogue: 5,0:00:17.85,0:00:18.07,Cap,{\pos(540,1420)\fad(40,0)}SÓ
+Dialogue: 5,0:00:18.07,0:00:18.31,Cap,{\pos(540,1420)\fad(40,0)}ESSA
+Dialogue: 5,0:00:18.31,0:00:18.94,Cap,{\pos(540,1420)\fad(40,0)}SALA
+Dialogue: 5,0:00:18.97,0:00:19.13,Cap,{\pos(540,1420)\fad(40,0)}DO
+Dialogue: 5,0:00:19.13,0:00:19.51,Cap,{\pos(540,1420)\fad(40,0)}LADO
+Dialogue: 5,0:00:19.51,0:00:19.67,Cap,{\pos(540,1420)\fad(40,0)}A
+Dialogue: 5,0:00:19.67,0:00:20.38,Cap,{\pos(540,1420)\fad(40,0)}COZINHA
+Dialogue: 5,0:00:20.40,0:00:20.96,Cap,{\pos(540,1420)\fad(40,0)}DEPOIS
+Dialogue: 5,0:00:20.96,0:00:21.08,Cap,{\pos(540,1420)\fad(40,0)}A
+Dialogue: 5,0:00:21.08,0:00:21.36,Cap,{\pos(540,1420)\fad(40,0)}VARANDA
+Dialogue: 5,0:00:21.36,0:00:21.84,Cap,{\pos(540,1420)\fad(40,0)}GOURMET
+Dialogue: 5,0:00:21.84,0:00:22.04,Cap,{\pos(540,1420)\fad(40,0)}BEM
+Dialogue: 5,0:00:22.04,0:00:22.63,Cap,{\pos(540,1420)\fad(40,0)}GRANDE
+Dialogue: 5,0:00:22.71,0:00:22.99,Cap,{\pos(540,1420)\fad(40,0)}PRIMEIRO
+Dialogue: 5,0:00:22.99,0:00:23.43,Cap,{\pos(540,1420)\fad(40,0)}BANHEIRO
+Dialogue: 5,0:00:23.43,0:00:23.77,Cap,{\pos(540,1420)\fad(40,0)}PRIMEIRO
+Dialogue: 5,0:00:23.77,0:00:24.38,Cap,{\pos(540,1420)\fad(40,0)}QUARTO
+Dialogue: 5,0:00:24.45,0:00:24.55,Cap,{\pos(540,1420)\fad(40,0)}E
+Dialogue: 5,0:00:24.55,0:00:24.65,Cap,{\pos(540,1420)\fad(40,0)}O
+Dialogue: 5,0:00:24.65,0:00:24.93,Cap,{\pos(540,1420)\fad(40,0)}QUARTO
+Dialogue: 5,0:00:24.93,0:00:25.11,Cap,{\pos(540,1420)\fad(40,0)}COM
+Dialogue: 5,0:00:25.11,0:00:25.61,Cap,{\pos(540,1420)\fad(40,0)}SUÍTE
+Dialogue: 5,0:00:25.61,0:00:25.87,Cap,{\pos(540,1420)\fad(40,0)}TODO
+Dialogue: 5,0:00:25.87,0:00:26.51,Cap,{\pos(540,1420)\fad(40,0)}PLANEJADO
+Dialogue: 5,0:00:26.51,0:00:26.69,Cap,{\pos(540,1420)\fad(40,0)}BEM
+Dialogue: 5,0:00:26.69,0:00:27.34,Cap,{\pos(540,1420)\fad(40,0)}BONITO
+Dialogue: 5,0:00:27.47,0:00:27.81,Cap,{\pos(540,1420)\fad(40,0)}COMENTA
+Dialogue: 5,0:00:27.81,0:00:28.27,Cap,{\pos(540,1420)\fad(40,0)}{\1c&H003A70E0&}PERDIZES
+Dialogue: 5,0:00:28.27,0:00:28.43,Cap,{\pos(540,1420)\fad(40,0)}QUE
+Dialogue: 5,0:00:28.43,0:00:28.53,Cap,{\pos(540,1420)\fad(40,0)}EU
+Dialogue: 5,0:00:28.53,0:00:28.59,Cap,{\pos(540,1420)\fad(40,0)}TE
+Dialogue: 5,0:00:28.59,0:00:28.85,Cap,{\pos(540,1420)\fad(40,0)}MANDO
+Dialogue: 5,0:00:28.85,0:00:28.95,Cap,{\pos(540,1420)\fad(40,0)}AS
+Dialogue: 5,0:00:28.95,0:00:29.74,Cap,{\pos(540,1420)\fad(40,0)}CONDIÇÕES
+Dialogue: 1,0:00:15.20,0:00:19.02,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 578 0 b 612.1 0 640 27.9 640 62 l 640 62 b 640 96.1 612.1 124 578 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:15.20,0:00:19.02,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}SALA DE ESTAR
+Dialogue: 1,0:00:19.02,0:00:20.45,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 338 0 b 372.1 0 400 27.9 400 62 l 400 62 b 400 96.1 372.1 124 338 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:19.02,0:00:20.45,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}COZINHA
+Dialogue: 1,0:00:21.03,0:00:22.76,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 658 0 b 692.1 0 720 27.9 720 62 l 720 62 b 720 96.1 692.1 124 658 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:21.03,0:00:22.76,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}VARANDA GOURMET
+Dialogue: 1,0:00:22.94,0:00:23.72,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 378 0 b 412.1 0 440 27.9 440 62 l 440 62 b 440 96.1 412.1 124 378 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:22.94,0:00:23.72,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}BANHEIRO
+Dialogue: 1,0:00:23.72,0:00:24.83,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 298 0 b 332.1 0 360 27.9 360 62 l 360 62 b 360 96.1 332.1 124 298 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:23.72,0:00:24.83,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}QUARTO
+Dialogue: 1,0:00:25.06,0:00:26.97,Shp,{\an5\pos(540,330)\p1\1c&H004D371A&\3c&H00346444&\bord5\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 62 0 l 258 0 b 292.1 0 320 27.9 320 62 l 320 62 b 320 96.1 292.1 124 258 124 l 62 124 b 27.9 124 0 96.1 0 62 l 0 62 b 0 27.9 27.9 0 62 0{\p0}
+Dialogue: 2,0:00:25.06,0:00:26.97,Lab,{\an5\pos(540,328)\fad(120,120)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}SUÍTE
+Dialogue: 1,0:00:27.17,0:00:30.67,Shp,{\an5\pos(540,650)\p1\1c&H004D371A&\3c&H00346444&\bord6\fad(100,0)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}m 64 0 l 816 0 b 851.2 0 880 28.799999999999997 880 64 l 880 436 b 880 471.2 851.2 500 816 500 l 64 500 b 28.799999999999997 500 0 471.2 0 436 l 0 64 b 0 28.799999999999997 28.799999999999997 0 64 0{\p0}
+Dialogue: 2,0:00:27.17,0:00:30.67,Cta,{\an5\pos(540,555)\fad(100,0)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}COMENTA
+Dialogue: 2,0:00:27.17,0:00:30.67,Cta,{\an5\pos(540,755)\1c&H003A70E0&\fad(100,0)\fscx85\fscy85\t(0,260,0.5,\fscx100\fscy100)}PERDIZES

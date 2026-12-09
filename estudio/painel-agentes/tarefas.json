@@ -40,5 +40,19 @@
     "espera": "Felipe aprovar o PDF",
     "feito": false,
     "atualizado": "01/12 19:40"
+  },
+  "reel-gato-perdizes": {
+    "quem": "Nicole → TH (3D)",
+    "oque": "Reel 'O gato cai de pé' (Perdizes): roteiro aprovado e voz pronta (29,8 s); TH faz a cena 3D de 15,2 s",
+    "espera": "aprovar os stills por plano que o TH mandar e trazer o gato-3d.mp4 pro PC",
+    "feito": false,
+    "atualizado": "08/12 00:53"
+  },
+  "reel-aviao-perdizes": {
+    "quem": "Nicole → TH (3D)",
+    "oque": "Reel 'Avião na esteira' (Perdizes): roteiro aprovado e voz pronta (31,5 s); TH faz a cena 3D de 17,9 s",
+    "espera": "aprovar os stills por plano que o TH mandar e trazer o aviao-3d.mp4 pro PC",
+    "feito": false,
+    "atualizado": "08/12 00:53"
   }
 }

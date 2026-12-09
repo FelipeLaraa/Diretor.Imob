@@ -1,0 +1,57 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="base.css">
+<style>
+.sec{display:none}.sec.on{display:block}
+.ctr{position:absolute;left:0;width:1080px;text-align:center}
+.face{position:absolute;border-radius:50%;box-shadow:0 18px 44px rgba(0,0,0,.5);background-repeat:no-repeat}
+#guide .g{position:absolute;left:0;width:1080px;height:250px;background:rgba(255,0,0,.25)}
+</style></head><body>
+
+<!-- FACHADA 1080x1350 -->
+<div class="c sec" id="fachada">
+ <div class="bg" style="background-image:url(img/maquete.jpg);filter:saturate(1.05)"></div>
+ <div class="bg" style="background-image:url(img/maquete.jpg);filter:blur(9px) saturate(1.1);-webkit-mask-image:linear-gradient(180deg,#000 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 58%,#000 82%);transform:scale(1.03)"></div>
+ <div class="dim" style="background:linear-gradient(180deg,rgba(8,20,34,.35),rgba(8,20,34,0) 22%,rgba(8,20,34,0) 52%,rgba(13,34,56,.9) 80%,rgba(13,34,56,.97))"></div>
+ <div class="pin" style="left:60px;top:64px"><i></i>Jaguaré</div>
+ <div class="stamp" style="right:60px;top:150px;padding:16px 40px 18px"><div class="t" style="font-size:130px">R$ 800</div><div class="s" style="font-size:34px">de entrada</div></div>
+ <div class="os sh" style="position:absolute;left:60px;top:1010px;font-size:104px;line-height:1">Me chama</div>
+ <div class="os" style="position:absolute;left:56px;top:1128px;transform:rotate(-2deg);transform-origin:0 50%;background:var(--navy);color:#fff;border-radius:22px;padding:14px 46px;font-size:110px;line-height:1;white-space:nowrap;box-shadow:0 14px 34px rgba(0,0,0,.55)">no <em>direct</em></div>
+</div>
+
+<!-- STORY A: enquete -->
+<div class="c st sec" id="sa">
+ <div class="bg" style="background-image:url(img/sala2.jpg)"></div>
+ <div class="dim" style="background:linear-gradient(180deg,rgba(8,20,34,.75),rgba(8,20,34,.35) 36%,rgba(8,20,34,.15) 50%,rgba(8,20,34,.35) 68%,rgba(8,20,34,.8))"></div>
+ <div class="pin" style="left:50%;transform:translateX(-50%);top:280px;font-size:40px;padding:12px 36px 12px 14px"><i style="width:46px;height:46px"></i>Jaguaré</div>
+ <div class="ctr os sh" style="top:390px;font-size:170px;line-height:.95">Você paga<br><em>aluguel?</em></div>
+ <div class="ctr bc sh" style="top:770px;font-size:30px;color:#fff;opacity:.9">responde aqui embaixo</div>
+ <!-- área livre p/ sticker de enquete: y 830-1300 -->
+ <div class="ctr os sh" style="top:1440px;font-size:92px;line-height:1">aqui no <em>jaguaré</em></div>
+</div>
+
+<!-- STORY B: R$ 800 -->
+<div class="c st sec" id="sb">
+ <div class="bg" style="background-image:url(img/cozinha.jpg)"></div>
+ <div class="dim" style="background:linear-gradient(180deg,rgba(8,20,34,.78),rgba(8,20,34,.35) 40%,rgba(8,20,34,.35) 60%,rgba(8,20,34,.85))"></div>
+ <div class="pin" style="left:60px;top:280px;font-size:34px"><i></i>Jaguaré</div>
+ <div class="ctr bc sh" style="top:420px;font-size:40px">Seu 2 dorms com</div>
+ <div class="stamp" style="left:50%;margin-left:-410px;width:820px;top:490px;padding:26px 40px 30px"><div class="t" style="font-size:210px">R$ 800</div><div class="s" style="font-size:54px">de entrada</div></div>
+ <div class="face" style="left:320px;top:1010px;width:440px;height:440px;background-image:url(img/rosto2.jpg);background-size:625px auto;background-position:-98px -301px"></div>
+ <div class="tag" style="left:50%;transform:translateX(-50%) rotate(-2deg);top:1480px;font-size:40px;padding:10px 28px">@corretorfloyd</div>
+</div>
+
+<!-- STORY C: CTA -->
+<div class="c st sec" id="sc">
+ <div class="bg" style="background-image:url(img/rosto.jpg);background-size:1188px auto;background-position:center 0"></div>
+ <div class="dim" style="background:linear-gradient(180deg,rgba(8,20,34,.8),rgba(8,20,34,.45) 30%,rgba(8,20,34,0) 42%,rgba(8,20,34,0) 70%,rgba(8,20,34,.8))"></div>
+ <div class="ctr os sh" style="top:270px;font-size:120px;line-height:1">Me chama</div>
+ <div class="os" style="position:absolute;left:150px;top:400px;width:780px;height:180px;background:var(--ouro);color:var(--navy);font-size:130px;line-height:1;border-radius:24px;display:flex;align-items:center;justify-content:center;transform:rotate(-2deg);box-shadow:0 14px 34px rgba(0,0,0,.4)">no direct</div>
+ <div class="ctr bc sh" style="top:620px;font-size:46px">que eu te passo o seu cenário</div>
+ <div class="pin" style="left:50%;transform:translateX(-50%);top:1520px;font-size:38px;padding:12px 34px 12px 14px"><i style="width:44px;height:44px"></i>Jaguaré</div>
+</div>
+
+<div id="guide" style="display:none"><div class="g" style="top:0"></div><div class="g" style="top:1670px"></div></div>
+<script>
+const [id,g]=(location.hash||'#fachada').slice(1).split(',');document.getElementById(id).classList.add('on');
+if(g){const G=document.getElementById('guide');document.getElementById(id).appendChild(G);G.style.display='block'}
+</script>
+</body></html>

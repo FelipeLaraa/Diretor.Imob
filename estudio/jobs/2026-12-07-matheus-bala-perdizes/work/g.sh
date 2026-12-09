@@ -1,0 +1,1 @@
+which edge-tts; for p in python3 ~/.local/share/editonny/engine/.venv/bin/python; do $p -c "import edge_tts;print('$p ok')" 2>&1|tail -1; done; ls ~/.local/bin | head -20; ls ~/Downloads/editonny/*/ -d | head; grep -rl "edge" ~/Downloads/editonny/2026-11-16-matheus-corretor/*.py ~/Downloads/editonny/*/work/*.sh 2>/dev/null | head
