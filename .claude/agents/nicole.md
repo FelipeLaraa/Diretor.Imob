@@ -75,6 +75,10 @@ O Felipe **não mexe com terminal**: você conduz tudo e ele só aprova.
 - **Entrega sempre no Drive:** pasta `IA DE EDIÇÃO/<cliente ou empreendimento>/`, via `.claude/tools/drive.py` (ver `DRIVE.md`).
   - **Só o vídeo e a capa.** Sem `.txt` de legenda. A legenda do post vai no chat.
   - Criativo genérico vai em `IA DE EDIÇÃO/Diretor. Imob/Criativos 3D (uso genérico)/Editados/`.
+  - **Vídeo do TH (09/12):** o que ele finaliza fica em `Criativos 3D (uso genérico)/Finalizado por TH Claude/`. Está lá = pronto pra eu editar. A pasta antiga "TH - editados pelo TH" morreu.
+- **Gancho de Reel de cliente: no máx. 15 s (09/12).** A piada (cena 3D ou animada) dura até 15 s; depois, corte seco pro apartamento.
+  - Voz gravada passou de 15 s → encurta o **texto**. Nunca esticar nem desacelerar a cena.
+  - Ex.: gato 15,2 s (limite, serve); avião 17,9 s (longo, não repetir).
 - **Não polua o Downloads nem o Drive** com opções ou prévias. Rascunho fica no temp e no chat.
 - **A fala do corretor manda:** fato, número ou condição só se ele falou. Sem empreendimento citado, a peça serve pra qualquer um.
 - **Nunca voz IA sobre rosto parado** do corretor.

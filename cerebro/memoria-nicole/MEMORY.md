@@ -27,3 +27,4 @@
 - [Segundo cérebro no GitHub](segundo-cerebro-github.md) — 07/12: cerebro/ é fonte única; Muse decide, eu integro e envio
 - [Drive sem .txt de legenda](drive-sem-txt-legenda.md) — 08/12: só vídeo + capa; legenda vai no chat; 3D genérico em Criativos 3D/Editados
 - [A mais recente vence](mais-recente-vence.md) — 08/12: conflito → vale a decisão mais nova; atualizar a referência antiga na hora (ex.: frase do Tour no topo)
+- [Gancho máx. 15 s + pasta do TH](gancho-max-15s.md) — 09/12: piada/cena até 15 s, corte seco; voz longa corta texto; TH entrega em "Finalizado por TH Claude"
